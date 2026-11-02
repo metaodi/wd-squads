@@ -3,11 +3,11 @@
 - Wikidata item: [Q19490](https://www.wikidata.org/wiki/Q19490)
 - Wikipedia article: [Nottingham Forest F.C.](https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.)
 - Players in Wikipedia squad: 58
-- Current members on Wikidata: 213
-- Suggested edits: 238
+- Current members on Wikidata: 212
+- Suggested edits: 237
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (196)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (195)</strong></summary>
 
 - **[Adam Crookes](https://www.wikidata.org/wiki/Q56289680)** ([WP](https://en.wikipedia.org/wiki/Adam_Crookes)) (2017–2019) — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Adam Scott](https://www.wikidata.org/wiki/Q65963020)** ([WP](https://en.wikipedia.org/wiki/Adam_Scott_(footballer))) (1890–1900) — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -103,7 +103,6 @@
 - **[Horace Gager](https://www.wikidata.org/wiki/Q25238698)** ([WP](https://en.wikipedia.org/wiki/Horace_Gager)) (1947–1955) — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Horace Pike](https://www.wikidata.org/wiki/Q65920969)** ([WP](https://en.wikipedia.org/wiki/Horace_Pike)) (1892–1896) — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Hugh McLaren](https://www.wikidata.org/wiki/Q60685969)** ([WP](https://en.wikipedia.org/wiki/Hugh_McLaren_(footballer,_born_1926))) (1954–1955) — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Hwang Ui-jo](https://www.wikidata.org/wiki/Q14320553)** ([WP](https://en.wikipedia.org/wiki/Hwang_Ui-jo)) (2022–2024) — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Ian Reid](https://www.wikidata.org/wiki/Q5982692)** ([WP](https://en.wikipedia.org/wiki/Ian_Reid_(footballer))) — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[J. Cross](https://www.wikidata.org/wiki/Q54304921)** — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Jack Colback](https://www.wikidata.org/wiki/Q126466)** ([WP](https://en.wikipedia.org/wiki/Jack_Colback)) — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

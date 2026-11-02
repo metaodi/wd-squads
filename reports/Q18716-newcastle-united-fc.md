@@ -3,11 +3,11 @@
 - Wikidata item: [Q18716](https://www.wikidata.org/wiki/Q18716)
 - Wikipedia article: [Newcastle United F.C.](https://en.wikipedia.org/wiki/Newcastle_United_F.C.)
 - Players in Wikipedia squad: 41
-- Current members on Wikidata: 144
-- Suggested edits: 128
+- Current members on Wikidata: 143
+- Suggested edits: 127
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (115)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (114)</strong></summary>
 
 - **[Aaron Ramsdale](https://www.wikidata.org/wiki/Q27967807)** ([WP](https://en.wikipedia.org/wiki/Aaron_Ramsdale)) (2025–2026) — Add an end date (P582) to the membership → Newcastle United F.C. (Q18716); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Achraf Lazaar](https://www.wikidata.org/wiki/Q15984451)** ([WP](https://en.wikipedia.org/wiki/Achraf_Lazaar)) (2016–2021) — Add an end date (P582) to the membership → Newcastle United F.C. (Q18716); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -37,7 +37,6 @@
 - **[Charles McGuigan](https://www.wikidata.org/wiki/Q19561487)** ([WP](https://en.wikipedia.org/wiki/Charles_McGuigan)) — Add an end date (P582) to the membership → Newcastle United F.C. (Q18716); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Charles Murdoch](https://www.wikidata.org/wiki/Q72702946)** ([WP](https://en.wikipedia.org/wiki/Charles_Murdoch_(footballer))) (1906–1907) — Add an end date (P582) to the membership → Newcastle United F.C. (Q18716); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Charlie Woollett](https://www.wikidata.org/wiki/Q5085726)** ([WP](https://en.wikipedia.org/wiki/Charlie_Woollett)) (1942–1946) — Add an end date (P582) to the membership → Newcastle United F.C. (Q18716); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Cheick Tioté](https://www.wikidata.org/wiki/Q310668)** ([WP](https://en.wikipedia.org/wiki/Cheick_Tiot%C3%A9)) (2010–2017) — Add an end date (P582) to the membership → Newcastle United F.C. (Q18716); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Chris Swan](https://www.wikidata.org/wiki/Q110633710)** ([WP](https://en.wikipedia.org/wiki/Chris_Swan_(footballer))) (1919–1922) — Add an end date (P582) to the membership → Newcastle United F.C. (Q18716); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Cliff Winter](https://www.wikidata.org/wiki/Q61994443)** ([WP](https://en.wikipedia.org/wiki/Cliff_Winter)) (1904–1905) — Add an end date (P582) to the membership → Newcastle United F.C. (Q18716); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Curtis Booth](https://www.wikidata.org/wiki/Q3007795)** ([WP](https://en.wikipedia.org/wiki/Curtis_Booth)) (1913–1920) — Add an end date (P582) to the membership → Newcastle United F.C. (Q18716); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

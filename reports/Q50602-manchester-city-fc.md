@@ -2,9 +2,9 @@
 
 - Wikidata item: [Q50602](https://www.wikidata.org/wiki/Q50602)
 - Wikipedia article: [Manchester City F.C.](https://en.wikipedia.org/wiki/Manchester_City_F.C.)
-- Players in Wikipedia squad: 46
+- Players in Wikipedia squad: 47
 - Current members on Wikidata: 216
-- Suggested edits: 206
+- Suggested edits: 207
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (2)</strong></summary>
@@ -233,5 +233,12 @@
 
 - **[Divin Mubama](https://www.wikidata.org/wiki/Q115044761)** ([WP](https://en.wikipedia.org/wiki/Divin_Mubama)) (2024–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
 - **[Kaden Braithwaite](https://www.wikidata.org/wiki/Q130360009)** ([WP](https://en.wikipedia.org/wiki/Kaden_Braithwaite)) (2024–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
+
+</details>
+
+<details open>
+<summary><strong>In current squad, but no Wikidata item could be found (1)</strong></summary>
+
+- **Dexter Oliver** — 'Dexter Oliver' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 
 </details>

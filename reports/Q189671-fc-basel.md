@@ -3,8 +3,8 @@
 - Wikidata item: [Q189671](https://www.wikidata.org/wiki/Q189671)
 - Wikipedia article: [FC Basel](https://de.wikipedia.org/wiki/FC_Basel)
 - Players in Wikipedia squad: 28
-- Current members on Wikidata: 279
-- Suggested edits: 300
+- Current members on Wikidata: 278
+- Suggested edits: 299
 
 <details open>
 <summary><strong>In current squad, but no membership statement on Wikidata (20)</strong></summary>
@@ -33,7 +33,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (275)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (274)</strong></summary>
 
 - **[Adama Traoré](https://www.wikidata.org/wiki/Q4680091)** ([WP](https://de.wikipedia.org/wiki/Adama_Traor%C3%A9_(Fu%C3%9Fballspieler,_1990))) (2015–2017) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Adolf Frey](https://www.wikidata.org/wiki/Q96371486)** ([WP](https://en.wikipedia.org/wiki/Adolf_Frey_(footballer))) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -50,7 +50,6 @@
 - **[Alfred Heidig](https://www.wikidata.org/wiki/Q88387536)** ([WP](https://en.wikipedia.org/wiki/Alfred_Heidig)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alfred Schlecht](https://www.wikidata.org/wiki/Q87758543)** ([WP](https://en.wikipedia.org/wiki/Alfred_Schlecht)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alfred Weisshaar](https://www.wikidata.org/wiki/Q95696732)** ([WP](https://en.wikipedia.org/wiki/Alfred_Weisshaar)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Andraž Šporar](https://www.wikidata.org/wiki/Q4754719)** ([WP](https://de.wikipedia.org/wiki/Andra%C5%BE_%C5%A0porar)) (2016–2018) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Andreas Kränzlin](https://www.wikidata.org/wiki/Q93463789)** ([WP](https://en.wikipedia.org/wiki/Andreas_Kr%C3%A4nzlin)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[André Sitek](https://www.wikidata.org/wiki/Q65653652)** ([WP](https://en.wikipedia.org/wiki/Andr%C3%A9_Sitek)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Archibald E. Gough](https://www.wikidata.org/wiki/Q62390122)** ([WP](https://en.wikipedia.org/wiki/Archibald_E._Gough)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

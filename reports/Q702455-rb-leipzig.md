@@ -3,8 +3,8 @@
 - Wikidata item: [Q702455](https://www.wikidata.org/wiki/Q702455)
 - Wikipedia article: [RB Leipzig](https://de.wikipedia.org/wiki/RB_Leipzig)
 - Players in Wikipedia squad: 29
-- Current members on Wikidata: 101
-- Suggested edits: 104
+- Current members on Wikidata: 100
+- Suggested edits: 103
 
 <details open>
 <summary><strong>In current squad, but no membership statement on Wikidata (16)</strong></summary>
@@ -29,7 +29,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (88)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (87)</strong></summary>
 
 - **[Alexander Siebeck](https://www.wikidata.org/wiki/Q20437173)** ([WP](https://de.wikipedia.org/wiki/Alexander_Siebeck)) (2013) — Add an end date (P582) to the membership → RB Leipzig (Q702455); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alexander Sorge](https://www.wikidata.org/wiki/Q24701204)** ([WP](https://de.wikipedia.org/wiki/Alexander_Sorge)) — Add an end date (P582) to the membership → RB Leipzig (Q702455); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -109,7 +109,6 @@
 - **[Solomon Bonnah](https://www.wikidata.org/wiki/Q109718440)** ([WP](https://de.wikipedia.org/wiki/Solomon_Bonnah)) (2021–2022) — Add an end date (P582) to the membership → RB Leipzig (Q702455); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Stefan Ilsanker](https://www.wikidata.org/wiki/Q2336602)** ([WP](https://de.wikipedia.org/wiki/Stefan_Ilsanker_(Fu%C3%9Fballspieler))) (2015–2020) — Add an end date (P582) to the membership → RB Leipzig (Q702455); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Sören Reddemann](https://www.wikidata.org/wiki/Q33154712)** ([WP](https://de.wikipedia.org/wiki/S%C3%B6ren_Reddemann)) — Add an end date (P582) to the membership → RB Leipzig (Q702455); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Terrence Boyd](https://www.wikidata.org/wiki/Q558475)** ([WP](https://de.wikipedia.org/wiki/Terrence_Boyd)) (2014–2017) — Add an end date (P582) to the membership → RB Leipzig (Q702455); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Tim Schreiber](https://www.wikidata.org/wiki/Q106861878)** ([WP](https://de.wikipedia.org/wiki/Tim_Schreiber)) (2020–2024) — Add an end date (P582) to the membership → RB Leipzig (Q702455); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Timo Mauer](https://www.wikidata.org/wiki/Q37467445)** ([WP](https://de.wikipedia.org/wiki/Timo_Mauer)) — Add an end date (P582) to the membership → RB Leipzig (Q702455); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Tom Krauß](https://www.wikidata.org/wiki/Q61680475)** ([WP](https://de.wikipedia.org/wiki/Tom_Krau%C3%9F)) (2019–2023) — Add an end date (P582) to the membership → RB Leipzig (Q702455); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

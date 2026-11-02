@@ -3,11 +3,11 @@
 - Wikidata item: [Q4512](https://www.wikidata.org/wiki/Q4512)
 - Wikipedia article: [VfB Stuttgart](https://de.wikipedia.org/wiki/VfB_Stuttgart)
 - Players in Wikipedia squad: 55
-- Current members on Wikidata: 321
-- Suggested edits: 349
+- Current members on Wikidata: 320
+- Suggested edits: 348
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (306)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (305)</strong></summary>
 
 - **[Abdelaziz Ahanfouf](https://www.wikidata.org/wiki/Q307843)** ([WP](https://de.wikipedia.org/wiki/Abdelaziz_Ahanfouf)) (1995–1997) — Add an end date (P582) to the membership → VfB Stuttgart (Q4512); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Adrian Grbić](https://www.wikidata.org/wiki/Q21033347)** ([WP](https://de.wikipedia.org/wiki/Adrian_Grbi%C4%87)) — Add an end date (P582) to the membership → VfB Stuttgart (Q4512); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -111,7 +111,6 @@
 - **[Gerrit Müller](https://www.wikidata.org/wiki/Q1514785)** ([WP](https://de.wikipedia.org/wiki/Gerrit_M%C3%BCller)) (2003–2005) — Add an end date (P582) to the membership → VfB Stuttgart (Q4512); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Giuseppe Carnevale](https://www.wikidata.org/wiki/Q3770258)** ([WP](https://de.wikipedia.org/wiki/Giuseppe_Carnevale)) (1996–1997) — Add an end date (P582) to the membership → VfB Stuttgart (Q4512); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Giuseppe Ricciardi](https://www.wikidata.org/wiki/Q21035278)** — Add an end date (P582) to the membership → VfB Stuttgart (Q4512); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Gonzalo Castro](https://www.wikidata.org/wiki/Q28239)** ([WP](https://de.wikipedia.org/wiki/Gonzalo_Castro)) (2018–2021) — Add an end date (P582) to the membership → VfB Stuttgart (Q4512); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Gratas Sirgėdas](https://www.wikidata.org/wiki/Q14912130)** ([WP](https://de.wikipedia.org/wiki/Gratas_Sirg%C4%97das)) — Add an end date (P582) to the membership → VfB Stuttgart (Q4512); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Gustav Rebmann](https://www.wikidata.org/wiki/Q1556288)** ([WP](https://de.wikipedia.org/wiki/Gustav_Rebmann)) — Add an end date (P582) to the membership → VfB Stuttgart (Q4512); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Gustav Schumm](https://www.wikidata.org/wiki/Q1556385)** ([WP](https://de.wikipedia.org/wiki/Gustav_Schumm)) — Add an end date (P582) to the membership → VfB Stuttgart (Q4512); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

@@ -3,8 +3,8 @@
 - Wikidata item: [Q5794](https://www.wikidata.org/wiki/Q5794)
 - Wikipedia article: [Everton F.C.](https://en.wikipedia.org/wiki/Everton_F.C.)
 - Players in Wikipedia squad: 22
-- Current members on Wikidata: 303
-- Suggested edits: 310
+- Current members on Wikidata: 301
+- Suggested edits: 308
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (1)</strong></summary>
@@ -33,7 +33,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (295)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (293)</strong></summary>
 
 - **[Adam Cummins](https://www.wikidata.org/wiki/Q4678918)** ([WP](https://en.wikipedia.org/wiki/Adam_Cummins)) — Add an end date (P582) to the membership → Everton F.C. (Q5794); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Adam Eaton](https://www.wikidata.org/wiki/Q4679009)** ([WP](https://en.wikipedia.org/wiki/Adam_Eaton_(footballer))) — Add an end date (P582) to the membership → Everton F.C. (Q5794); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -102,7 +102,6 @@
 - **[Dave Turner](https://www.wikidata.org/wiki/Q56253658)** ([WP](https://en.wikipedia.org/wiki/Dave_Turner_(footballer,_born_1948))) (1966–1970) — Add an end date (P582) to the membership → Everton F.C. (Q5794); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[David Bain](https://www.wikidata.org/wiki/Q5231056)** ([WP](https://en.wikipedia.org/wiki/David_Bain_(Scottish_footballer))) (1924–1928) — Add an end date (P582) to the membership → Everton F.C. (Q5794); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[David Eaton](https://www.wikidata.org/wiki/Q55609101)** ([WP](https://en.wikipedia.org/wiki/David_Eaton_(footballer))) (2001–2002) — Add an end date (P582) to the membership → Everton F.C. (Q5794); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[David Henen](https://www.wikidata.org/wiki/Q12481043)** ([WP](https://en.wikipedia.org/wiki/David_Henen)) (2015–2018) — Add an end date (P582) to the membership → Everton F.C. (Q5794); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[David Murray](https://www.wikidata.org/wiki/Q5237846)** ([WP](https://en.wikipedia.org/wiki/David_Murray_(footballer,_born_1882))) (1903–1904) — Add an end date (P582) to the membership → Everton F.C. (Q5794); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[David Reid](https://www.wikidata.org/wiki/Q27829276)** ([WP](https://en.wikipedia.org/wiki/David_Reid_(footballer,_born_1896))) (1920–1928) — Add an end date (P582) to the membership → Everton F.C. (Q5794); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[David Storrier](https://www.wikidata.org/wiki/Q16901281)** ([WP](https://en.wikipedia.org/wiki/David_Storrier)) (1893–1898) — Add an end date (P582) to the membership → Everton F.C. (Q5794); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -213,7 +212,6 @@
 - **[Johnny Morris](https://www.wikidata.org/wiki/Q1773447)** ([WP](https://en.wikipedia.org/wiki/Johnny_Morris_(footballer))) — Add an end date (P582) to the membership → Everton F.C. (Q5794); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Johnny Thomas](https://www.wikidata.org/wiki/Q6260514)** ([WP](https://en.wikipedia.org/wiki/Johnny_Thomas_(footballer))) — Add an end date (P582) to the membership → Everton F.C. (Q5794); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Jon O'Connor](https://www.wikidata.org/wiki/Q6271318)** ([WP](https://en.wikipedia.org/wiki/Jon_O%27Connor)) (1995–1998) — Add an end date (P582) to the membership → Everton F.C. (Q5794); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Jonas Lössl](https://www.wikidata.org/wiki/Q1670298)** ([WP](https://en.wikipedia.org/wiki/Jonas_L%C3%B6ssl)) (2019–2021) — Add an end date (P582) to the membership → Everton F.C. (Q5794); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Joseph McGrae](https://www.wikidata.org/wiki/Q6285460)** ([WP](https://en.wikipedia.org/wiki/Joseph_McGrae)) — Add an end date (P582) to the membership → Everton F.C. (Q5794); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Josh Bowler](https://www.wikidata.org/wiki/Q29861719)** ([WP](https://en.wikipedia.org/wiki/Josh_Bowler)) (2017–2021) — Add an end date (P582) to the membership → Everton F.C. (Q5794); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Karl Robinson](https://www.wikidata.org/wiki/Q6372198)** ([WP](https://en.wikipedia.org/wiki/Karl_Robinson)) — Add an end date (P582) to the membership → Everton F.C. (Q5794); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

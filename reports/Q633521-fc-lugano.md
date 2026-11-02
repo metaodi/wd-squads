@@ -3,8 +3,8 @@
 - Wikidata item: [Q633521](https://www.wikidata.org/wiki/Q633521)
 - Wikipedia article: [FC Lugano](https://de.wikipedia.org/wiki/FC_Lugano)
 - Players in Wikipedia squad: 32
-- Current members on Wikidata: 59
-- Suggested edits: 84
+- Current members on Wikidata: 58
+- Suggested edits: 83
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (1)</strong></summary>
@@ -14,7 +14,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (55)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (54)</strong></summary>
 
 - **[Adrian Durrer](https://www.wikidata.org/wiki/Q105952426)** ([WP](https://de.wikipedia.org/wiki/Adrian_Durrer)) (2022–2026) — Add an end date (P582) to the membership → FC Lugano (Q633521); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Albert Harrison](https://www.wikidata.org/wiki/Q16077734)** ([WP](https://en.wikipedia.org/wiki/Albert_Harrison_(footballer,_born_1904))) — Add an end date (P582) to the membership → FC Lugano (Q633521); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -29,7 +29,6 @@
 - **[Carlinhos Júnior](https://www.wikidata.org/wiki/Q28377784)** ([WP](https://de.wikipedia.org/wiki/Carlos_Antonio_de_Souza_J%C3%BAnior)) (2017–2019) — Add an end date (P582) to the membership → FC Lugano (Q633521); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Chinwendu Johan Nkama](https://www.wikidata.org/wiki/Q65086340)** ([WP](https://de.wikipedia.org/wiki/Chinwendu_Johan_Nkama)) (2020–) — Add an end date (P582) to the membership → FC Lugano (Q633521); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Christian Colombo](https://www.wikidata.org/wiki/Q9190978)** ([WP](https://en.wikipedia.org/wiki/Christian_Colombo)) — Add an end date (P582) to the membership → FC Lugano (Q633521); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Christos Donis](https://www.wikidata.org/wiki/Q16236100)** ([WP](https://de.wikipedia.org/wiki/Christos_Donis)) (2015–2016) — Add an end date (P582) to the membership → FC Lugano (Q633521); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Daniel Panizzolo](https://www.wikidata.org/wiki/Q3701700)** ([WP](https://en.wikipedia.org/wiki/Daniel_Panizzolo)) — Add an end date (P582) to the membership → FC Lugano (Q633521); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Dario Rota](https://www.wikidata.org/wiki/Q11692921)** — Add an end date (P582) to the membership → FC Lugano (Q633521); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Domagoj Pušić](https://www.wikidata.org/wiki/Q5289784)** ([WP](https://en.wikipedia.org/wiki/Domagoj_Pu%C5%A1i%C4%87)) — Add an end date (P582) to the membership → FC Lugano (Q633521); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

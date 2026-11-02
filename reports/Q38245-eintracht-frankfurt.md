@@ -2,14 +2,13 @@
 
 - Wikidata item: [Q38245](https://www.wikidata.org/wiki/Q38245)
 - Wikipedia article: [Eintracht Frankfurt](https://de.wikipedia.org/wiki/Eintracht_Frankfurt)
-- Players in Wikipedia squad: 57
+- Players in Wikipedia squad: 58
 - Current members on Wikidata: 134
-- Suggested edits: 172
+- Suggested edits: 173
 
 <details open>
 <summary><strong>Recorded as a current member, but no longer in the squad (124)</strong></summary>
 
-- **[Adam Ammour](https://www.wikidata.org/wiki/Q123907933)** ([WP](https://de.wikipedia.org/wiki/Adam_Ammour)) — Add an end date (P582) to the membership → Eintracht Frankfurt (Q38245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Adam Schmitt](https://www.wikidata.org/wiki/Q74455998)** ([WP](https://de.wikipedia.org/wiki/Adam_Schmitt_(Fu%C3%9Fballspieler))) (1935–1949) — Add an end date (P582) to the membership → Eintracht Frankfurt (Q38245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Albert Wirsching](https://www.wikidata.org/wiki/Q60723995)** ([WP](https://de.wikipedia.org/wiki/Albert_Wirsching)) (1936–1948) — Add an end date (P582) to the membership → Eintracht Frankfurt (Q38245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Aleksandar Ignjovski](https://www.wikidata.org/wiki/Q932917)** ([WP](https://de.wikipedia.org/wiki/Aleksandar_Ignjovski)) (2014–2016) — Add an end date (P582) to the membership → Eintracht Frankfurt (Q38245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -101,6 +100,7 @@
 - **[Patrizia Barucha](https://www.wikidata.org/wiki/Q65939654)** ([WP](https://de.wikipedia.org/wiki/Patrizia_Barucha)) (2013–2015) — Add an end date (P582) to the membership → Eintracht Frankfurt (Q38245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Paul-Werner Hofmann](https://www.wikidata.org/wiki/Q57418692)** ([WP](https://de.wikipedia.org/wiki/Paul-Werner_Hofmann)) (1970–1972) — Add an end date (P582) to the membership → Eintracht Frankfurt (Q38245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Péter Szabó](https://www.wikidata.org/wiki/Q679271)** ([WP](https://de.wikipedia.org/wiki/P%C3%A9ter_Szab%C3%B3_(Fu%C3%9Fballspieler))) — Add an end date (P582) to the membership → Eintracht Frankfurt (Q38245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Q123907933](https://www.wikidata.org/wiki/Q123907933)** ([WP](https://de.wikipedia.org/wiki/Adam_Ammour)) — Add an end date (P582) to the membership → Eintracht Frankfurt (Q38245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Ralf Schneider](https://www.wikidata.org/wiki/Q2129389)** ([WP](https://de.wikipedia.org/wiki/Ralf_Schneider_(Fu%C3%9Fballspieler,_1986))) (2005–2008) — Add an end date (P582) to the membership → Eintracht Frankfurt (Q38245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Ramon Berndroth](https://www.wikidata.org/wiki/Q1636629)** ([WP](https://de.wikipedia.org/wiki/Ramon_Berndroth)) — Add an end date (P582) to the membership → Eintracht Frankfurt (Q38245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Reinhold Jessl](https://www.wikidata.org/wiki/Q26647975)** ([WP](https://de.wikipedia.org/wiki/Reinhold_Jessl)) (1986–1987) — Add an end date (P582) to the membership → Eintracht Frankfurt (Q38245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -137,7 +137,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (27)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (28)</strong></summary>
 
 - **[Amil Šiljević](https://www.wikidata.org/wiki/Q136296091)** — Add a 'member of sports team' (P54) statement → Eintracht Frankfurt (Q38245); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Ayoube Amaimouni](https://www.wikidata.org/wiki/Q137705019)** ([WP](https://de.wikipedia.org/wiki/Ayoube_Amaimouni)) (2026–) — Add a 'member of sports team' (P54) statement → Eintracht Frankfurt (Q38245); the player is in the current squad on Wikipedia.
@@ -156,7 +156,8 @@
 - **[Malik Pimpong](https://www.wikidata.org/wiki/Q140435636)** ([WP](https://de.wikipedia.org/wiki/Malik_Pimpong)) (2026–) — Add a 'member of sports team' (P54) statement → Eintracht Frankfurt (Q38245); the player is in the current squad on Wikipedia.
 - **[Marvin Dills](https://www.wikidata.org/wiki/Q137049200)** ([WP](https://de.wikipedia.org/wiki/Marvin_Dills)) (2025–) — Add a 'member of sports team' (P54) statement → Eintracht Frankfurt (Q38245); the player is in the current squad on Wikipedia.
 - **[Nico Ochojski](https://www.wikidata.org/wiki/Q64772537)** ([WP](https://de.wikipedia.org/wiki/Nico_Ochojski)) — Add a 'member of sports team' (P54) statement → Eintracht Frankfurt (Q38245); the player is in the current squad on Wikipedia.
-- **[Niko Iličević](https://www.wikidata.org/wiki/Q139762960)** ([WP](https://en.wikipedia.org/wiki/Niko_Ili%C4%8Devi%C4%87)) — Add a 'member of sports team' (P54) statement → Eintracht Frankfurt (Q38245); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Niko Ilicevic](https://www.wikidata.org/wiki/Q139762960)** ([WP](https://de.wikipedia.org/wiki/Niko_Ilicevic)) (2026–) — Add a 'member of sports team' (P54) statement → Eintracht Frankfurt (Q38245); the player is in the current squad on Wikipedia.
+- **[Niko Iličević](https://www.wikidata.org/wiki/Q139762960)** ([WP](https://de.wikipedia.org/wiki/Niko_Iličević)) (2026–) — Add a 'member of sports team' (P54) statement → Eintracht Frankfurt (Q38245); the player is in the current squad on Wikipedia.
 - **[Nnamdi Collins](https://www.wikidata.org/wiki/Q106367360)** ([WP](https://de.wikipedia.org/wiki/Nnamdi_Collins)) (2024–) — Add a 'member of sports team' (P54) statement → Eintracht Frankfurt (Q38245); the player is in the current squad on Wikipedia.
 - **[Noah Atubolu](https://www.wikidata.org/wiki/Q107723576)** ([WP](https://de.wikipedia.org/wiki/Noah_Atubolu)) (2026–) — Add a 'member of sports team' (P54) statement → Eintracht Frankfurt (Q38245); the player is in the current squad on Wikipedia.
 - **[Noël Aséko](https://www.wikidata.org/wiki/Q112570858)** ([WP](https://de.wikipedia.org/wiki/Noël_Aséko)) (2026–) — Add a 'member of sports team' (P54) statement → Eintracht Frankfurt (Q38245); the player is in the current squad on Wikipedia.

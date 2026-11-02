@@ -2,12 +2,12 @@
 
 - Wikidata item: [Q659212](https://www.wikidata.org/wiki/Q659212)
 - Wikipedia article: [FC St. Gallen](https://de.wikipedia.org/wiki/FC_St._Gallen)
-- Players in Wikipedia squad: 32
+- Players in Wikipedia squad: 31
 - Current members on Wikidata: 95
-- Suggested edits: 121
+- Suggested edits: 118
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (90)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (89)</strong></summary>
 
 - **[Alain Wiss](https://www.wikidata.org/wiki/Q673648)** ([WP](https://de.wikipedia.org/wiki/Alain_Wiss)) (2015–2020) — Add an end date (P582) to the membership → FC St. Gallen (Q659212); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Albin Krasniqi](https://www.wikidata.org/wiki/Q121959104)** ([WP](https://de.wikipedia.org/wiki/Albin_Krasniqi)) (2023–2024) — Add an end date (P582) to the membership → FC St. Gallen (Q659212); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -24,7 +24,6 @@
 - **[Daniel Lopar](https://www.wikidata.org/wiki/Q869895)** ([WP](https://de.wikipedia.org/wiki/Daniel_Lopar)) (2006–2019) — Add an end date (P582) to the membership → FC St. Gallen (Q659212); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Daniel Madlener](https://www.wikidata.org/wiki/Q1161634)** ([WP](https://de.wikipedia.org/wiki/Daniel_Madlener)) (1985–1987) — Add an end date (P582) to the membership → FC St. Gallen (Q659212); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Daniele Russo](https://www.wikidata.org/wiki/Q5219298)** ([WP](https://de.wikipedia.org/wiki/Daniele_Russo_(Fu%C3%9Fballspieler,_1985))) (2013–2016) — Add an end date (P582) to the membership → FC St. Gallen (Q659212); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Danijel Aleksić](https://www.wikidata.org/wiki/Q981046)** ([WP](https://de.wikipedia.org/wiki/Danijel_Aleksi%C4%87)) (2015–2018) — Add an end date (P582) to the membership → FC St. Gallen (Q659212); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Dejan Stojanović](https://www.wikidata.org/wiki/Q528078)** ([WP](https://de.wikipedia.org/wiki/Dejan_Stojanovi%C4%87_(Fu%C3%9Fballspieler))) (2016–2020) — Add an end date (P582) to the membership → FC St. Gallen (Q659212); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Deniz Mujić](https://www.wikidata.org/wiki/Q700348)** ([WP](https://de.wikipedia.org/wiki/Deniz_Muji%C4%87)) (2014–2017) — Add an end date (P582) to the membership → FC St. Gallen (Q659212); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Dorjee Tsawa](https://www.wikidata.org/wiki/Q1245425)** ([WP](https://de.wikipedia.org/wiki/Dorjee_Tsawa)) — Add an end date (P582) to the membership → FC St. Gallen (Q659212); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -103,7 +102,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (20)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (18)</strong></summary>
 
 - **[Aliou Baldé](https://www.wikidata.org/wiki/Q106088792)** ([WP](https://de.wikipedia.org/wiki/Aliou_Baldé)) (2026–) — Add a 'member of sports team' (P54) statement → FC St. Gallen (Q659212); the player is in the current squad on Wikipedia.
 - **[Andrin Hunziker](https://www.wikidata.org/wiki/Q105805524)** ([WP](https://de.wikipedia.org/wiki/Andrin_Hunziker)) (2026–) — Add a 'member of sports team' (P54) statement → FC St. Gallen (Q659212); the player is in the current squad on Wikipedia.
@@ -112,10 +111,8 @@
 - **[Chima Okoroji](https://www.wikidata.org/wiki/Q57587674)** ([WP](https://de.wikipedia.org/wiki/Chima_Okoroji)) (2023–) — Add a 'member of sports team' (P54) statement → FC St. Gallen (Q659212); the player is in the current squad on Wikipedia.
 - **[Christian Witzig](https://www.wikidata.org/wiki/Q109788191)** ([WP](https://de.wikipedia.org/wiki/Christian_Witzig)) (2021–) — Add a 'member of sports team' (P54) statement → FC St. Gallen (Q659212); the player is in the current squad on Wikipedia.
 - **[Colin Kleine-Bekel](https://www.wikidata.org/wiki/Q119578170)** ([WP](https://de.wikipedia.org/wiki/Colin_Kleine-Bekel)) (2026) — Add a 'member of sports team' (P54) statement → FC St. Gallen (Q659212); the player is in the current squad on Wikipedia.
-- **[Corsin Konietzke](https://www.wikidata.org/wiki/Q130286014)** ([WP](https://de.wikipedia.org/wiki/Corsin_Konietzke)) (2024–) — Add a 'member of sports team' (P54) statement → FC St. Gallen (Q659212); the player is in the current squad on Wikipedia.
 - **[Diego Besio](https://www.wikidata.org/wiki/Q141062110)** ([WP](https://en.wikipedia.org/wiki/Diego_Besio)) — Add a 'member of sports team' (P54) statement → FC St. Gallen (Q659212); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Enoch Owusu](https://www.wikidata.org/wiki/Q132818578)** ([WP](https://en.wikipedia.org/wiki/Enoch_Owusu)) — Add a 'member of sports team' (P54) statement → FC St. Gallen (Q659212); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Hugo Vandermersch](https://www.wikidata.org/wiki/Q66586772)** ([WP](https://de.wikipedia.org/wiki/Hugo_Vandermersch)) (2024–) — Add a 'member of sports team' (P54) statement → FC St. Gallen (Q659212); the player is in the current squad on Wikipedia.
 - **[Jozo Stanić](https://www.wikidata.org/wiki/Q57580906)** ([WP](https://de.wikipedia.org/wiki/Jozo_Stanić)) (2023–) — Add a 'member of sports team' (P54) statement → FC St. Gallen (Q659212); the player is in the current squad on Wikipedia.
 - **[Lawrence Ati Zigi](https://www.wikidata.org/wiki/Q21523253)** ([WP](https://de.wikipedia.org/wiki/Lawrence_Ati_Zigi)) (2020–) — Add a 'member of sports team' (P54) statement → FC St. Gallen (Q659212); the player is in the current squad on Wikipedia.
 - **[Leon Frokaj](https://www.wikidata.org/wiki/Q135841065)** ([WP](https://en.wikipedia.org/wiki/Leon_Frokaj)) — Add a 'member of sports team' (P54) statement → FC St. Gallen (Q659212); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.

@@ -3,8 +3,8 @@
 - Wikidata item: [Q9616](https://www.wikidata.org/wiki/Q9616)
 - Wikipedia article: [Chelsea F.C.](https://en.wikipedia.org/wiki/Chelsea_F.C.)
 - Players in Wikipedia squad: 56
-- Current members on Wikidata: 154
-- Suggested edits: 147
+- Current members on Wikidata: 153
+- Suggested edits: 146
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (2)</strong></summary>
@@ -15,7 +15,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (122)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (121)</strong></summary>
 
 - **[Adeagbo David Ibikunle](https://www.wikidata.org/wiki/Q125217753)** — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Aisultan Nazarbayev](https://www.wikidata.org/wiki/Q34528778)** ([WP](https://en.wikipedia.org/wiki/Aisultan_Nazarbayev)) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -28,7 +28,6 @@
 - **[Alfred Bower](https://www.wikidata.org/wiki/Q4722355)** ([WP](https://en.wikipedia.org/wiki/Alfred_Bower)) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Allan Craig](https://www.wikidata.org/wiki/Q4730542)** ([WP](https://en.wikipedia.org/wiki/Allan_Craig_(footballer))) (1933–1939) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Angus Douglas](https://www.wikidata.org/wiki/Q4764104)** ([WP](https://en.wikipedia.org/wiki/Angus_Douglas)) (1908–1913) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Baba Rahman](https://www.wikidata.org/wiki/Q317389)** ([WP](https://en.wikipedia.org/wiki/Abdul_Rahman_Baba)) (2015–2023) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Bashir Humphreys](https://www.wikidata.org/wiki/Q116137865)** ([WP](https://en.wikipedia.org/wiki/Bashir_Humphreys)) (2023–2025) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Bill Whittaker](https://www.wikidata.org/wiki/Q4911363)** ([WP](https://en.wikipedia.org/wiki/Bill_Whittaker_(footballer))) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Billy Gilmour](https://www.wikidata.org/wiki/Q42847487)** ([WP](https://en.wikipedia.org/wiki/Billy_Gilmour)) (2019–2022) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -143,7 +142,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (19)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (20)</strong></summary>
 
 - **[Dastan Satpayev](https://www.wikidata.org/wiki/Q132861503)** ([WP](https://en.wikipedia.org/wiki/Dastan_Satpayev)) (2026–) — Add a 'member of sports team' (P54) statement → Chelsea F.C. (Q9616); the player is in the current squad on Wikipedia.
 - **[Dujuan Richards](https://www.wikidata.org/wiki/Q117076000)** ([WP](https://en.wikipedia.org/wiki/Dujuan_Richards)) (2026–) — Add a 'member of sports team' (P54) statement → Chelsea F.C. (Q9616); the player is in the current squad on Wikipedia.
@@ -158,6 +157,7 @@
 - **[Mahdi Nicoll-Jazuli](https://www.wikidata.org/wiki/Q136678208)** ([WP](https://en.wikipedia.org/wiki/Mahdi_Nicoll-Jazuli)) (2026–) — Add a 'member of sports team' (P54) statement → Chelsea F.C. (Q9616); the player is in the current squad on Wikipedia.
 - **[Max Merrick](https://www.wikidata.org/wiki/Q132128998)** — Add a 'member of sports team' (P54) statement → Chelsea F.C. (Q9616); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Ollie Harrison](https://www.wikidata.org/wiki/Q132129011)** — Add a 'member of sports team' (P54) statement → Chelsea F.C. (Q9616); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Olutayo Subuloye](https://www.wikidata.org/wiki/Q141950721)** ([WP](https://en.wikipedia.org/wiki/Olutayo_Subuloye)) (2026–) — Add a 'member of sports team' (P54) statement → Chelsea F.C. (Q9616); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Reggie Walsh](https://www.wikidata.org/wiki/Q133443961)** ([WP](https://en.wikipedia.org/wiki/Reggie_Walsh)) (2025–) — Add a 'member of sports team' (P54) statement → Chelsea F.C. (Q9616); the player is in the current squad on Wikipedia.
 - **[Reggie Watson](https://www.wikidata.org/wiki/Q140775528)** ([WP](https://en.wikipedia.org/wiki/Reggie_Watson)) — Add a 'member of sports team' (P54) statement → Chelsea F.C. (Q9616); the player is in the current squad on Wikipedia.
 - **[Shim Mheuka](https://www.wikidata.org/wiki/Q114907868)** ([WP](https://en.wikipedia.org/wiki/Shim_Mheuka)) (2024–) — Add a 'member of sports team' (P54) statement → Chelsea F.C. (Q9616); the player is in the current squad on Wikipedia.
@@ -175,10 +175,9 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no Wikidata item could be found (3)</strong></summary>
+<summary><strong>In current squad, but no Wikidata item could be found (2)</strong></summary>
 
 - **Hudson Sands** — 'Hudson Sands' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Olutayo Subuloye** — 'Olutayo Subuloye' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Shaun Wade** — 'Shaun Wade' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 
 </details>

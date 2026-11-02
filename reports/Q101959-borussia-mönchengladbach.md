@@ -87,7 +87,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (20)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (21)</strong></summary>
 
 - **[Daiki Hashioka](https://www.wikidata.org/wiki/Q39117170)** ([WP](https://de.wikipedia.org/wiki/Daiki_Hashioka)) (2026–) — Add a 'member of sports team' (P54) statement → Borussia Mönchengladbach (Q101959); the player is in the current squad on Wikipedia.
 - **[Daniel Batz](https://www.wikidata.org/wiki/Q1160026)** ([WP](https://de.wikipedia.org/wiki/Daniel_Batz)) (2026–) — Add a 'member of sports team' (P54) statement → Borussia Mönchengladbach (Q101959); the player is in the current squad on Wikipedia.
@@ -96,6 +96,7 @@
 - **[Fabio Chiarodia](https://www.wikidata.org/wiki/Q110043588)** ([WP](https://de.wikipedia.org/wiki/Fabio_Chiarodia)) (2023–) — Add a 'member of sports team' (P54) statement → Borussia Mönchengladbach (Q101959); the player is in the current squad on Wikipedia.
 - **[Franck Honorat](https://www.wikidata.org/wiki/Q15146137)** ([WP](https://de.wikipedia.org/wiki/Franck_Honorat)) (2023–) — Add a 'member of sports team' (P54) statement → Borussia Mönchengladbach (Q101959); the player is in the current squad on Wikipedia.
 - **[Fritz Fleck](https://www.wikidata.org/wiki/Q141321234)** ([WP](https://de.wikipedia.org/wiki/Fritz_Fleck_(Fußballspieler))) (2026–) — Add a 'member of sports team' (P54) statement → Borussia Mönchengladbach (Q101959); the player is in the current squad on Wikipedia.
+- **[Iaia Manco Danfa](https://www.wikidata.org/wiki/Q141321235)** ([WP](https://de.wikipedia.org/wiki/Iaia_Manco_Danfa)) (2026–) — Add a 'member of sports team' (P54) statement → Borussia Mönchengladbach (Q101959); the player is in the current squad on Wikipedia.
 - **[Isac Lidberg](https://www.wikidata.org/wiki/Q21860037)** ([WP](https://de.wikipedia.org/wiki/Isac_Lidberg)) (2026–) — Add a 'member of sports team' (P54) statement → Borussia Mönchengladbach (Q101959); the player is in the current squad on Wikipedia.
 - **[Jan Leszczyński](https://www.wikidata.org/wiki/Q140466945)** ([WP](https://de.wikipedia.org/wiki/Jan_Leszczyński_(Fußballspieler,_2007))) (2026–) — Add a 'member of sports team' (P54) statement → Borussia Mönchengladbach (Q101959); the player is in the current squad on Wikipedia.
 - **[Jens Castrop](https://www.wikidata.org/wiki/Q98829565)** ([WP](https://de.wikipedia.org/wiki/Jens_Castrop)) (2025–) — Add a 'member of sports team' (P54) statement → Borussia Mönchengladbach (Q101959); the player is in the current squad on Wikipedia.
@@ -116,12 +117,5 @@
 <summary><strong>Current member, but the membership has no start date (1)</strong></summary>
 
 - **[Moritz Nicolas](https://www.wikidata.org/wiki/Q57398922)** ([WP](https://de.wikipedia.org/wiki/Moritz_Nicolas)) (2017–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
-
-</details>
-
-<details open>
-<summary><strong>In current squad, but no Wikidata item could be found (1)</strong></summary>
-
-- **Iaia Manco Danfa** — 'Iaia Manco Danfa' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 
 </details>

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-10-26 06:32 UTC",
-  "total_suggestions": 10277,
+  "generated": "2026-11-02 06:42 UTC",
+  "total_suggestions": 10260,
   "teams": [
     {
       "qid": "Q190526",
@@ -1526,7 +1526,7 @@
       "league": "Swiss Super League",
       "wikipedia_title": "FC Basel",
       "squad_size": 28,
-      "wikidata_current": 279,
+      "wikidata_current": 278,
       "error": null,
       "suggestions": [
         {
@@ -1767,21 +1767,6 @@
             "item": "https://www.wikidata.org/wiki/Q95696732",
             "team": "https://www.wikidata.org/wiki/Q189671",
             "wikipedia": "https://en.wikipedia.org/wiki/Alfred_Weisshaar"
-          }
-        },
-        {
-          "kind": "ADD_END_DATE",
-          "player": "Andraž Šporar",
-          "player_qid": "Q4754719",
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
-          "start_year": 2016,
-          "end_year": 2018,
-          "links": {
-            "item": "https://www.wikidata.org/wiki/Q4754719",
-            "team": "https://www.wikidata.org/wiki/Q189671",
-            "wikipedia": "https://de.wikipedia.org/wiki/Andra%C5%BE_%C5%A0porar"
           }
         },
         {
@@ -7420,7 +7405,7 @@
       "league": "Swiss Super League",
       "wikipedia_title": "FC Lugano",
       "squad_size": 32,
-      "wikidata_current": 59,
+      "wikidata_current": 58,
       "error": null,
       "suggestions": [
         {
@@ -7720,21 +7705,6 @@
             "item": "https://www.wikidata.org/wiki/Q9190978",
             "team": "https://www.wikidata.org/wiki/Q633521",
             "wikipedia": "https://en.wikipedia.org/wiki/Christian_Colombo"
-          }
-        },
-        {
-          "kind": "ADD_END_DATE",
-          "player": "Christos Donis",
-          "player_qid": "Q16236100",
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "Add an end date (P582) to the membership → FC Lugano (Q633521); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
-          "start_year": 2015,
-          "end_year": 2016,
-          "links": {
-            "item": "https://www.wikidata.org/wiki/Q16236100",
-            "team": "https://www.wikidata.org/wiki/Q633521",
-            "wikipedia": "https://de.wikipedia.org/wiki/Christos_Donis"
           }
         },
         {
@@ -11575,7 +11545,7 @@
       "label": "FC St. Gallen",
       "league": "Swiss Super League",
       "wikipedia_title": "FC St. Gallen",
-      "squad_size": 32,
+      "squad_size": 31,
       "wikidata_current": 95,
       "error": null,
       "suggestions": [
@@ -11834,21 +11804,6 @@
           }
         },
         {
-          "kind": "ADD_MEMBERSHIP",
-          "player": "Corsin Konietzke",
-          "player_qid": "Q130286014",
-          "qid_source": "sitelink",
-          "wikipedia_title": "Corsin Konietzke",
-          "detail": "Add a 'member of sports team' (P54) statement → FC St. Gallen (Q659212); the player is in the current squad on Wikipedia.",
-          "start_year": 2024,
-          "end_year": null,
-          "links": {
-            "team": "https://www.wikidata.org/wiki/Q659212",
-            "wikipedia": "https://de.wikipedia.org/wiki/Corsin_Konietzke",
-            "item": "https://www.wikidata.org/wiki/Q130286014"
-          }
-        },
-        {
           "kind": "ADD_END_DATE",
           "player": "Cédric Gasser",
           "player_qid": "Q50808518",
@@ -11921,21 +11876,6 @@
             "item": "https://www.wikidata.org/wiki/Q5219298",
             "team": "https://www.wikidata.org/wiki/Q659212",
             "wikipedia": "https://de.wikipedia.org/wiki/Daniele_Russo_(Fu%C3%9Fballspieler,_1985)"
-          }
-        },
-        {
-          "kind": "ADD_END_DATE",
-          "player": "Danijel Aleksić",
-          "player_qid": "Q981046",
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "Add an end date (P582) to the membership → FC St. Gallen (Q659212); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
-          "start_year": 2015,
-          "end_year": 2018,
-          "links": {
-            "item": "https://www.wikidata.org/wiki/Q981046",
-            "team": "https://www.wikidata.org/wiki/Q659212",
-            "wikipedia": "https://de.wikipedia.org/wiki/Danijel_Aleksi%C4%87"
           }
         },
         {
@@ -12191,21 +12131,6 @@
             "item": "https://www.wikidata.org/wiki/Q5615559",
             "team": "https://www.wikidata.org/wiki/Q659212",
             "wikipedia": "https://en.wikipedia.org/wiki/Guido_(footballer)"
-          }
-        },
-        {
-          "kind": "ADD_MEMBERSHIP",
-          "player": "Hugo Vandermersch",
-          "player_qid": "Q66586772",
-          "qid_source": "sitelink",
-          "wikipedia_title": "Hugo Vandermersch",
-          "detail": "Add a 'member of sports team' (P54) statement → FC St. Gallen (Q659212); the player is in the current squad on Wikipedia.",
-          "start_year": 2024,
-          "end_year": null,
-          "links": {
-            "team": "https://www.wikidata.org/wiki/Q659212",
-            "wikipedia": "https://de.wikipedia.org/wiki/Hugo_Vandermersch",
-            "item": "https://www.wikidata.org/wiki/Q66586772"
           }
         },
         {
@@ -14486,7 +14411,7 @@
       "label": "FC Vaduz",
       "league": "Swiss Super League",
       "wikipedia_title": "FC Vaduz",
-      "squad_size": 27,
+      "squad_size": 28,
       "wikidata_current": 38,
       "error": null,
       "suggestions": [
@@ -14533,6 +14458,21 @@
             "team": "https://www.wikidata.org/wiki/Q216773",
             "wikipedia": "https://de.wikipedia.org/wiki/Benjamin_Büchel",
             "item": "https://www.wikidata.org/wiki/Q168498"
+          }
+        },
+        {
+          "kind": "ADD_MEMBERSHIP",
+          "player": "Corsin Konietzke",
+          "player_qid": "Q130286014",
+          "qid_source": "sitelink",
+          "wikipedia_title": "Corsin Konietzke",
+          "detail": "Add a 'member of sports team' (P54) statement → FC Vaduz (Q216773); the player is in the current squad on Wikipedia.",
+          "start_year": 2026,
+          "end_year": 2026,
+          "links": {
+            "team": "https://www.wikidata.org/wiki/Q216773",
+            "wikipedia": "https://de.wikipedia.org/wiki/Corsin_Konietzke",
+            "item": "https://www.wikidata.org/wiki/Q130286014"
           }
         },
         {
@@ -53213,7 +53153,7 @@
       "league": "Bundesliga",
       "wikipedia_title": "1. FC Köln",
       "squad_size": 29,
-      "wikidata_current": 136,
+      "wikidata_current": 137,
       "error": null,
       "suggestions": [
         {
@@ -53438,6 +53378,21 @@
             "item": "https://www.wikidata.org/wiki/Q18642656",
             "team": "https://www.wikidata.org/wiki/Q104770",
             "wikipedia": "https://de.wikipedia.org/wiki/Daniel_Mesenh%C3%B6ler"
+          }
+        },
+        {
+          "kind": "ADD_END_DATE",
+          "player": "Darko Čurlinov",
+          "player_qid": "Q29046830",
+          "qid_source": null,
+          "wikipedia_title": null,
+          "detail": "Add an end date (P582) to the membership → 1. FC Köln (Q104770); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
+          "start_year": 2019,
+          "end_year": 2019,
+          "links": {
+            "item": "https://www.wikidata.org/wiki/Q29046830",
+            "team": "https://www.wikidata.org/wiki/Q104770",
+            "wikipedia": "https://de.wikipedia.org/wiki/Darko_%C4%8Curlinov"
           }
         },
         {
@@ -57422,7 +57377,7 @@
       "league": "Bundesliga",
       "wikipedia_title": "1. FSV Mainz 05",
       "squad_size": 32,
-      "wikidata_current": 112,
+      "wikidata_current": 110,
       "error": null,
       "suggestions": [
         {
@@ -57705,21 +57660,6 @@
             "item": "https://www.wikidata.org/wiki/Q23928976",
             "team": "https://www.wikidata.org/wiki/Q105254",
             "wikipedia": "https://de.wikipedia.org/wiki/Charmaine_H%C3%A4usl"
-          }
-        },
-        {
-          "kind": "ADD_END_DATE",
-          "player": "Christian Clemens",
-          "player_qid": "Q331944",
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "Add an end date (P582) to the membership → 1. FSV Mainz 05 (Q105254); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
-          "start_year": 2015,
-          "end_year": 2016,
-          "links": {
-            "item": "https://www.wikidata.org/wiki/Q331944",
-            "team": "https://www.wikidata.org/wiki/Q105254",
-            "wikipedia": "https://de.wikipedia.org/wiki/Christian_Clemens_(Fu%C3%9Fballspieler)"
           }
         },
         {
@@ -58909,21 +58849,6 @@
             "team": "https://www.wikidata.org/wiki/Q105254",
             "wikipedia": "https://de.wikipedia.org/wiki/Otto_Ruoppi",
             "item": "https://www.wikidata.org/wiki/Q123240891"
-          }
-        },
-        {
-          "kind": "ADD_END_DATE",
-          "player": "Pablo De Blasis",
-          "player_qid": "Q7121609",
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "Add an end date (P582) to the membership → 1. FSV Mainz 05 (Q105254); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
-          "start_year": 2014,
-          "end_year": 2018,
-          "links": {
-            "item": "https://www.wikidata.org/wiki/Q7121609",
-            "team": "https://www.wikidata.org/wiki/Q105254",
-            "wikipedia": "https://de.wikipedia.org/wiki/Pablo_de_Blasis"
           }
         },
         {
@@ -62694,6 +62619,21 @@
           }
         },
         {
+          "kind": "ADD_MEMBERSHIP",
+          "player": "Iaia Manco Danfa",
+          "player_qid": "Q141321235",
+          "qid_source": "sitelink",
+          "wikipedia_title": "Iaia Manco Danfa",
+          "detail": "Add a 'member of sports team' (P54) statement → Borussia Mönchengladbach (Q101959); the player is in the current squad on Wikipedia.",
+          "start_year": 2026,
+          "end_year": null,
+          "links": {
+            "team": "https://www.wikidata.org/wiki/Q101959",
+            "wikipedia": "https://de.wikipedia.org/wiki/Iaia_Manco_Danfa",
+            "item": "https://www.wikidata.org/wiki/Q141321235"
+          }
+        },
+        {
           "kind": "ADD_END_DATE",
           "player": "Ibrahima Traoré",
           "player_qid": "Q720879",
@@ -63545,19 +63485,6 @@
             "wikipedia": "https://de.wikipedia.org/wiki/Moritz_Nicolas",
             "item": "https://www.wikidata.org/wiki/Q57398922"
           }
-        },
-        {
-          "kind": "NO_WIKIDATA_ITEM",
-          "player": "Iaia Manco Danfa",
-          "player_qid": null,
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "'Iaia Manco Danfa' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.",
-          "start_year": null,
-          "end_year": null,
-          "links": {
-            "team": "https://www.wikidata.org/wiki/Q101959"
-          }
         }
       ]
     },
@@ -63566,25 +63493,10 @@
       "label": "Eintracht Frankfurt",
       "league": "Bundesliga",
       "wikipedia_title": "Eintracht Frankfurt",
-      "squad_size": 57,
+      "squad_size": 58,
       "wikidata_current": 134,
       "error": null,
       "suggestions": [
-        {
-          "kind": "ADD_END_DATE",
-          "player": "Adam Ammour",
-          "player_qid": "Q123907933",
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "Add an end date (P582) to the membership → Eintracht Frankfurt (Q38245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
-          "start_year": null,
-          "end_year": null,
-          "links": {
-            "item": "https://www.wikidata.org/wiki/Q123907933",
-            "team": "https://www.wikidata.org/wiki/Q38245",
-            "wikipedia": "https://de.wikipedia.org/wiki/Adam_Ammour"
-          }
-        },
         {
           "kind": "ADD_END_DATE",
           "player": "Adam Schmitt",
@@ -65082,16 +64994,31 @@
         },
         {
           "kind": "ADD_MEMBERSHIP",
-          "player": "Niko Iličević",
+          "player": "Niko Ilicevic",
           "player_qid": "Q139762960",
-          "qid_source": "search",
-          "wikipedia_title": null,
-          "detail": "Add a 'member of sports team' (P54) statement → Eintracht Frankfurt (Q38245); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.",
-          "start_year": null,
+          "qid_source": "sitelink",
+          "wikipedia_title": "Niko Ilicevic",
+          "detail": "Add a 'member of sports team' (P54) statement → Eintracht Frankfurt (Q38245); the player is in the current squad on Wikipedia.",
+          "start_year": 2026,
           "end_year": null,
           "links": {
             "team": "https://www.wikidata.org/wiki/Q38245",
-            "wikipedia": "https://en.wikipedia.org/wiki/Niko_Ili%C4%8Devi%C4%87",
+            "wikipedia": "https://de.wikipedia.org/wiki/Niko_Ilicevic",
+            "item": "https://www.wikidata.org/wiki/Q139762960"
+          }
+        },
+        {
+          "kind": "ADD_MEMBERSHIP",
+          "player": "Niko Iličević",
+          "player_qid": "Q139762960",
+          "qid_source": "sitelink",
+          "wikipedia_title": "Niko Iličević",
+          "detail": "Add a 'member of sports team' (P54) statement → Eintracht Frankfurt (Q38245); the player is in the current squad on Wikipedia.",
+          "start_year": 2026,
+          "end_year": null,
+          "links": {
+            "team": "https://www.wikidata.org/wiki/Q38245",
+            "wikipedia": "https://de.wikipedia.org/wiki/Niko_Iličević",
             "item": "https://www.wikidata.org/wiki/Q139762960"
           }
         },
@@ -65273,6 +65200,21 @@
             "item": "https://www.wikidata.org/wiki/Q679271",
             "team": "https://www.wikidata.org/wiki/Q38245",
             "wikipedia": "https://de.wikipedia.org/wiki/P%C3%A9ter_Szab%C3%B3_(Fu%C3%9Fballspieler)"
+          }
+        },
+        {
+          "kind": "ADD_END_DATE",
+          "player": "Q123907933",
+          "player_qid": "Q123907933",
+          "qid_source": null,
+          "wikipedia_title": null,
+          "detail": "Add an end date (P582) to the membership → Eintracht Frankfurt (Q38245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
+          "start_year": null,
+          "end_year": null,
+          "links": {
+            "item": "https://www.wikidata.org/wiki/Q123907933",
+            "team": "https://www.wikidata.org/wiki/Q38245",
+            "wikipedia": "https://de.wikipedia.org/wiki/Adam_Ammour"
           }
         },
         {
@@ -70020,7 +69962,7 @@
       "league": "Bundesliga",
       "wikipedia_title": "FC Schalke 04",
       "squad_size": 27,
-      "wikidata_current": 146,
+      "wikidata_current": 145,
       "error": null,
       "suggestions": [
         {
@@ -71532,21 +71474,6 @@
             "team": "https://www.wikidata.org/wiki/Q32494",
             "wikipedia": "https://de.wikipedia.org/wiki/Mertcan_Ayhan",
             "item": "https://www.wikidata.org/wiki/Q135563356"
-          }
-        },
-        {
-          "kind": "ADD_END_DATE",
-          "player": "Michael Gspurning",
-          "player_qid": "Q690558",
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
-          "start_year": 2015,
-          "end_year": 2016,
-          "links": {
-            "item": "https://www.wikidata.org/wiki/Q690558",
-            "team": "https://www.wikidata.org/wiki/Q32494",
-            "wikipedia": "https://de.wikipedia.org/wiki/Michael_Gspurning"
           }
         },
         {
@@ -73685,6 +73612,20 @@
           }
         },
         {
+          "kind": "ADD_MEMBERSHIP",
+          "player": "Jason Bissi-Mouelle",
+          "player_qid": "Q141960094",
+          "qid_source": "search",
+          "wikipedia_title": null,
+          "detail": "Add a 'member of sports team' (P54) statement → Hamburger SV (Q51974); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.",
+          "start_year": null,
+          "end_year": null,
+          "links": {
+            "team": "https://www.wikidata.org/wiki/Q51974",
+            "item": "https://www.wikidata.org/wiki/Q141960094"
+          }
+        },
+        {
           "kind": "ADD_END_DATE",
           "player": "Jens Duve",
           "player_qid": "Q1687159",
@@ -75147,19 +75088,6 @@
           "links": {
             "team": "https://www.wikidata.org/wiki/Q51974"
           }
-        },
-        {
-          "kind": "NO_WIKIDATA_ITEM",
-          "player": "Jason Bissi-Mouelle",
-          "player_qid": null,
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "'Jason Bissi-Mouelle' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.",
-          "start_year": null,
-          "end_year": null,
-          "links": {
-            "team": "https://www.wikidata.org/wiki/Q51974"
-          }
         }
       ]
     },
@@ -75169,7 +75097,7 @@
       "league": "Bundesliga",
       "wikipedia_title": "RB Leipzig",
       "squad_size": 29,
-      "wikidata_current": 101,
+      "wikidata_current": 100,
       "error": null,
       "suggestions": [
         {
@@ -76546,21 +76474,6 @@
             "item": "https://www.wikidata.org/wiki/Q33154712",
             "team": "https://www.wikidata.org/wiki/Q702455",
             "wikipedia": "https://de.wikipedia.org/wiki/S%C3%B6ren_Reddemann"
-          }
-        },
-        {
-          "kind": "ADD_END_DATE",
-          "player": "Terrence Boyd",
-          "player_qid": "Q558475",
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "Add an end date (P582) to the membership → RB Leipzig (Q702455); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
-          "start_year": 2014,
-          "end_year": 2017,
-          "links": {
-            "item": "https://www.wikidata.org/wiki/Q558475",
-            "team": "https://www.wikidata.org/wiki/Q702455",
-            "wikipedia": "https://de.wikipedia.org/wiki/Terrence_Boyd"
           }
         },
         {
@@ -81165,8 +81078,8 @@
           "qid_source": "sitelink",
           "wikipedia_title": "Klaus Gjasula",
           "detail": "Add a 'member of sports team' (P54) statement → TSG 1899 Hoffenheim (Q22707); the player is in the current squad on Wikipedia.",
-          "start_year": null,
-          "end_year": null,
+          "start_year": 2026,
+          "end_year": 2026,
           "links": {
             "team": "https://www.wikidata.org/wiki/Q22707",
             "wikipedia": "https://de.wikipedia.org/wiki/Klaus_Gjasula",
@@ -82001,13 +81914,14 @@
           "kind": "ADD_MEMBERSHIP",
           "player": "Yasin Zor",
           "player_qid": "Q141496690",
-          "qid_source": "search",
-          "wikipedia_title": null,
-          "detail": "Add a 'member of sports team' (P54) statement → TSG 1899 Hoffenheim (Q22707); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.",
-          "start_year": null,
+          "qid_source": "sitelink",
+          "wikipedia_title": "Yasin Zor",
+          "detail": "Add a 'member of sports team' (P54) statement → TSG 1899 Hoffenheim (Q22707); the player is in the current squad on Wikipedia.",
+          "start_year": 2026,
           "end_year": null,
           "links": {
             "team": "https://www.wikidata.org/wiki/Q22707",
+            "wikipedia": "https://de.wikipedia.org/wiki/Yasin_Zor",
             "item": "https://www.wikidata.org/wiki/Q141496690"
           }
         },
@@ -82078,11 +81992,11 @@
         },
         {
           "kind": "NO_WIKIDATA_ITEM",
-          "player": "Kryštof ČížekU19",
+          "player": "Kryštof Čížek",
           "player_qid": null,
           "qid_source": null,
           "wikipedia_title": null,
-          "detail": "'Kryštof ČížekU19' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.",
+          "detail": "'Kryštof Čížek' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.",
           "start_year": null,
           "end_year": null,
           "links": {
@@ -82143,11 +82057,11 @@
         },
         {
           "kind": "NO_WIKIDATA_ITEM",
-          "player": "Nico BiedermannU19",
+          "player": "Nico Biedermann",
           "player_qid": null,
           "qid_source": null,
           "wikipedia_title": null,
-          "detail": "'Nico BiedermannU19' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.",
+          "detail": "'Nico Biedermann' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.",
           "start_year": null,
           "end_year": null,
           "links": {
@@ -82279,7 +82193,7 @@
       "league": "Bundesliga",
       "wikipedia_title": "VfB Stuttgart",
       "squad_size": 55,
-      "wikidata_current": 321,
+      "wikidata_current": 320,
       "error": null,
       "suggestions": [
         {
@@ -84003,21 +83917,6 @@
           "links": {
             "item": "https://www.wikidata.org/wiki/Q21035278",
             "team": "https://www.wikidata.org/wiki/Q4512"
-          }
-        },
-        {
-          "kind": "ADD_END_DATE",
-          "player": "Gonzalo Castro",
-          "player_qid": "Q28239",
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "Add an end date (P582) to the membership → VfB Stuttgart (Q4512); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
-          "start_year": 2018,
-          "end_year": 2021,
-          "links": {
-            "item": "https://www.wikidata.org/wiki/Q28239",
-            "team": "https://www.wikidata.org/wiki/Q4512",
-            "wikipedia": "https://de.wikipedia.org/wiki/Gonzalo_Castro"
           }
         },
         {
@@ -87522,7 +87421,7 @@
       "league": "Bundesliga",
       "wikipedia_title": "Werder Bremen",
       "squad_size": 31,
-      "wikidata_current": 98,
+      "wikidata_current": 96,
       "error": null,
       "suggestions": [
         {
@@ -88107,21 +88006,6 @@
             "item": "https://www.wikidata.org/wiki/Q33179614",
             "team": "https://www.wikidata.org/wiki/Q51976",
             "wikipedia": "https://de.wikipedia.org/wiki/Jannes_Vollert"
-          }
-        },
-        {
-          "kind": "ADD_END_DATE",
-          "player": "Jaroslav Drobný",
-          "player_qid": "Q314661",
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "Add an end date (P582) to the membership → Werder Bremen (Q51976); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
-          "start_year": 2016,
-          "end_year": 2019,
-          "links": {
-            "item": "https://www.wikidata.org/wiki/Q314661",
-            "team": "https://www.wikidata.org/wiki/Q51976",
-            "wikipedia": "https://de.wikipedia.org/wiki/Jaroslav_Drobn%C3%BD_(Fu%C3%9Fballspieler)"
           }
         },
         {
@@ -88872,21 +88756,6 @@
             "team": "https://www.wikidata.org/wiki/Q51976",
             "wikipedia": "https://de.wikipedia.org/wiki/Salim_Musah",
             "item": "https://www.wikidata.org/wiki/Q135393007"
-          }
-        },
-        {
-          "kind": "ADD_END_DATE",
-          "player": "Sambou Yatabaré",
-          "player_qid": "Q27528",
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "Add an end date (P582) to the membership → Werder Bremen (Q51976); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
-          "start_year": 2016,
-          "end_year": 2016,
-          "links": {
-            "item": "https://www.wikidata.org/wiki/Q27528",
-            "team": "https://www.wikidata.org/wiki/Q51976",
-            "wikipedia": "https://de.wikipedia.org/wiki/Sambou_Yatabar%C3%A9"
           }
         },
         {
@@ -91333,7 +91202,7 @@
       "league": "Premier League",
       "wikipedia_title": "Arsenal F.C.",
       "squad_size": 35,
-      "wikidata_current": 178,
+      "wikidata_current": 179,
       "error": null,
       "suggestions": [
         {
@@ -91884,21 +91753,6 @@
             "item": "https://www.wikidata.org/wiki/Q42806515",
             "team": "https://www.wikidata.org/wiki/Q9617",
             "wikipedia": "https://en.wikipedia.org/wiki/Chris_Regis"
-          }
-        },
-        {
-          "kind": "ADD_MEMBERSHIP",
-          "player": "Christos Tzolis",
-          "player_qid": "Q96182871",
-          "qid_source": "sitelink",
-          "wikipedia_title": "Christos Tzolis",
-          "detail": "Add a 'member of sports team' (P54) statement → Arsenal F.C. (Q9617); the player is in the current squad on Wikipedia.",
-          "start_year": 2026,
-          "end_year": null,
-          "links": {
-            "team": "https://www.wikidata.org/wiki/Q9617",
-            "wikipedia": "https://en.wikipedia.org/wiki/Christos_Tzolis",
-            "item": "https://www.wikidata.org/wiki/Q96182871"
           }
         },
         {
@@ -104932,7 +104786,7 @@
       "league": "Premier League",
       "wikipedia_title": "Chelsea F.C.",
       "squad_size": 56,
-      "wikidata_current": 154,
+      "wikidata_current": 153,
       "error": null,
       "suggestions": [
         {
@@ -105125,21 +104979,6 @@
             "item": "https://www.wikidata.org/wiki/Q4764104",
             "team": "https://www.wikidata.org/wiki/Q9616",
             "wikipedia": "https://en.wikipedia.org/wiki/Angus_Douglas"
-          }
-        },
-        {
-          "kind": "ADD_END_DATE",
-          "player": "Baba Rahman",
-          "player_qid": "Q317389",
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
-          "start_year": 2015,
-          "end_year": 2023,
-          "links": {
-            "item": "https://www.wikidata.org/wiki/Q317389",
-            "team": "https://www.wikidata.org/wiki/Q9616",
-            "wikipedia": "https://en.wikipedia.org/wiki/Abdul_Rahman_Baba"
           }
         },
         {
@@ -106512,6 +106351,21 @@
           }
         },
         {
+          "kind": "ADD_MEMBERSHIP",
+          "player": "Olutayo Subuloye",
+          "player_qid": "Q141950721",
+          "qid_source": "search",
+          "wikipedia_title": null,
+          "detail": "Add a 'member of sports team' (P54) statement → Chelsea F.C. (Q9616); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.",
+          "start_year": 2026,
+          "end_year": null,
+          "links": {
+            "team": "https://www.wikidata.org/wiki/Q9616",
+            "wikipedia": "https://en.wikipedia.org/wiki/Olutayo_Subuloye",
+            "item": "https://www.wikidata.org/wiki/Q141950721"
+          }
+        },
+        {
           "kind": "ADD_END_DATE",
           "player": "Omotayo A Fakinlede",
           "player_qid": "Q124169453",
@@ -107082,19 +106936,6 @@
           "qid_source": null,
           "wikipedia_title": null,
           "detail": "'Hudson Sands' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.",
-          "start_year": null,
-          "end_year": null,
-          "links": {
-            "team": "https://www.wikidata.org/wiki/Q9616"
-          }
-        },
-        {
-          "kind": "NO_WIKIDATA_ITEM",
-          "player": "Olutayo Subuloye",
-          "player_qid": null,
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "'Olutayo Subuloye' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.",
           "start_year": null,
           "end_year": null,
           "links": {
@@ -112197,7 +112038,7 @@
       "league": "Premier League",
       "wikipedia_title": "Everton F.C.",
       "squad_size": 22,
-      "wikidata_current": 303,
+      "wikidata_current": 301,
       "error": null,
       "suggestions": [
         {
@@ -113276,21 +113117,6 @@
             "item": "https://www.wikidata.org/wiki/Q55609101",
             "team": "https://www.wikidata.org/wiki/Q5794",
             "wikipedia": "https://en.wikipedia.org/wiki/David_Eaton_(footballer)"
-          }
-        },
-        {
-          "kind": "ADD_END_DATE",
-          "player": "David Henen",
-          "player_qid": "Q12481043",
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "Add an end date (P582) to the membership → Everton F.C. (Q5794); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
-          "start_year": 2015,
-          "end_year": 2018,
-          "links": {
-            "item": "https://www.wikidata.org/wiki/Q12481043",
-            "team": "https://www.wikidata.org/wiki/Q5794",
-            "wikipedia": "https://en.wikipedia.org/wiki/David_Henen"
           }
         },
         {
@@ -114999,21 +114825,6 @@
             "item": "https://www.wikidata.org/wiki/Q6271318",
             "team": "https://www.wikidata.org/wiki/Q5794",
             "wikipedia": "https://en.wikipedia.org/wiki/Jon_O%27Connor"
-          }
-        },
-        {
-          "kind": "ADD_END_DATE",
-          "player": "Jonas Lössl",
-          "player_qid": "Q1670298",
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "Add an end date (P582) to the membership → Everton F.C. (Q5794); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
-          "start_year": 2019,
-          "end_year": 2021,
-          "links": {
-            "item": "https://www.wikidata.org/wiki/Q1670298",
-            "team": "https://www.wikidata.org/wiki/Q5794",
-            "wikipedia": "https://en.wikipedia.org/wiki/Jonas_L%C3%B6ssl"
           }
         },
         {
@@ -116852,7 +116663,7 @@
       "league": "Premier League",
       "wikipedia_title": "Fulham F.C.",
       "squad_size": 30,
-      "wikidata_current": 280,
+      "wikidata_current": 279,
       "error": null,
       "suggestions": [
         {
@@ -121123,21 +120934,6 @@
           }
         },
         {
-          "kind": "ADD_END_DATE",
-          "player": "Yohan Mollo",
-          "player_qid": "Q1362018",
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "Add an end date (P582) to the membership → Fulham F.C. (Q18708); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
-          "start_year": 2017,
-          "end_year": 2018,
-          "links": {
-            "item": "https://www.wikidata.org/wiki/Q1362018",
-            "team": "https://www.wikidata.org/wiki/Q18708",
-            "wikipedia": "https://en.wikipedia.org/wiki/Yohan_Mollo"
-          }
-        },
-        {
           "kind": "ADD_START_DATE",
           "player": "Calvin Bassey",
           "player_qid": "Q97059010",
@@ -121175,7 +120971,7 @@
       "league": "Premier League",
       "wikipedia_title": "Hull City A.F.C.",
       "squad_size": 68,
-      "wikidata_current": 102,
+      "wikidata_current": 103,
       "error": null,
       "suggestions": [
         {
@@ -121519,21 +121315,6 @@
             "item": "https://www.wikidata.org/wiki/Q5112938",
             "team": "https://www.wikidata.org/wiki/Q19477",
             "wikipedia": "https://en.wikipedia.org/wiki/Christopher_Needler"
-          }
-        },
-        {
-          "kind": "ADD_MEMBERSHIP",
-          "player": "Christos Mouzakitis",
-          "player_qid": "Q126031006",
-          "qid_source": "sitelink",
-          "wikipedia_title": "Christos Mouzakitis",
-          "detail": "Add a 'member of sports team' (P54) statement → Hull City A.F.C. (Q19477); the player is in the current squad on Wikipedia.",
-          "start_year": 2026,
-          "end_year": null,
-          "links": {
-            "team": "https://www.wikidata.org/wiki/Q19477",
-            "wikipedia": "https://en.wikipedia.org/wiki/Christos_Mouzakitis",
-            "item": "https://www.wikidata.org/wiki/Q126031006"
           }
         },
         {
@@ -127896,7 +127677,7 @@
           "wikipedia_title": null,
           "detail": "Add an end date (P582) to the membership → Leeds United F.C. (Q1128631); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
           "start_year": 1960,
-          "end_year": null,
+          "end_year": 1961,
           "links": {
             "item": "https://www.wikidata.org/wiki/Q19586097",
             "team": "https://www.wikidata.org/wiki/Q1128631",
@@ -133483,7 +133264,7 @@
       "label": "Manchester City F.C.",
       "league": "Premier League",
       "wikipedia_title": "Manchester City F.C.",
-      "squad_size": 46,
+      "squad_size": 47,
       "wikidata_current": 216,
       "error": null,
       "suggestions": [
@@ -136566,6 +136347,19 @@
             "team": "https://www.wikidata.org/wiki/Q50602",
             "wikipedia": "https://en.wikipedia.org/wiki/Kaden_Braithwaite",
             "item": "https://www.wikidata.org/wiki/Q130360009"
+          }
+        },
+        {
+          "kind": "NO_WIKIDATA_ITEM",
+          "player": "Dexter Oliver",
+          "player_qid": null,
+          "qid_source": null,
+          "wikipedia_title": null,
+          "detail": "'Dexter Oliver' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.",
+          "start_year": null,
+          "end_year": null,
+          "links": {
+            "team": "https://www.wikidata.org/wiki/Q50602"
           }
         }
       ]
@@ -142540,7 +142334,7 @@
       "league": "Premier League",
       "wikipedia_title": "Newcastle United F.C.",
       "squad_size": 41,
-      "wikidata_current": 144,
+      "wikidata_current": 143,
       "error": null,
       "suggestions": [
         {
@@ -142961,21 +142755,6 @@
             "item": "https://www.wikidata.org/wiki/Q5085726",
             "team": "https://www.wikidata.org/wiki/Q18716",
             "wikipedia": "https://en.wikipedia.org/wiki/Charlie_Woollett"
-          }
-        },
-        {
-          "kind": "ADD_END_DATE",
-          "player": "Cheick Tioté",
-          "player_qid": "Q310668",
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "Add an end date (P582) to the membership → Newcastle United F.C. (Q18716); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
-          "start_year": 2010,
-          "end_year": 2017,
-          "links": {
-            "item": "https://www.wikidata.org/wiki/Q310668",
-            "team": "https://www.wikidata.org/wiki/Q18716",
-            "wikipedia": "https://en.wikipedia.org/wiki/Cheick_Tiot%C3%A9"
           }
         },
         {
@@ -144455,7 +144234,7 @@
       "league": "Premier League",
       "wikipedia_title": "Nottingham Forest F.C.",
       "squad_size": 58,
-      "wikidata_current": 213,
+      "wikidata_current": 212,
       "error": null,
       "suggestions": [
         {
@@ -145939,21 +145718,6 @@
             "item": "https://www.wikidata.org/wiki/Q60685969",
             "team": "https://www.wikidata.org/wiki/Q19490",
             "wikipedia": "https://en.wikipedia.org/wiki/Hugh_McLaren_(footballer,_born_1926)"
-          }
-        },
-        {
-          "kind": "ADD_END_DATE",
-          "player": "Hwang Ui-jo",
-          "player_qid": "Q14320553",
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
-          "start_year": 2022,
-          "end_year": 2024,
-          "links": {
-            "item": "https://www.wikidata.org/wiki/Q14320553",
-            "team": "https://www.wikidata.org/wiki/Q19490",
-            "wikipedia": "https://en.wikipedia.org/wiki/Hwang_Ui-jo"
           }
         },
         {
@@ -147988,7 +147752,7 @@
       "league": "Premier League",
       "wikipedia_title": "Sunderland A.F.C.",
       "squad_size": 33,
-      "wikidata_current": 160,
+      "wikidata_current": 159,
       "error": null,
       "suggestions": [
         {
@@ -150221,21 +149985,6 @@
         },
         {
           "kind": "ADD_END_DATE",
-          "player": "Stephanie Roche",
-          "player_qid": "Q7608380",
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "Add an end date (P582) to the membership → Sunderland A.F.C. (Q18739); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
-          "start_year": null,
-          "end_year": null,
-          "links": {
-            "item": "https://www.wikidata.org/wiki/Q7608380",
-            "team": "https://www.wikidata.org/wiki/Q18739",
-            "wikipedia": "https://en.wikipedia.org/wiki/Stephanie_Zambra"
-          }
-        },
-        {
-          "kind": "ADD_END_DATE",
           "player": "Steve Harper",
           "player_qid": "Q312117",
           "qid_source": null,
@@ -152344,16 +152093,16 @@
         },
         {
           "kind": "ADD_MEMBERSHIP",
-          "player": "Lucá Williams-Barnett",
+          "player": "Luca Williams-Barnett",
           "player_qid": "Q133455007",
           "qid_source": "sitelink",
-          "wikipedia_title": "Lucá Williams-Barnett",
+          "wikipedia_title": "Luca Williams-Barnett",
           "detail": "Add a 'member of sports team' (P54) statement → Tottenham Hotspur F.C. (Q18741); the player is in the current squad on Wikipedia.",
           "start_year": 2025,
           "end_year": null,
           "links": {
             "team": "https://www.wikidata.org/wiki/Q18741",
-            "wikipedia": "https://en.wikipedia.org/wiki/Lucá_Williams-Barnett",
+            "wikipedia": "https://en.wikipedia.org/wiki/Luca_Williams-Barnett",
             "item": "https://www.wikidata.org/wiki/Q133455007"
           }
         },

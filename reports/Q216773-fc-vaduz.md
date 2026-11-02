@@ -2,9 +2,9 @@
 
 - Wikidata item: [Q216773](https://www.wikidata.org/wiki/Q216773)
 - Wikipedia article: [FC Vaduz](https://de.wikipedia.org/wiki/FC_Vaduz)
-- Players in Wikipedia squad: 27
+- Players in Wikipedia squad: 28
 - Current members on Wikidata: 38
-- Suggested edits: 63
+- Suggested edits: 64
 
 <details open>
 <summary><strong>Recorded as a current member, but no longer in the squad (37)</strong></summary>
@@ -50,9 +50,10 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (17)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (18)</strong></summary>
 
 - **[Benjamin Büchel](https://www.wikidata.org/wiki/Q168498)** ([WP](https://de.wikipedia.org/wiki/Benjamin_Büchel)) (2018–) — Add a 'member of sports team' (P54) statement → FC Vaduz (Q216773); the player is in the current squad on Wikipedia.
+- **[Corsin Konietzke](https://www.wikidata.org/wiki/Q130286014)** ([WP](https://de.wikipedia.org/wiki/Corsin_Konietzke)) (2026) — Add a 'member of sports team' (P54) statement → FC Vaduz (Q216773); the player is in the current squad on Wikipedia.
 - **[Daniel Kasper](https://www.wikidata.org/wiki/Q139250726)** ([WP](https://de.wikipedia.org/wiki/Daniel_Kasper)) (2026–) — Add a 'member of sports team' (P54) statement → FC Vaduz (Q216773); the player is in the current squad on Wikipedia.
 - **[Dejan Djokic](https://www.wikidata.org/wiki/Q106468627)** ([WP](https://de.wikipedia.org/wiki/Dejan_Djokic)) (2026–) — Add a 'member of sports team' (P54) statement → FC Vaduz (Q216773); the player is in the current squad on Wikipedia.
 - **[Dejan Sorgić](https://www.wikidata.org/wiki/Q1183492)** ([WP](https://de.wikipedia.org/wiki/Dejan_Sorgić)) (2026–) — Add a 'member of sports team' (P54) statement → FC Vaduz (Q216773); the player is in the current squad on Wikipedia.

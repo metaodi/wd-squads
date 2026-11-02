@@ -3,11 +3,11 @@
 - Wikidata item: [Q18739](https://www.wikidata.org/wiki/Q18739)
 - Wikipedia article: [Sunderland A.F.C.](https://en.wikipedia.org/wiki/Sunderland_A.F.C.)
 - Players in Wikipedia squad: 33
-- Current members on Wikidata: 160
-- Suggested edits: 176
+- Current members on Wikidata: 159
+- Suggested edits: 175
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (151)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (150)</strong></summary>
 
 - **[Abby Holmes](https://www.wikidata.org/wiki/Q41435153)** — Add an end date (P582) to the membership → Sunderland A.F.C. (Q18739); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Adam Matthews](https://www.wikidata.org/wiki/Q350383)** ([WP](https://en.wikipedia.org/wiki/Adam_Matthews)) (2015–2019) — Add an end date (P582) to the membership → Sunderland A.F.C. (Q18739); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -137,7 +137,6 @@
 - **[Santiago Vergini](https://www.wikidata.org/wiki/Q3949436)** ([WP](https://en.wikipedia.org/wiki/Santiago_Vergini)) (2015–2016) — Add an end date (P582) to the membership → Sunderland A.F.C. (Q18739); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Sean Wharton](https://www.wikidata.org/wiki/Q50217554)** ([WP](https://en.wikipedia.org/wiki/Sean_Wharton)) (1988–1989) — Add an end date (P582) to the membership → Sunderland A.F.C. (Q18739); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Simon Smith](https://www.wikidata.org/wiki/Q7519793)** ([WP](https://en.wikipedia.org/wiki/Simon_Smith_(footballer))) — Add an end date (P582) to the membership → Sunderland A.F.C. (Q18739); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Stephanie Roche](https://www.wikidata.org/wiki/Q7608380)** ([WP](https://en.wikipedia.org/wiki/Stephanie_Zambra)) — Add an end date (P582) to the membership → Sunderland A.F.C. (Q18739); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Steve Harper](https://www.wikidata.org/wiki/Q312117)** ([WP](https://en.wikipedia.org/wiki/Steve_Harper)) (2016) — Add an end date (P582) to the membership → Sunderland A.F.C. (Q18739); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Ted Bell](https://www.wikidata.org/wiki/Q48816380)** ([WP](https://en.wikipedia.org/wiki/Ted_Bell_(footballer))) (1905–1908) — Add an end date (P582) to the membership → Sunderland A.F.C. (Q18739); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Ted McNeill](https://www.wikidata.org/wiki/Q49160685)** ([WP](https://en.wikipedia.org/wiki/Ted_McNeill)) (1951–1954) — Add an end date (P582) to the membership → Sunderland A.F.C. (Q18739); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

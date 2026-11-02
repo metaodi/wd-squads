@@ -3,8 +3,8 @@
 - Wikidata item: [Q18708](https://www.wikidata.org/wiki/Q18708)
 - Wikipedia article: [Fulham F.C.](https://en.wikipedia.org/wiki/Fulham_F.C.)
 - Players in Wikipedia squad: 30
-- Current members on Wikidata: 280
-- Suggested edits: 288
+- Current members on Wikidata: 279
+- Suggested edits: 287
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (1)</strong></summary>
@@ -37,7 +37,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (268)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (267)</strong></summary>
 
 - **[Aboubakar Kamara](https://www.wikidata.org/wiki/Q18206847)** ([WP](https://en.wikipedia.org/wiki/Aboubakar_Kamara)) (2017–2021) — Add an end date (P582) to the membership → Fulham F.C. (Q18708); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Abraham Wales](https://www.wikidata.org/wiki/Q96313674)** ([WP](https://en.wikipedia.org/wiki/Abraham_Wales_(footballer,_born_1874))) (1904) — Add an end date (P582) to the membership → Fulham F.C. (Q18708); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -306,7 +306,6 @@
 - **[Willie Porter](https://www.wikidata.org/wiki/Q16198192)** ([WP](https://en.wikipedia.org/wiki/Willie_Porter_(English_footballer))) (1902–1904) — Add an end date (P582) to the membership → Fulham F.C. (Q18708); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Willie Walker](https://www.wikidata.org/wiki/Q85815827)** ([WP](https://en.wikipedia.org/wiki/Willie_Walker_(footballer,_born_1891))) (1909–1921) — Add an end date (P582) to the membership → Fulham F.C. (Q18708); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Willie Wood](https://www.wikidata.org/wiki/Q85815831)** ([WP](https://en.wikipedia.org/wiki/Willie_Wood_(footballer))) (1905) — Add an end date (P582) to the membership → Fulham F.C. (Q18708); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Yohan Mollo](https://www.wikidata.org/wiki/Q1362018)** ([WP](https://en.wikipedia.org/wiki/Yohan_Mollo)) (2017–2018) — Add an end date (P582) to the membership → Fulham F.C. (Q18708); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 
 </details>
 

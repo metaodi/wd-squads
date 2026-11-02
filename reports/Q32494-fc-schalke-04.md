@@ -3,8 +3,8 @@
 - Wikidata item: [Q32494](https://www.wikidata.org/wiki/Q32494)
 - Wikipedia article: [FC Schalke 04](https://de.wikipedia.org/wiki/FC_Schalke_04)
 - Players in Wikipedia squad: 27
-- Current members on Wikidata: 146
-- Suggested edits: 163
+- Current members on Wikidata: 145
+- Suggested edits: 162
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (2)</strong></summary>
@@ -41,7 +41,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (141)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (140)</strong></summary>
 
 - **[Ahmed Kutucu](https://www.wikidata.org/wiki/Q59641577)** ([WP](https://de.wikipedia.org/wiki/Ahmed_Kutucu)) (2018–2021) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alban Sabah](https://www.wikidata.org/wiki/Q2637203)** ([WP](https://de.wikipedia.org/wiki/Alban_Sabah)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -128,7 +128,6 @@
 - **[Matthew Hoppe](https://www.wikidata.org/wiki/Q102423455)** ([WP](https://de.wikipedia.org/wiki/Matthew_Hoppe)) (2020–2021) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Maurice Neubauer](https://www.wikidata.org/wiki/Q26216388)** ([WP](https://de.wikipedia.org/wiki/Maurice_Neubauer)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Max Schirschin](https://www.wikidata.org/wiki/Q3302321)** ([WP](https://de.wikipedia.org/wiki/Max_Schirschin)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Michael Gspurning](https://www.wikidata.org/wiki/Q690558)** ([WP](https://de.wikipedia.org/wiki/Michael_Gspurning)) (2015–2016) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Michael Langer](https://www.wikidata.org/wiki/Q78876)** ([WP](https://de.wikipedia.org/wiki/Michael_Langer_(Fu%C3%9Fballspieler))) (2017–2025) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Michael Olczyk](https://www.wikidata.org/wiki/Q47150731)** ([WP](https://de.wikipedia.org/wiki/Michael_Olczyk)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Michael Stahl](https://www.wikidata.org/wiki/Q1929452)** ([WP](https://de.wikipedia.org/wiki/Michael_Stahl_(Fu%C3%9Fballspieler))) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
