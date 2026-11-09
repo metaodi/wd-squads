@@ -2,19 +2,12 @@
 
 - Wikidata item: [Q136398](https://www.wikidata.org/wiki/Q136398)
 - Wikipedia article: [ZSC Lions](https://de.wikipedia.org/wiki/ZSC_Lions)
-- Players in Wikipedia squad: 27
+- Players in Wikipedia squad: 25
 - Current members on Wikidata: 162
-- Suggested edits: 171
+- Suggested edits: 172
 
 <details open>
-<summary><strong>Membership marked ended, but player is in the current squad (1)</strong></summary>
-
-- **[Alessandro Segafredo](https://www.wikidata.org/wiki/Q81906861)** — Wikidata records this membership as ended (P582 set), but the player is in the current squad on Wikipedia. They may have returned, or the end date may be wrong. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-
-</details>
-
-<details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (153)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (154)</strong></summary>
 
 - **[Alain Reist](https://www.wikidata.org/wiki/Q2830214)** ([WP](https://en.wikipedia.org/wiki/Alain_Reist)) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alexei Krutov](https://www.wikidata.org/wiki/Q690570)** ([WP](https://de.wikipedia.org/wiki/Alexei_Wladimirowitsch_Krutow)) (2007–2011) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -43,7 +36,9 @@
 - **[Daniel Schnyder](https://www.wikidata.org/wiki/Q1671225)** ([WP](https://de.wikipedia.org/wiki/Daniel_Schnyder_(Eishockeyspieler))) (2004–2016) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Daniel Steiner](https://www.wikidata.org/wiki/Q681498)** ([WP](https://de.wikipedia.org/wiki/Daniel_Steiner_(Eishockeyspieler))) (2005–2007) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Dario Kostović](https://www.wikidata.org/wiki/Q520335)** ([WP](https://de.wikipedia.org/wiki/Dario_Kostovi%C4%87)) (2009–2010) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Dario Trutmann](https://www.wikidata.org/wiki/Q3016151)** ([WP](https://de.wikipedia.org/wiki/Dario_Trutmann)) (2019–2026) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Dave Maguire](https://www.wikidata.org/wiki/Q60169496)** ([WP](https://de.wikipedia.org/wiki/Dave_Maguire)) (1953–1955) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Denis Hollenstein](https://www.wikidata.org/wiki/Q1187419)** ([WP](https://de.wikipedia.org/wiki/Denis_Hollenstein)) (2018–2026) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Dino Stecher](https://www.wikidata.org/wiki/Q3028403)** ([WP](https://de.wikipedia.org/wiki/Dino_Stecher)) (1994–1998) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Domenic Pittis](https://www.wikidata.org/wiki/Q547907)** ([WP](https://de.wikipedia.org/wiki/Domenico_Pittis)) (2008–2012) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Dustin Brown](https://www.wikidata.org/wiki/Q441047)** ([WP](https://de.wikipedia.org/wiki/Dustin_Brown_(Eishockeyspieler))) (2012) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -151,16 +146,15 @@
 - **[Sean Blanchard](https://www.wikidata.org/wiki/Q2262089)** ([WP](https://de.wikipedia.org/wiki/Sean_Blanchard)) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Sergei Pryakhin](https://www.wikidata.org/wiki/Q2510701)** ([WP](https://de.wikipedia.org/wiki/Sergei_Wassiljewitsch_Prjachin)) (1991–1992) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Severin Blindenbacher](https://www.wikidata.org/wiki/Q347630)** ([WP](https://de.wikipedia.org/wiki/Severin_Blindenbacher)) (2011–2020) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Simon Knak](https://www.wikidata.org/wiki/Q104648678)** ([WP](https://de.wikipedia.org/wiki/Simon_Knak)) (2026–) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Steve McCarthy](https://www.wikidata.org/wiki/Q665476)** ([WP](https://de.wikipedia.org/wiki/Steve_McCarthy)) (2013–2014) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Sven Helfenstein](https://www.wikidata.org/wiki/Q2371119)** ([WP](https://de.wikipedia.org/wiki/Sven_Helfenstein)) (2003–2007) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Thibaut Monnet](https://www.wikidata.org/wiki/Q390685)** ([WP](https://de.wikipedia.org/wiki/Thibaut_Monnet)) (2007–2013) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Thierry Paterlini](https://www.wikidata.org/wiki/Q680143)** ([WP](https://de.wikipedia.org/wiki/Thierry_Paterlini)) (2010–2011) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Thomas Papp](https://www.wikidata.org/wiki/Q3525461)** — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Thomas Ziegler](https://www.wikidata.org/wiki/Q439654)** ([WP](https://de.wikipedia.org/wiki/Thomas_Ziegler_(Eishockeyspieler))) (2010–2012) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Tim Berni](https://www.wikidata.org/wiki/Q78747531)** ([WP](https://en.wikipedia.org/wiki/Tim_Berni)) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Tim Ramholt](https://www.wikidata.org/wiki/Q683824)** ([WP](https://de.wikipedia.org/wiki/Tim_Ramholt)) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Urs Lott](https://www.wikidata.org/wiki/Q935087)** ([WP](https://de.wikipedia.org/wiki/Urs_Lott)) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Vinzenz Rohrer](https://www.wikidata.org/wiki/Q125906913)** ([WP](https://de.wikipedia.org/wiki/Vinzenz_Rohrer)) (2023–2026) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Vitali Lakhmatov](https://www.wikidata.org/wiki/Q3561171)** — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Vjeran Ivanković](https://www.wikidata.org/wiki/Q1793488)** ([WP](https://de.wikipedia.org/wiki/Vjeran_Ivankovi%C4%87)) (2002) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Vladimir Krutov](https://www.wikidata.org/wiki/Q504942)** ([WP](https://de.wikipedia.org/wiki/Wladimir_Jewgenjewitsch_Krutow)) (1990–1992) — Add an end date (P582) to the membership → ZSC Lions (Q136398); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -173,16 +167,14 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (15)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (13)</strong></summary>
 
 - **[Christian Marti](https://www.wikidata.org/wiki/Q5109885)** ([WP](https://de.wikipedia.org/wiki/Christian_Marti_(Eishockeyspieler))) (2016–) — Add a 'member of sports team' (P54) statement → ZSC Lions (Q136398); the player is in the current squad on Wikipedia.
-- **[Daniel Olsson](https://www.wikidata.org/wiki/Q105747133)** ([WP](https://en.wikipedia.org/wiki/Daniel_Olsson)) — Add a 'member of sports team' (P54) statement → ZSC Lions (Q136398); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Daniil Ustinkov](https://www.wikidata.org/wiki/Q140202723)** — Add a 'member of sports team' (P54) statement → ZSC Lions (Q136398); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Denis Malgin](https://www.wikidata.org/wiki/Q563784)** ([WP](https://de.wikipedia.org/wiki/Denis_Malgin)) (2023–) — Add a 'member of sports team' (P54) statement → ZSC Lions (Q136398); the player is in the current squad on Wikipedia.
 - **[Derek Grant](https://www.wikidata.org/wiki/Q1200037)** ([WP](https://de.wikipedia.org/wiki/Derek_Grant_(Eishockeyspieler,_1990))) (2023–) — Add a 'member of sports team' (P54) statement → ZSC Lions (Q136398); the player is in the current squad on Wikipedia.
-- **[Johan Sundström](https://www.wikidata.org/wiki/Q522646)** ([WP](https://de.wikipedia.org/wiki/Johan_Sundström)) (2026–) — Add a 'member of sports team' (P54) statement → ZSC Lions (Q136398); the player is in the current squad on Wikipedia.
 - **[Juho Lammikko](https://www.wikidata.org/wiki/Q15936031)** ([WP](https://de.wikipedia.org/wiki/Juho_Lammikko)) (2026–) — Add a 'member of sports team' (P54) statement → ZSC Lions (Q136398); the player is in the current squad on Wikipedia.
 - **[Justin Sigrist](https://www.wikidata.org/wiki/Q131390278)** — Add a 'member of sports team' (P54) statement → ZSC Lions (Q136398); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Malte Strömwall](https://www.wikidata.org/wiki/Q16225315)** ([WP](https://en.wikipedia.org/wiki/Malte_Str%C3%B6mwall)) — Add a 'member of sports team' (P54) statement → ZSC Lions (Q136398); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Mikko Lehtonen](https://www.wikidata.org/wiki/Q15935085)** ([WP](https://de.wikipedia.org/wiki/Mikko_Lehtonen_(Eishockeyspieler,_1994))) (2022–) — Add a 'member of sports team' (P54) statement → ZSC Lions (Q136398); the player is in the current squad on Wikipedia.
 - **[Nicolas Baechler](https://www.wikidata.org/wiki/Q131390290)** ([WP](https://de.wikipedia.org/wiki/Nicolas_Baechler)) — Add a 'member of sports team' (P54) statement → ZSC Lions (Q136398); the player is in the current squad on Wikipedia.
 - **[Robin Zumbühl](https://www.wikidata.org/wiki/Q131390511)** — Add a 'member of sports team' (P54) statement → ZSC Lions (Q136398); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
@@ -194,9 +186,18 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no Wikidata item could be found (2)</strong></summary>
+<summary><strong>Current member, but the membership has no start date (1)</strong></summary>
+
+- **[Tim Berni](https://www.wikidata.org/wiki/Q78747531)** ([WP](https://en.wikipedia.org/wiki/Tim_Berni)) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+
+</details>
+
+<details open>
+<summary><strong>In current squad, but no Wikidata item could be found (4)</strong></summary>
 
 - **Jan Schwendeler** — 'Jan Schwendeler' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Timo Bünzli** — 'Timo Bünzli' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Kimo Gruber** — 'Kimo Gruber' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Lorin Grüter** — 'Lorin Grüter' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Nino Niedermann** — 'Nino Niedermann' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 
 </details>

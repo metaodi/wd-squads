@@ -3,8 +3,8 @@
 - Wikidata item: [Q32494](https://www.wikidata.org/wiki/Q32494)
 - Wikipedia article: [FC Schalke 04](https://de.wikipedia.org/wiki/FC_Schalke_04)
 - Players in Wikipedia squad: 27
-- Current members on Wikidata: 145
-- Suggested edits: 162
+- Current members on Wikidata: 144
+- Suggested edits: 161
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (2)</strong></summary>
@@ -41,7 +41,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (140)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (139)</strong></summary>
 
 - **[Ahmed Kutucu](https://www.wikidata.org/wiki/Q59641577)** ([WP](https://de.wikipedia.org/wiki/Ahmed_Kutucu)) (2018–2021) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alban Sabah](https://www.wikidata.org/wiki/Q2637203)** ([WP](https://de.wikipedia.org/wiki/Alban_Sabah)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -167,7 +167,6 @@
 - **[Ulrich Pierenkämper](https://www.wikidata.org/wiki/Q2476464)** ([WP](https://de.wikipedia.org/wiki/Ulrich_Pierenk%C3%A4mper)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Ulrich Schröder](https://www.wikidata.org/wiki/Q32406472)** ([WP](https://de.wikipedia.org/wiki/Ulrich_Schr%C3%B6der_(Fu%C3%9Fballspieler))) (1979–1981) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Valentin Przybylski](https://www.wikidata.org/wiki/Q2508429)** ([WP](https://de.wikipedia.org/wiki/Valentin_Przybylski)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Waldemar Gerhardt](https://www.wikidata.org/wiki/Q2541321)** ([WP](https://de.wikipedia.org/wiki/Waldemar_Gerhardt)) (1957–1965) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Waldemar Słomiany](https://www.wikidata.org/wiki/Q187839)** ([WP](https://de.wikipedia.org/wiki/Waldemar_Slomiany)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Walter Berg](https://www.wikidata.org/wiki/Q1370530)** ([WP](https://de.wikipedia.org/wiki/Walter_Berg)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Walter Klimmek](https://www.wikidata.org/wiki/Q1726759)** ([WP](https://de.wikipedia.org/wiki/Walter_Klimmek)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

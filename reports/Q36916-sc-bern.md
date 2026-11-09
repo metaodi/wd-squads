@@ -4,29 +4,10 @@
 - Wikipedia article: [SC Bern](https://de.wikipedia.org/wiki/SC_Bern)
 - Players in Wikipedia squad: 30
 - Current members on Wikidata: 193
-- Suggested edits: 217
+- Suggested edits: 219
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (13)</strong></summary>
-
-- **[Adam Reideborn](https://www.wikidata.org/wiki/Q18274666)** ([WP](https://en.wikipedia.org/wiki/Adam_Reideborn)) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Anton Lindholm](https://www.wikidata.org/wiki/Q16229499)** ([WP](https://de.wikipedia.org/wiki/Anton_Lindholm)) (2024–) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia.
-- **[Emil Bemström](https://www.wikidata.org/wiki/Q31146116)** ([WP](https://de.wikipedia.org/wiki/Emil_Bemström)) (2025–) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia.
-- **[Louis Füllemann](https://www.wikidata.org/wiki/Q81902997)** — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Michael Sgarbossa](https://www.wikidata.org/wiki/Q64488)** ([WP](https://de.wikipedia.org/wiki/Michael_Sgarbossa)) (2026–) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia.
-- **[Miro Aaltonen](https://www.wikidata.org/wiki/Q4354029)** ([WP](https://en.wikipedia.org/wiki/Miro_Aaltonen)) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Romain Loeffel](https://www.wikidata.org/wiki/Q3440699)** ([WP](https://de.wikipedia.org/wiki/Romain_Loeffel)) (2022–) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia.
-- **[Sandro Zurkirchen](https://www.wikidata.org/wiki/Q16600160)** ([WP](https://de.wikipedia.org/wiki/Sandro_Zurkirchen)) (2025–) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia.
-- **[Simon Kindschi](https://www.wikidata.org/wiki/Q28547059)** ([WP](https://de.wikipedia.org/wiki/Simon_Kindschi)) (2023–) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia.
-- **[Sonny Milano](https://www.wikidata.org/wiki/Q16229770)** ([WP](https://de.wikipedia.org/wiki/Sonny_Milano)) (2026–) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia.
-- **[Thierry Schild](https://www.wikidata.org/wiki/Q81906798)** — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Victor Ejdsell](https://www.wikidata.org/wiki/Q19976519)** ([WP](https://en.wikipedia.org/wiki/Victor_Ejdsell)) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Waltteri Merelä](https://www.wikidata.org/wiki/Q61103011)** ([WP](https://en.wikipedia.org/wiki/Waltteri_Merel%C3%A4)) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-
-</details>
-
-<details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (187)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (189)</strong></summary>
 
 - **[Adrian Brunner](https://www.wikidata.org/wiki/Q209014)** ([WP](https://de.wikipedia.org/wiki/Adrian_Brunner)) (2011–2012) — Add an end date (P582) to the membership → SC Bern (Q36916); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alain Berger](https://www.wikidata.org/wiki/Q2636358)** ([WP](https://de.wikipedia.org/wiki/Alain_Berger_(Eishockeyspieler))) (2012–2022) — Add an end date (P582) to the membership → SC Bern (Q36916); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -103,6 +84,7 @@
 - **[Jeremi Gerber](https://www.wikidata.org/wiki/Q94085593)** ([WP](https://de.wikipedia.org/wiki/Jeremi_Gerber)) (2016–2022) — Add an end date (P582) to the membership → SC Bern (Q36916); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Joel Kwiatkowski](https://www.wikidata.org/wiki/Q444527)** ([WP](https://de.wikipedia.org/wiki/Joel_Kwiatkowski)) (2010–2012) — Add an end date (P582) to the membership → SC Bern (Q36916); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[John Fritsche Jr.](https://www.wikidata.org/wiki/Q6234284)** ([WP](https://de.wikipedia.org/wiki/John_Fritsche_junior)) (2011) — Add an end date (P582) to the membership → SC Bern (Q36916); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Joël Vermin](https://www.wikidata.org/wiki/Q533021)** ([WP](https://de.wikipedia.org/wiki/Jo%C3%ABl_Vermin)) (2022–2026) — Add an end date (P582) to the membership → SC Bern (Q36916); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Julian Schmutz](https://www.wikidata.org/wiki/Q17736507)** ([WP](https://de.wikipedia.org/wiki/Julian_Schmutz)) (–2013) — Add an end date (P582) to the membership → SC Bern (Q36916); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Julian Walker](https://www.wikidata.org/wiki/Q763203)** ([WP](https://de.wikipedia.org/wiki/Julian_Walker)) (–2005) — Add an end date (P582) to the membership → SC Bern (Q36916); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Justin Krueger](https://www.wikidata.org/wiki/Q823355)** ([WP](https://de.wikipedia.org/wiki/Justin_Krueger)) (2013–2020) — Add an end date (P582) to the membership → SC Bern (Q36916); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -166,6 +148,7 @@
 - **[Pietro Cunti](https://www.wikidata.org/wiki/Q2094402)** ([WP](https://de.wikipedia.org/wiki/Pietro_Cunti)) (1987–1991) — Add an end date (P582) to the membership → SC Bern (Q36916); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Raeto Raffainer](https://www.wikidata.org/wiki/Q3928919)** ([WP](https://de.wikipedia.org/wiki/Raeto_Raffainer)) (2005–2008) — Add an end date (P582) to the membership → SC Bern (Q36916); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Raimo Summanen](https://www.wikidata.org/wiki/Q1390481)** ([WP](https://de.wikipedia.org/wiki/Raimo_Summanen)) — Add an end date (P582) to the membership → SC Bern (Q36916); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Ramon Untersander](https://www.wikidata.org/wiki/Q2130267)** ([WP](https://de.wikipedia.org/wiki/Ramon_Untersander)) (2015–2026) — Add an end date (P582) to the membership → SC Bern (Q36916); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Ramzi Abid](https://www.wikidata.org/wiki/Q694592)** ([WP](https://de.wikipedia.org/wiki/Ramzi_Abid)) (2007–2009) — Add an end date (P582) to the membership → SC Bern (Q36916); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Reijo Ruotsalainen](https://www.wikidata.org/wiki/Q674898)** ([WP](https://de.wikipedia.org/wiki/Reijo_Ruotsalainen)) (1994–1995) — Add an end date (P582) to the membership → SC Bern (Q36916); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Renato Tosio](https://www.wikidata.org/wiki/Q328223)** ([WP](https://de.wikipedia.org/wiki/Renato_Tosio)) (1987–2001) — Add an end date (P582) to the membership → SC Bern (Q36916); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -219,30 +202,49 @@
 </details>
 
 <details open>
-<summary><strong>Current member, but the membership has no start date (6)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (13)</strong></summary>
+
+- **[Anton Lindholm](https://www.wikidata.org/wiki/Q16229499)** ([WP](https://de.wikipedia.org/wiki/Anton_Lindholm)) (2024–) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia.
+- **[Davyd Barandun](https://www.wikidata.org/wiki/Q47044558)** ([WP](https://de.wikipedia.org/wiki/Davyd_Barandun)) (2026–) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia.
+- **[Emil Bemström](https://www.wikidata.org/wiki/Q31146116)** ([WP](https://de.wikipedia.org/wiki/Emil_Bemström)) (2025–) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia.
+- **[Louis Füllemann](https://www.wikidata.org/wiki/Q81902997)** — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Miro Aaltonen](https://www.wikidata.org/wiki/Q4354029)** ([WP](https://en.wikipedia.org/wiki/Miro_Aaltonen)) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Paul Mottard](https://www.wikidata.org/wiki/Q136147261)** — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Rodrigo Ābols](https://www.wikidata.org/wiki/Q19356871)** ([WP](https://de.wikipedia.org/wiki/Rodrigo_Ābols)) (2026–) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia.
+- **[Rodwin Dionicio](https://www.wikidata.org/wiki/Q81902625)** — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Sandro Zurkirchen](https://www.wikidata.org/wiki/Q16600160)** ([WP](https://de.wikipedia.org/wiki/Sandro_Zurkirchen)) (2025–) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia.
+- **[Simon Kindschi](https://www.wikidata.org/wiki/Q28547059)** ([WP](https://de.wikipedia.org/wiki/Simon_Kindschi)) (2023–) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia.
+- **[Sonny Milano](https://www.wikidata.org/wiki/Q16229770)** ([WP](https://de.wikipedia.org/wiki/Sonny_Milano)) (2026–) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia.
+- **[Thierry Schild](https://www.wikidata.org/wiki/Q81906798)** — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Waltteri Merelä](https://www.wikidata.org/wiki/Q61103011)** ([WP](https://en.wikipedia.org/wiki/Waltteri_Merel%C3%A4)) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+
+</details>
+
+<details open>
+<summary><strong>Current member, but the membership has no start date (4)</strong></summary>
 
 - **[Benjamin Baumgartner](https://www.wikidata.org/wiki/Q65030293)** ([WP](https://en.wikipedia.org/wiki/Benjamin_Baumgartner)) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Joël Vermin](https://www.wikidata.org/wiki/Q533021)** ([WP](https://de.wikipedia.org/wiki/Joël_Vermin)) (2022–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
 - **[Marco Müller](https://www.wikidata.org/wiki/Q29512404)** ([WP](https://de.wikipedia.org/wiki/Marco_Müller_(Eishockeyspieler,_1994))) (2025–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
-- **[Ramon Untersander](https://www.wikidata.org/wiki/Q2130267)** ([WP](https://de.wikipedia.org/wiki/Ramon_Untersander)) (2015–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
 - **[Samuel Kreis](https://www.wikidata.org/wiki/Q15843907)** ([WP](https://de.wikipedia.org/wiki/Samuel_Kreis)) (2023–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
 - **[Tristan Scherwey](https://www.wikidata.org/wiki/Q783694)** ([WP](https://de.wikipedia.org/wiki/Tristan_Scherwey)) (2007–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
 
 </details>
 
 <details open>
-<summary><strong>In current squad, but no Wikidata item could be found (11)</strong></summary>
+<summary><strong>In current squad, but no Wikidata item could be found (13)</strong></summary>
 
 - **Alain Graf** — 'Alain Graf' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Alexander Jakowenko** — 'Alexander Jakowenko' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Andri Henauer** — 'Andri Henauer' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Christof von Burg** — 'Christof von Burg' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Connor Hughes** — 'Connor Hughes' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Dario Rohrbach** — 'Dario Rohrbach' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Fabian Ritzmann** — 'Fabian Ritzmann' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Hardy Häman Aktell** — 'Hardy Häman Aktell' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Ian Mitchell** — 'Ian Mitchell' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Joel Grossniklaus** — 'Joel Grossniklaus' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Marc Marchon** — 'Marc Marchon' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Marco Lehmann** — 'Marco Lehmann' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Mats Alge** — 'Mats Alge' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Nic Balestra** — 'Nic Balestra' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Nils Rhyn** — 'Nils Rhyn' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Noah Fuss** — 'Noah Fuss' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Rolands Naglis** — 'Rolands Naglis' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 
 </details>

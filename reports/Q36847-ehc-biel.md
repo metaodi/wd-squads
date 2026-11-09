@@ -2,9 +2,9 @@
 
 - Wikidata item: [Q36847](https://www.wikidata.org/wiki/Q36847)
 - Wikipedia article: [EHC Biel](https://de.wikipedia.org/wiki/EHC_Biel)
-- Players in Wikipedia squad: 28
+- Players in Wikipedia squad: 29
 - Current members on Wikidata: 236
-- Suggested edits: 262
+- Suggested edits: 263
 
 <details open>
 <summary><strong>Recorded as a current member, but no longer in the squad (234)</strong></summary>
@@ -253,13 +253,13 @@
 - **[Harri Säteri](https://www.wikidata.org/wiki/Q3034189)** ([WP](https://de.wikipedia.org/wiki/Harri_Säteri)) (2022–) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia.
 - **[Jere Sallinen](https://www.wikidata.org/wiki/Q3177268)** ([WP](https://en.wikipedia.org/wiki/Jere_Sallinen)) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Johnny Kneubuehler](https://www.wikidata.org/wiki/Q116077286)** — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Joël Vermin](https://www.wikidata.org/wiki/Q533021)** ([WP](https://de.wikipedia.org/wiki/Joël_Vermin)) (2026–) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia.
 - **[Lias Andersson](https://www.wikidata.org/wiki/Q23926009)** ([WP](https://de.wikipedia.org/wiki/Lias_Andersson)) (2024–) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia.
 - **[Linus Hultström](https://www.wikidata.org/wiki/Q5816899)** ([WP](https://en.wikipedia.org/wiki/Linus_Hultstr%C3%B6m)) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Luis Janett](https://www.wikidata.org/wiki/Q141688775)** — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Marcus Sylvegård](https://www.wikidata.org/wiki/Q58002263)** ([WP](https://en.wikipedia.org/wiki/Marcus_Sylveg%C3%A5rd)) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Miro Zryd](https://www.wikidata.org/wiki/Q30235475)** ([WP](https://de.wikipedia.org/wiki/Miro_Zryd)) (2024–) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia.
 - **[Petr Čajka](https://www.wikidata.org/wiki/Q81417287)** ([WP](https://en.wikipedia.org/wiki/Petr_%C4%8Cajka)) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Rodwin Dionicio](https://www.wikidata.org/wiki/Q81902625)** — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Toni Rajala](https://www.wikidata.org/wiki/Q139756)** ([WP](https://de.wikipedia.org/wiki/Toni_Rajala)) (2016–) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia.
 - **[Viktor Lööv](https://www.wikidata.org/wiki/Q6381352)** ([WP](https://en.wikipedia.org/wiki/Viktor_L%C3%B6%C3%B6v)) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Yanik Burren](https://www.wikidata.org/wiki/Q47037000)** ([WP](https://de.wikipedia.org/wiki/Yanik_Burren)) (2023–) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia.
@@ -275,8 +275,9 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no Wikidata item could be found (12)</strong></summary>
+<summary><strong>In current squad, but no Wikidata item could be found (13)</strong></summary>
 
+- **Alexander Jakowenko** — 'Alexander Jakowenko' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Gaël Christe** — 'Gaël Christe' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Guillaume Kaser** — 'Guillaume Kaser' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Jérémie Bärtschi** — 'Jérémie Bärtschi' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.

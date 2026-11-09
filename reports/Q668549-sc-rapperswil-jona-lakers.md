@@ -2,9 +2,9 @@
 
 - Wikidata item: [Q668549](https://www.wikidata.org/wiki/Q668549)
 - Wikipedia article: [SC Rapperswil-Jona Lakers](https://de.wikipedia.org/wiki/SC_Rapperswil-Jona_Lakers)
-- Players in Wikipedia squad: 29
+- Players in Wikipedia squad: 28
 - Current members on Wikidata: 132
-- Suggested edits: 161
+- Suggested edits: 160
 
 <details open>
 <summary><strong>Recorded as a current member, but no longer in the squad (132)</strong></summary>
@@ -145,16 +145,15 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (18)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (17)</strong></summary>
 
 - **[Dominic Lammer](https://www.wikidata.org/wiki/Q1237597)** ([WP](https://de.wikipedia.org/wiki/Dominic_Lammer)) (2021–) — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia.
 - **[Ivars Punnenovs](https://www.wikidata.org/wiki/Q15238436)** ([WP](https://de.wikipedia.org/wiki/Ivars_Punnenovs)) (2012–2015) — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia.
 - **[Jacob Larsson](https://www.wikidata.org/wiki/Q19518913)** ([WP](https://de.wikipedia.org/wiki/Jacob_Larsson_(Eishockeyspieler))) (2024–) — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia.
 - **[Jan Hornecker](https://www.wikidata.org/wiki/Q81903686)** — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Jonas Taibel](https://www.wikidata.org/wiki/Q81907445)** — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Julius Honka](https://www.wikidata.org/wiki/Q16236780)** ([WP](https://de.wikipedia.org/wiki/Julius_Honka)) — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia.
+- **[Julius Honka](https://www.wikidata.org/wiki/Q16236780)** ([WP](https://de.wikipedia.org/wiki/Julius_Honka)) (2025–2026) — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia.
 - **[Lawrence Pilut](https://www.wikidata.org/wiki/Q16224655)** ([WP](https://en.wikipedia.org/wiki/Lawrence_Pilut)) — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Malte Strömwall](https://www.wikidata.org/wiki/Q16225315)** ([WP](https://en.wikipedia.org/wiki/Malte_Str%C3%B6mwall)) — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Mauro Dufner](https://www.wikidata.org/wiki/Q24951379)** ([WP](https://de.wikipedia.org/wiki/Mauro_Dufner)) (2025–) — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia.
 - **[Melvin Nyffeler](https://www.wikidata.org/wiki/Q28740072)** ([WP](https://de.wikipedia.org/wiki/Melvin_Nyffeler)) — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia.
 - **[Nicklas Jensen](https://www.wikidata.org/wiki/Q1253280)** ([WP](https://de.wikipedia.org/wiki/Nicklas_Jensen)) (2022–) — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia.

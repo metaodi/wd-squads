@@ -3,8 +3,8 @@
 - Wikidata item: [Q201360](https://www.wikidata.org/wiki/Q201360)
 - Wikipedia article: [Grasshopper Club Zürich](https://de.wikipedia.org/wiki/Grasshopper_Club_Zürich)
 - Players in Wikipedia squad: 34
-- Current members on Wikidata: 62
-- Suggested edits: 90
+- Current members on Wikidata: 61
+- Suggested edits: 89
 
 <details open>
 <summary><strong>In current squad, but no membership statement on Wikidata (12)</strong></summary>
@@ -25,10 +25,9 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (57)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (56)</strong></summary>
 
 - **[Alban Pnishi](https://www.wikidata.org/wiki/Q20873461)** ([WP](https://en.wikipedia.org/wiki/Alban_Pnishi)) — Add an end date (P582) to the membership → Grasshopper Club Zürich (Q201360); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Albion Avdijaj](https://www.wikidata.org/wiki/Q16977436)** ([WP](https://de.wikipedia.org/wiki/Albion_Avdijaj)) (2017–2019) — Add an end date (P582) to the membership → Grasshopper Club Zürich (Q201360); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alexandre Barthe](https://www.wikidata.org/wiki/Q946477)** ([WP](https://en.wikipedia.org/wiki/Alexandre_Barthe)) — Add an end date (P582) to the membership → Grasshopper Club Zürich (Q201360); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alfred Emuejeraye](https://www.wikidata.org/wiki/Q4722640)** ([WP](https://en.wikipedia.org/wiki/Alfred_Emuejeraye)) — Add an end date (P582) to the membership → Grasshopper Club Zürich (Q201360); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Amel Rustemoski](https://www.wikidata.org/wiki/Q63062454)** ([WP](https://de.wikipedia.org/wiki/Amel_Rustemoski)) (2018–2021) — Add an end date (P582) to the membership → Grasshopper Club Zürich (Q201360); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

@@ -2,9 +2,9 @@
 
 - Wikidata item: [Q9617](https://www.wikidata.org/wiki/Q9617)
 - Wikipedia article: [Arsenal F.C.](https://en.wikipedia.org/wiki/Arsenal_F.C.)
-- Players in Wikipedia squad: 35
+- Players in Wikipedia squad: 36
 - Current members on Wikidata: 179
-- Suggested edits: 165
+- Suggested edits: 166
 
 <details open>
 <summary><strong>Recorded as a current member, but no longer in the squad (154)</strong></summary>
@@ -102,6 +102,7 @@
 - **[John Ryan](https://www.wikidata.org/wiki/Q6256071)** ([WP](https://en.wikipedia.org/wiki/John_Ryan_(footballer,_born_1947))) (1964–1965) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Jordan Nobbs](https://www.wikidata.org/wiki/Q10513796)** ([WP](https://en.wikipedia.org/wiki/Jordan_Nobbs)) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Josephine Henning](https://www.wikidata.org/wiki/Q529225)** ([WP](https://en.wikipedia.org/wiki/Josephine_Henning)) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Josh Robinson](https://www.wikidata.org/wiki/Q137848843)** ([WP](https://en.wikipedia.org/wiki/Josh_Robinson_(footballer))) (2024–2025) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Julie Fleeting](https://www.wikidata.org/wiki/Q273681)** ([WP](https://en.wikipedia.org/wiki/Julie_Fleeting)) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Kevin Kennerley](https://www.wikidata.org/wiki/Q6396681)** ([WP](https://en.wikipedia.org/wiki/Kevin_Kennerley)) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Lawrie Madden](https://www.wikidata.org/wiki/Q6504851)** ([WP](https://en.wikipedia.org/wiki/Lawrie_Madden)) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -131,7 +132,6 @@
 - **[Peter Davies](https://www.wikidata.org/wiki/Q39078914)** ([WP](https://en.wikipedia.org/wiki/Peter_Davies_(footballer,_born_1936))) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Peter Mortimer](https://www.wikidata.org/wiki/Q7175962)** ([WP](https://en.wikipedia.org/wiki/Peter_Mortimer_(footballer))) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Phil Kelso](https://www.wikidata.org/wiki/Q2067450)** ([WP](https://en.wikipedia.org/wiki/Phil_Kelso)) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Q137848843](https://www.wikidata.org/wiki/Q137848843)** — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Ray Bloomfield](https://www.wikidata.org/wiki/Q7297204)** ([WP](https://en.wikipedia.org/wiki/Ray_Bloomfield)) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Ray Lee](https://www.wikidata.org/wiki/Q61772122)** ([WP](https://en.wikipedia.org/wiki/Ray_Lee)) (1988–1990) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Ray Swallow](https://www.wikidata.org/wiki/Q7298174)** ([WP](https://en.wikipedia.org/wiki/Ray_Swallow)) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -167,10 +167,11 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (10)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (11)</strong></summary>
 
 - **[Andre Harriman-Annous](https://www.wikidata.org/wiki/Q136672473)** ([WP](https://en.wikipedia.org/wiki/Andre_Harriman-Annous)) (2025–) — Add a 'member of sports team' (P54) statement → Arsenal F.C. (Q9617); the player is in the current squad on Wikipedia.
 - **[Brando Bailey-Joseph](https://www.wikidata.org/wiki/Q137921069)** ([WP](https://en.wikipedia.org/wiki/Brando_Bailey-Joseph)) (2026–) — Add a 'member of sports team' (P54) statement → Arsenal F.C. (Q9617); the player is in the current squad on Wikipedia.
+- **[Ceadach O'Neill](https://www.wikidata.org/wiki/Q127703410)** ([WP](https://en.wikipedia.org/wiki/Ceadach_O'Neill)) (2026–) — Add a 'member of sports team' (P54) statement → Arsenal F.C. (Q9617); the player is in the current squad on Wikipedia.
 - **[Charles Sagoe Jr](https://www.wikidata.org/wiki/Q122842417)** ([WP](https://en.wikipedia.org/wiki/Charles_Sagoe_Jr)) (2023–) — Add a 'member of sports team' (P54) statement → Arsenal F.C. (Q9617); the player is in the current squad on Wikipedia.
 - **[Ife Ibrahim](https://www.wikidata.org/wiki/Q137920955)** ([WP](https://en.wikipedia.org/wiki/Ife_Ibrahim)) (2026–) — Add a 'member of sports team' (P54) statement → Arsenal F.C. (Q9617); the player is in the current squad on Wikipedia.
 - **[Illan Meslier](https://www.wikidata.org/wiki/Q56249966)** ([WP](https://en.wikipedia.org/wiki/Illan_Meslier)) (2026–) — Add a 'member of sports team' (P54) statement → Arsenal F.C. (Q9617); the player is in the current squad on Wikipedia.

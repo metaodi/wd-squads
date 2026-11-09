@@ -2,9 +2,9 @@
 
 - Wikidata item: [Q36966](https://www.wikidata.org/wiki/Q36966)
 - Wikipedia article: [SCL Tigers](https://de.wikipedia.org/wiki/SCL_Tigers)
-- Players in Wikipedia squad: 27
+- Players in Wikipedia squad: 26
 - Current members on Wikidata: 166
-- Suggested edits: 191
+- Suggested edits: 190
 
 <details open>
 <summary><strong>Recorded as a current member, but no longer in the squad (164)</strong></summary>
@@ -209,10 +209,9 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no Wikidata item could be found (7)</strong></summary>
+<summary><strong>In current squad, but no Wikidata item could be found (6)</strong></summary>
 
 - **Bastian Guggenheim** — 'Bastian Guggenheim' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Dario Rohrbach** — 'Dario Rohrbach' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Joel Salzgeber** — 'Joel Salzgeber' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Matteo Wagner** — 'Matteo Wagner' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Patrick Petrini** — 'Patrick Petrini' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
