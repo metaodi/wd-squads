@@ -2,9 +2,9 @@
 
 - Wikidata item: [Q675245](https://www.wikidata.org/wiki/Q675245)
 - Wikipedia article: [Lausanne HC](https://de.wikipedia.org/wiki/Lausanne_HC)
-- Players in Wikipedia squad: 25
+- Players in Wikipedia squad: 30
 - Current members on Wikidata: 164
-- Suggested edits: 188
+- Suggested edits: 192
 
 <details open>
 <summary><strong>Recorded as a current member, but no longer in the squad (163)</strong></summary>
@@ -50,7 +50,7 @@
 - **[Dušan Milo](https://www.wikidata.org/wiki/Q1268192)** ([WP](https://de.wikipedia.org/wiki/Du%C5%A1an_Milo)) (2003–2004) — Add an end date (P582) to the membership → Lausanne HC (Q675245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Eliot Berthon](https://www.wikidata.org/wiki/Q16864029)** ([WP](https://en.wikipedia.org/wiki/Eliot_Berthon)) — Add an end date (P582) to the membership → Lausanne HC (Q675245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Elwyn Friedrich](https://www.wikidata.org/wiki/Q3723780)** ([WP](https://de.wikipedia.org/wiki/Elwin_Friedrich)) (1958–1959) — Add an end date (P582) to the membership → Lausanne HC (Q675245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Eric Himelfarb](https://www.wikidata.org/wiki/Q365690)** ([WP](https://de.wikipedia.org/wiki/Eric_Himelfarb)) (2007–2008) — Add an end date (P582) to the membership → Lausanne HC (Q675245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Eric Himelfarb](https://www.wikidata.org/wiki/Q365690)** ([WP](https://de.wikipedia.org/wiki/Eric_Himelfarb)) (2009–2010) — Add an end date (P582) to the membership → Lausanne HC (Q675245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Eric Walsky](https://www.wikidata.org/wiki/Q2408380)** ([WP](https://en.wikipedia.org/wiki/Eric_Walsky)) — Add an end date (P582) to the membership → Lausanne HC (Q675245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Etienne Froidevaux](https://www.wikidata.org/wiki/Q683781)** ([WP](https://de.wikipedia.org/wiki/Etienne_Froidevaux)) (2013–2021) — Add an end date (P582) to the membership → Lausanne HC (Q675245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Ferdinand Cattini](https://www.wikidata.org/wiki/Q675189)** ([WP](https://de.wikipedia.org/wiki/Ferdinand_Cattini)) — Add an end date (P582) to the membership → Lausanne HC (Q675245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -111,7 +111,6 @@
 - **[Martin Hänggi](https://www.wikidata.org/wiki/Q689094)** ([WP](https://de.wikipedia.org/wiki/Martin_H%C3%A4nggi)) — Add an end date (P582) to the membership → Lausanne HC (Q675245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Martin St. Louis](https://www.wikidata.org/wiki/Q715426)** ([WP](https://de.wikipedia.org/wiki/Martin_St._Louis)) — Add an end date (P582) to the membership → Lausanne HC (Q675245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Martin Ulmer](https://www.wikidata.org/wiki/Q1905157)** ([WP](https://de.wikipedia.org/wiki/Martin_Ulmer_(Eishockeyspieler))) (2011–2012) — Add an end date (P582) to the membership → Lausanne HC (Q675245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Michael Fora](https://www.wikidata.org/wiki/Q47038855)** ([WP](https://de.wikipedia.org/wiki/Michael_Fora)) (2026–) — Add an end date (P582) to the membership → Lausanne HC (Q675245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Michael Tobler](https://www.wikidata.org/wiki/Q3308557)** — Add an end date (P582) to the membership → Lausanne HC (Q675245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Michaël Ngoy](https://www.wikidata.org/wiki/Q3308406)** ([WP](https://en.wikipedia.org/wiki/Micha%C3%ABl_Ngoy)) — Add an end date (P582) to the membership → Lausanne HC (Q675245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Mike Kaszycki](https://www.wikidata.org/wiki/Q681796)** ([WP](https://de.wikipedia.org/wiki/Mike_Kaszycki)) — Add an end date (P582) to the membership → Lausanne HC (Q675245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -161,6 +160,7 @@
 - **[Thomas Déruns](https://www.wikidata.org/wiki/Q2423537)** ([WP](https://de.wikipedia.org/wiki/Thomas_D%C3%A9runs)) (2012–2017) — Add an end date (P582) to the membership → Lausanne HC (Q675245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Thomas Rufenacht](https://www.wikidata.org/wiki/Q2427004)** ([WP](https://de.wikipedia.org/wiki/Thomas_R%C3%BCfenacht)) (2007–2009) — Add an end date (P582) to the membership → Lausanne HC (Q675245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Thomas Östlund](https://www.wikidata.org/wiki/Q742580)** ([WP](https://de.wikipedia.org/wiki/Thomas_%C3%96stlund)) (2001) — Add an end date (P582) to the membership → Lausanne HC (Q675245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Théo Rochette](https://www.wikidata.org/wiki/Q123644284)** ([WP](https://en.wikipedia.org/wiki/Th%C3%A9o_Rochette)) — Add an end date (P582) to the membership → Lausanne HC (Q675245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Tim Bozon](https://www.wikidata.org/wiki/Q6380137)** ([WP](https://de.wikipedia.org/wiki/Tim_Bozon)) (2020–2025) — Add an end date (P582) to the membership → Lausanne HC (Q675245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Tim Smith](https://www.wikidata.org/wiki/Q3528691)** ([WP](https://en.wikipedia.org/wiki/Tim_Smith_(ice_hockey))) — Add an end date (P582) to the membership → Lausanne HC (Q675245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Tim Ulmann](https://www.wikidata.org/wiki/Q16225470)** — Add an end date (P582) to the membership → Lausanne HC (Q675245); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -176,44 +176,42 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (16)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (19)</strong></summary>
 
 - **[Ahti Oksanen](https://www.wikidata.org/wiki/Q24827264)** — Add a 'member of sports team' (P54) statement → Lausanne HC (Q675245); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Antti Suomela](https://www.wikidata.org/wiki/Q22916987)** ([WP](https://de.wikipedia.org/wiki/Antti_Suomela)) (2023–) — Add a 'member of sports team' (P54) statement → Lausanne HC (Q675245); the player is in the current squad on Wikipedia.
 - **[Austin Czarnik](https://www.wikidata.org/wiki/Q16228484)** ([WP](https://de.wikipedia.org/wiki/Austin_Czarnik)) (2025–) — Add a 'member of sports team' (P54) statement → Lausanne HC (Q675245); the player is in the current squad on Wikipedia.
 - **[Basile Sansonnens](https://www.wikidata.org/wiki/Q126951631)** — Add a 'member of sports team' (P54) statement → Lausanne HC (Q675245); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Colin Miller](https://www.wikidata.org/wiki/Q16229782)** ([WP](https://de.wikipedia.org/wiki/Colin_Miller_(Eishockeyspieler,_1992))) (2026–) — Add a 'member of sports team' (P54) statement → Lausanne HC (Q675245); the player is in the current squad on Wikipedia.
+- **[Connor Carrick](https://www.wikidata.org/wiki/Q15142785)** ([WP](https://de.wikipedia.org/wiki/Connor_Carrick)) (2026–) — Add a 'member of sports team' (P54) statement → Lausanne HC (Q675245); the player is in the current squad on Wikipedia.
+- **[Curtis Lazar](https://www.wikidata.org/wiki/Q5195806)** ([WP](https://de.wikipedia.org/wiki/Curtis_Lazar)) (2026–) — Add a 'member of sports team' (P54) statement → Lausanne HC (Q675245); the player is in the current squad on Wikipedia.
 - **[Damien Riat](https://www.wikidata.org/wiki/Q28732959)** ([WP](https://de.wikipedia.org/wiki/Damien_Riat)) (2021–) — Add a 'member of sports team' (P54) statement → Lausanne HC (Q675245); the player is in the current squad on Wikipedia.
 - **[Drake Caggiula](https://www.wikidata.org/wiki/Q24053959)** ([WP](https://de.wikipedia.org/wiki/Drake_Caggiula)) (2025–) — Add a 'member of sports team' (P54) statement → Lausanne HC (Q675245); the player is in the current squad on Wikipedia.
 - **[Erik Brännström](https://www.wikidata.org/wiki/Q23869482)** ([WP](https://de.wikipedia.org/wiki/Erik_Brännström)) — Add a 'member of sports team' (P54) statement → Lausanne HC (Q675245); the player is in the current squad on Wikipedia.
+- **[Ewan Huet](https://www.wikidata.org/wiki/Q131698858)** — Add a 'member of sports team' (P54) statement → Lausanne HC (Q675245); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Fabian Heldner](https://www.wikidata.org/wiki/Q28545909)** ([WP](https://de.wikipedia.org/wiki/Fabian_Heldner)) (2019–) — Add a 'member of sports team' (P54) statement → Lausanne HC (Q675245); the player is in the current squad on Wikipedia.
-- **[Floran Douay](https://www.wikidata.org/wiki/Q22210670)** ([WP](https://en.wikipedia.org/wiki/Floran_Douay)) — Add a 'member of sports team' (P54) statement → Lausanne HC (Q675245); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Jason Fuchs](https://www.wikidata.org/wiki/Q27685680)** ([WP](https://de.wikipedia.org/wiki/Jason_Fuchs_(Eishockeyspieler))) (2021–) — Add a 'member of sports team' (P54) statement → Lausanne HC (Q675245); the player is in the current squad on Wikipedia.
 - **[Makai Holdener](https://www.wikidata.org/wiki/Q113897659)** — Add a 'member of sports team' (P54) statement → Lausanne HC (Q675245); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Michael Hügli](https://www.wikidata.org/wiki/Q28947881)** ([WP](https://de.wikipedia.org/wiki/Michael_Hügli)) (2022–) — Add a 'member of sports team' (P54) statement → Lausanne HC (Q675245); the player is in the current squad on Wikipedia.
 - **[Nathan Vouardoux](https://www.wikidata.org/wiki/Q122811069)** — Add a 'member of sports team' (P54) statement → Lausanne HC (Q675245); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Philipp Kurashev](https://www.wikidata.org/wiki/Q60284256)** ([WP](https://de.wikipedia.org/wiki/Philipp_Kurashev)) (2026–) — Add a 'member of sports team' (P54) statement → Lausanne HC (Q675245); the player is in the current squad on Wikipedia.
 - **[Romain Loeffel](https://www.wikidata.org/wiki/Q3440699)** ([WP](https://de.wikipedia.org/wiki/Romain_Loeffel)) (2026–) — Add a 'member of sports team' (P54) statement → Lausanne HC (Q675245); the player is in the current squad on Wikipedia.
-- **[Sami Niku](https://www.wikidata.org/wiki/Q18633454)** ([WP](https://de.wikipedia.org/wiki/Sami_Niku)) (2025–) — Add a 'member of sports team' (P54) statement → Lausanne HC (Q675245); the player is in the current squad on Wikipedia.
+- **[Stefan Rüegsegger](https://www.wikidata.org/wiki/Q130207354)** — Add a 'member of sports team' (P54) statement → Lausanne HC (Q675245); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Yannick Zehnder](https://www.wikidata.org/wiki/Q106813843)** ([WP](https://de.wikipedia.org/wiki/Yannick_Zehnder)) (2025–) — Add a 'member of sports team' (P54) statement → Lausanne HC (Q675245); the player is in the current squad on Wikipedia.
 
 </details>
 
 <details open>
-<summary><strong>Current member, but the membership has no start date (1)</strong></summary>
-
-- **[Théo Rochette](https://www.wikidata.org/wiki/Q123644284)** ([WP](https://en.wikipedia.org/wiki/Th%C3%A9o_Rochette)) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-
-</details>
-
-<details open>
-<summary><strong>In current squad, but no Wikidata item could be found (8)</strong></summary>
+<summary><strong>In current squad, but no Wikidata item could be found (10)</strong></summary>
 
 - **Aurélien Marti** — 'Aurélien Marti' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Axel Simic** — 'Axel Simic' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Benjamin Bougro** — 'Benjamin Bougro' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Cédric Fiedler** — 'Cédric Fiedler' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Gaël Haas** — 'Gaël Haas' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Iñaki Baragano** — 'Iñaki Baragano' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Kevin Pasche** — 'Kevin Pasche' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Raphael Prassl** — 'Raphael Prassl' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Thibault Fatton** — 'Thibault Fatton' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Ray Fust** — 'Ray Fust' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Tom Vidal** — 'Tom Vidal' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 
 </details>

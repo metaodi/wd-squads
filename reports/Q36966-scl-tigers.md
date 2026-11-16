@@ -2,9 +2,9 @@
 
 - Wikidata item: [Q36966](https://www.wikidata.org/wiki/Q36966)
 - Wikipedia article: [SCL Tigers](https://de.wikipedia.org/wiki/SCL_Tigers)
-- Players in Wikipedia squad: 26
+- Players in Wikipedia squad: 30
 - Current members on Wikidata: 166
-- Suggested edits: 190
+- Suggested edits: 194
 
 <details open>
 <summary><strong>Recorded as a current member, but no longer in the squad (164)</strong></summary>
@@ -177,20 +177,18 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (18)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (16)</strong></summary>
 
 - **[André Petersson](https://www.wikidata.org/wiki/Q2848433)** ([WP](https://de.wikipedia.org/wiki/André_Petersson)) (2025–) — Add a 'member of sports team' (P54) statement → SCL Tigers (Q36966); the player is in the current squad on Wikipedia.
-- **[Claude-Curdin Paschoud](https://www.wikidata.org/wiki/Q15794528)** ([WP](https://de.wikipedia.org/wiki/Claude-Curdin_Paschoud)) (2024–) — Add a 'member of sports team' (P54) statement → SCL Tigers (Q36966); the player is in the current squad on Wikipedia.
 - **[Dario Allenspach](https://www.wikidata.org/wiki/Q111843586)** — Add a 'member of sports team' (P54) statement → SCL Tigers (Q36966); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Flavio Schmutz](https://www.wikidata.org/wiki/Q47088279)** ([WP](https://de.wikipedia.org/wiki/Flavio_Schmutz)) (2020–) — Add a 'member of sports team' (P54) statement → SCL Tigers (Q36966); the player is in the current squad on Wikipedia.
 - **[Hannes Björninen](https://www.wikidata.org/wiki/Q18632365)** ([WP](https://en.wikipedia.org/wiki/Hannes_Bj%C3%B6rninen)) — Add a 'member of sports team' (P54) statement → SCL Tigers (Q36966); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Harri Pesonen](https://www.wikidata.org/wiki/Q1586121)** ([WP](https://de.wikipedia.org/wiki/Harri_Pesonen)) (2021–) — Add a 'member of sports team' (P54) statement → SCL Tigers (Q36966); the player is in the current squad on Wikipedia.
-- **[Jiří Felcman](https://www.wikidata.org/wiki/Q120644343)** — Add a 'member of sports team' (P54) statement → SCL Tigers (Q36966); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Joshua Fahrni](https://www.wikidata.org/wiki/Q111843585)** — Add a 'member of sports team' (P54) statement → SCL Tigers (Q36966); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Jonathan Dahlén](https://www.wikidata.org/wiki/Q24827222)** ([WP](https://de.wikipedia.org/wiki/Jonathan_Dahlén)) (2026–) — Add a 'member of sports team' (P54) statement → SCL Tigers (Q36966); the player is in the current squad on Wikipedia.
 - **[Julian Schmutz](https://www.wikidata.org/wiki/Q17736507)** ([WP](https://de.wikipedia.org/wiki/Julian_Schmutz)) (2023–) — Add a 'member of sports team' (P54) statement → SCL Tigers (Q36966); the player is in the current squad on Wikipedia.
 - **[Jérôme Bachofner](https://www.wikidata.org/wiki/Q40444637)** ([WP](https://de.wikipedia.org/wiki/Jérôme_Bachofner)) (2025–) — Add a 'member of sports team' (P54) statement → SCL Tigers (Q36966); the player is in the current squad on Wikipedia.
 - **[Luca Boltshauser](https://www.wikidata.org/wiki/Q6695852)** ([WP](https://de.wikipedia.org/wiki/Luca_Boltshauser)) (2022–) — Add a 'member of sports team' (P54) statement → SCL Tigers (Q36966); the player is in the current squad on Wikipedia.
 - **[Martin Neckar](https://www.wikidata.org/wiki/Q138099945)** ([WP](https://en.wikipedia.org/wiki/Martin_Neckar)) — Add a 'member of sports team' (P54) statement → SCL Tigers (Q36966); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Nando Eggenberger](https://www.wikidata.org/wiki/Q23869478)** ([WP](https://de.wikipedia.org/wiki/Nando_Eggenberger)) (2026–) — Add a 'member of sports team' (P54) statement → SCL Tigers (Q36966); the player is in the current squad on Wikipedia.
 - **[Noah Meier](https://www.wikidata.org/wiki/Q104528194)** ([WP](https://en.wikipedia.org/wiki/Noah_Meier)) — Add a 'member of sports team' (P54) statement → SCL Tigers (Q36966); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Oskars Lapinskis](https://www.wikidata.org/wiki/Q112150578)** — Add a 'member of sports team' (P54) statement → SCL Tigers (Q36966); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Phil Baltisberger](https://www.wikidata.org/wiki/Q16164440)** ([WP](https://de.wikipedia.org/wiki/Phil_Baltisberger)) (2024–) — Add a 'member of sports team' (P54) statement → SCL Tigers (Q36966); the player is in the current squad on Wikipedia.
@@ -209,13 +207,19 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no Wikidata item could be found (6)</strong></summary>
+<summary><strong>In current squad, but no Wikidata item could be found (12)</strong></summary>
 
+- **Arno Nussbaumer** — 'Arno Nussbaumer' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Bastian Guggenheim** — 'Bastian Guggenheim' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Emil Pettersson** — 'Emil Pettersson' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Gian Meier** — 'Gian Meier' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Joel Salzgeber** — 'Joel Salzgeber' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Loris Wey** — 'Loris Wey' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Matteo Wagner** — 'Matteo Wagner' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Mike Aeschlimann** — 'Mike Aeschlimann' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Nik Lehmann** — 'Nik Lehmann' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Patrick Petrini** — 'Patrick Petrini' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Simon Bär** — 'Simon Bär' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Tim Mathys** — 'Tim Mathys' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Timo Jenni** — 'Timo Jenni' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 
 </details>

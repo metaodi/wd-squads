@@ -3,8 +3,8 @@
 - Wikidata item: [Q190526](https://www.wikidata.org/wiki/Q190526)
 - Wikipedia article: [BSC Young Boys](https://de.wikipedia.org/wiki/BSC_Young_Boys)
 - Players in Wikipedia squad: 29
-- Current members on Wikidata: 89
-- Suggested edits: 102
+- Current members on Wikidata: 86
+- Suggested edits: 99
 
 <details open>
 <summary><strong>In current squad, but no membership statement on Wikidata (15)</strong></summary>
@@ -28,7 +28,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (81)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (78)</strong></summary>
 
 - **[Alexander Gerndt](https://www.wikidata.org/wiki/Q610747)** ([WP](https://de.wikipedia.org/wiki/Alexander_Gerndt)) (2013–2017) — Add an end date (P582) to the membership → BSC Young Boys (Q190526); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[André Daina](https://www.wikidata.org/wiki/Q251426)** ([WP](https://de.wikipedia.org/wiki/Andr%C3%A9_Daina)) — Add an end date (P582) to the membership → BSC Young Boys (Q190526); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -63,7 +63,6 @@
 - **[Jordan Lotomba](https://www.wikidata.org/wiki/Q26255809)** ([WP](https://de.wikipedia.org/wiki/Jordan_Lotomba)) (2017–2020) — Add an end date (P582) to the membership → BSC Young Boys (Q190526); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[József Winkler](https://www.wikidata.org/wiki/Q1465176)** — Add an end date (P582) to the membership → BSC Young Boys (Q190526); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Jürg Wittwer](https://www.wikidata.org/wiki/Q65599284)** ([WP](https://de.wikipedia.org/wiki/J%C3%BCrg_Wittwer)) (1983–1991) — Add an end date (P582) to the membership → BSC Young Boys (Q190526); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Kevin Mbabu](https://www.wikidata.org/wiki/Q6396879)** ([WP](https://de.wikipedia.org/wiki/Kevin_Mbabu)) (2016–2019) — Add an end date (P582) to the membership → BSC Young Boys (Q190526); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Kwadwo Duah](https://www.wikidata.org/wiki/Q26255779)** ([WP](https://de.wikipedia.org/wiki/Kwadwo_Duah)) (2016–2019) — Add an end date (P582) to the membership → BSC Young Boys (Q190526); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Lauro Amadò](https://www.wikidata.org/wiki/Q673029)** ([WP](https://de.wikipedia.org/wiki/Lauro_Amad%C3%B2)) — Add an end date (P582) to the membership → BSC Young Boys (Q190526); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Leopold Giebisch](https://www.wikidata.org/wiki/Q85994693)** ([WP](https://en.wikipedia.org/wiki/Leopold_Giebisch)) — Add an end date (P582) to the membership → BSC Young Boys (Q190526); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -78,7 +77,6 @@
 - **[Martin Trümpler](https://www.wikidata.org/wiki/Q65548541)** ([WP](https://en.wikipedia.org/wiki/Martin_Tr%C3%BCmpler)) — Add an end date (P582) to the membership → BSC Young Boys (Q190526); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Matteo Tosetti](https://www.wikidata.org/wiki/Q3299640)** ([WP](https://de.wikipedia.org/wiki/Matteo_Tosetti)) (2010–2012) — Add an end date (P582) to the membership → BSC Young Boys (Q190526); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Milan Gajić](https://www.wikidata.org/wiki/Q1400085)** ([WP](https://de.wikipedia.org/wiki/Milan_Gaji%C4%87_(Fu%C3%9Fballspieler,_1986))) (2013–2017) — Add an end date (P582) to the membership → BSC Young Boys (Q190526); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Miralem Sulejmani](https://www.wikidata.org/wiki/Q128992)** ([WP](https://de.wikipedia.org/wiki/Miralem_Sulejmani)) (2015–2022) — Add an end date (P582) to the membership → BSC Young Boys (Q190526); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Mohamed Ali Camara](https://www.wikidata.org/wiki/Q55819538)** ([WP](https://de.wikipedia.org/wiki/Mohamed_Ali_Camara)) (2018–2025) — Add an end date (P582) to the membership → BSC Young Boys (Q190526); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Mohamed Sadik Coubageat](https://www.wikidata.org/wiki/Q6891468)** ([WP](https://en.wikipedia.org/wiki/Mohamed_Coubageat)) — Add an end date (P582) to the membership → BSC Young Boys (Q190526); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Nicolas Bürgy](https://www.wikidata.org/wiki/Q33891790)** ([WP](https://de.wikipedia.org/wiki/Nicolas_B%C3%BCrgy)) (2015–2022) — Add an end date (P582) to the membership → BSC Young Boys (Q190526); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -95,7 +93,6 @@
 - **[Roger Quinche](https://www.wikidata.org/wiki/Q2006842)** ([WP](https://de.wikipedia.org/wiki/Roger_Quinche)) — Add an end date (P582) to the membership → BSC Young Boys (Q190526); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Samuel Ballet](https://www.wikidata.org/wiki/Q87137355)** ([WP](https://de.wikipedia.org/wiki/Samuel_Ballet)) (2019–2021) — Add an end date (P582) to the membership → BSC Young Boys (Q190526); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Scott Sutter](https://www.wikidata.org/wiki/Q677015)** ([WP](https://de.wikipedia.org/wiki/Scott_Sutter)) (2015–2017) — Add an end date (P582) to the membership → BSC Young Boys (Q190526); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Steve von Bergen](https://www.wikidata.org/wiki/Q316591)** ([WP](https://de.wikipedia.org/wiki/Steve_von_Bergen)) (2013–2019) — Add an end date (P582) to the membership → BSC Young Boys (Q190526); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Sven Joss](https://www.wikidata.org/wiki/Q23799360)** ([WP](https://en.wikipedia.org/wiki/Sven_Joss)) — Add an end date (P582) to the membership → BSC Young Boys (Q190526); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Sékou Sanogo](https://www.wikidata.org/wiki/Q2267231)** ([WP](https://de.wikipedia.org/wiki/S%C3%A9kou_Sanogo)) (2014–2018) — Add an end date (P582) to the membership → BSC Young Boys (Q190526); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Taulant Seferi](https://www.wikidata.org/wiki/Q17154624)** ([WP](https://de.wikipedia.org/wiki/Taulant_Seferi)) (2015–2021) — Add an end date (P582) to the membership → BSC Young Boys (Q190526); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

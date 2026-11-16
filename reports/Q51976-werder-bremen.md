@@ -3,8 +3,8 @@
 - Wikidata item: [Q51976](https://www.wikidata.org/wiki/Q51976)
 - Wikipedia article: [Werder Bremen](https://de.wikipedia.org/wiki/Werder_Bremen)
 - Players in Wikipedia squad: 31
-- Current members on Wikidata: 96
-- Suggested edits: 111
+- Current members on Wikidata: 94
+- Suggested edits: 107
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (1)</strong></summary>
@@ -14,14 +14,13 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (88)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (85)</strong></summary>
 
 - **[Aaran Lines](https://www.wikidata.org/wiki/Q301037)** ([WP](https://de.wikipedia.org/wiki/Aaran_Lines)) — Add an end date (P582) to the membership → Werder Bremen (Q51976); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Abdullah Doğan](https://www.wikidata.org/wiki/Q23951776)** ([WP](https://de.wikipedia.org/wiki/Abdullah_Dogan)) — Add an end date (P582) to the membership → Werder Bremen (Q51976); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alexander Hessel](https://www.wikidata.org/wiki/Q2642274)** ([WP](https://de.wikipedia.org/wiki/Alexander_Hessel)) (2006–2011) — Add an end date (P582) to the membership → Werder Bremen (Q51976); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alicia Kersten](https://www.wikidata.org/wiki/Q30068040)** ([WP](https://de.wikipedia.org/wiki/Alicia_Kersten)) (2015–2020) — Add an end date (P582) to the membership → Werder Bremen (Q51976); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Anthony Ujah](https://www.wikidata.org/wiki/Q574080)** ([WP](https://de.wikipedia.org/wiki/Anthony_Ujah)) (2015–2016) — Add an end date (P582) to the membership → Werder Bremen (Q51976); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Aron Jóhannsson](https://www.wikidata.org/wiki/Q48554)** ([WP](https://de.wikipedia.org/wiki/Aron_J%C3%B3hannsson)) (2015–2019) — Add an end date (P582) to the membership → Werder Bremen (Q51976); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Bernd Heemsoth](https://www.wikidata.org/wiki/Q823562)** ([WP](https://de.wikipedia.org/wiki/Bernd_Heemsoth)) (–1986) — Add an end date (P582) to the membership → Werder Bremen (Q51976); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Björn Dreyer](https://www.wikidata.org/wiki/Q4919713)** ([WP](https://de.wikipedia.org/wiki/Bj%C3%B6rn_Dreyer_(Fu%C3%9Fballspieler,_1989))) — Add an end date (P582) to the membership → Werder Bremen (Q51976); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Bronisław Szlagowski](https://www.wikidata.org/wiki/Q95567728)** ([WP](https://en.wikipedia.org/wiki/Bronis%C5%82aw_Szlagowski)) — Add an end date (P582) to the membership → Werder Bremen (Q51976); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -93,7 +92,6 @@
 - **[Sophie Maierhofer](https://www.wikidata.org/wiki/Q24630343)** ([WP](https://de.wikipedia.org/wiki/Sophie_Maierhofer)) (2015–2016) — Add an end date (P582) to the membership → Werder Bremen (Q51976); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Stefan Ronneburg](https://www.wikidata.org/wiki/Q2337434)** ([WP](https://de.wikipedia.org/wiki/Stefan_Ronneburg)) (2007–2011) — Add an end date (P582) to the membership → Werder Bremen (Q51976); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Stephanie Goddard](https://www.wikidata.org/wiki/Q2344143)** ([WP](https://de.wikipedia.org/wiki/Stephanie_Goddard)) (2011–2021) — Add an end date (P582) to the membership → Werder Bremen (Q51976); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Thanos Petsos](https://www.wikidata.org/wiki/Q72894)** ([WP](https://de.wikipedia.org/wiki/Thanos_Petsos)) (2016–2019) — Add an end date (P582) to the membership → Werder Bremen (Q51976); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Thiago Rockenbach](https://www.wikidata.org/wiki/Q1510193)** ([WP](https://de.wikipedia.org/wiki/Thiago_Rockenbach)) — Add an end date (P582) to the membership → Werder Bremen (Q51976); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Thore Jacobsen](https://www.wikidata.org/wiki/Q23788195)** ([WP](https://de.wikipedia.org/wiki/Thore_Jacobsen)) (2018–2019) — Add an end date (P582) to the membership → Werder Bremen (Q51976); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Thorsten Tönnies](https://www.wikidata.org/wiki/Q1567875)** ([WP](https://de.wikipedia.org/wiki/Thorsten_T%C3%B6nnies)) (2009–2011) — Add an end date (P582) to the membership → Werder Bremen (Q51976); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -101,16 +99,14 @@
 - **[Ulisses Garcia](https://www.wikidata.org/wiki/Q17579981)** ([WP](https://de.wikipedia.org/wiki/Ulisses_Garcia)) (2015–2017) — Add an end date (P582) to the membership → Werder Bremen (Q51976); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Victor Boniface](https://www.wikidata.org/wiki/Q61968862)** ([WP](https://de.wikipedia.org/wiki/Victor_Boniface)) (2025–2026) — Add an end date (P582) to the membership → Werder Bremen (Q51976); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Volker Schöttner](https://www.wikidata.org/wiki/Q23565865)** ([WP](https://de.wikipedia.org/wiki/Volker_Sch%C3%B6ttner)) (1970–1972) — Add an end date (P582) to the membership → Werder Bremen (Q51976); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Zlatko Junuzović](https://www.wikidata.org/wiki/Q207157)** ([WP](https://de.wikipedia.org/wiki/Zlatko_Junuzovi%C4%87)) (2012–2018) — Add an end date (P582) to the membership → Werder Bremen (Q51976); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Álex Gálvez](https://www.wikidata.org/wiki/Q667687)** ([WP](https://de.wikipedia.org/wiki/Alejandro_G%C3%A1lvez)) (2014–2016) — Add an end date (P582) to the membership → Werder Bremen (Q51976); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Özkan Yıldırım](https://www.wikidata.org/wiki/Q1152151)** ([WP](https://de.wikipedia.org/wiki/%C3%96zkan_Yildirim)) (2011–2016) — Add an end date (P582) to the membership → Werder Bremen (Q51976); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (21)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (20)</strong></summary>
 
-- **[Alexander Schlager](https://www.wikidata.org/wiki/Q20745286)** ([WP](https://de.wikipedia.org/wiki/Alexander_Schlager)) (2026–) — Add a 'member of sports team' (P54) statement → Werder Bremen (Q51976); the player is in the current squad on Wikipedia.
 - **[Amos Pieper](https://www.wikidata.org/wiki/Q61640976)** ([WP](https://de.wikipedia.org/wiki/Amos_Pieper)) (2022–) — Add a 'member of sports team' (P54) statement → Werder Bremen (Q51976); the player is in the current squad on Wikipedia.
 - **[Arthur](https://www.wikidata.org/wiki/Q112182604)** ([WP](https://de.wikipedia.org/wiki/Arthur_(Fußballspieler,_2003))) (2026–) — Add a 'member of sports team' (P54) statement → Werder Bremen (Q51976); the player is in the current squad on Wikipedia.
 - **[Chuki](https://www.wikidata.org/wiki/Q130223651)** ([WP](https://de.wikipedia.org/wiki/Chuki_(Fußballspieler))) (2026–) — Add a 'member of sports team' (P54) statement → Werder Bremen (Q51976); the player is in the current squad on Wikipedia.

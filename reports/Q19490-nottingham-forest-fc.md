@@ -3,11 +3,11 @@
 - Wikidata item: [Q19490](https://www.wikidata.org/wiki/Q19490)
 - Wikipedia article: [Nottingham Forest F.C.](https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.)
 - Players in Wikipedia squad: 58
-- Current members on Wikidata: 212
-- Suggested edits: 237
+- Current members on Wikidata: 210
+- Suggested edits: 235
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (195)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (193)</strong></summary>
 
 - **[Adam Crookes](https://www.wikidata.org/wiki/Q56289680)** ([WP](https://en.wikipedia.org/wiki/Adam_Crookes)) (2017–2019) — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Adam Scott](https://www.wikidata.org/wiki/Q65963020)** ([WP](https://en.wikipedia.org/wiki/Adam_Scott_(footballer))) (1890–1900) — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -161,7 +161,6 @@
 - **[Neil Redfearn](https://www.wikidata.org/wiki/Q6065586)** ([WP](https://en.wikipedia.org/wiki/Neil_Redfearn)) — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Nikolay Todorov](https://www.wikidata.org/wiki/Q26300362)** ([WP](https://en.wikipedia.org/wiki/Nikolay_Todorov_(footballer,_born_1996))) (2015–2016) — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Noel Kelly](https://www.wikidata.org/wiki/Q7047039)** ([WP](https://en.wikipedia.org/wiki/Noel_Kelly_(footballer))) — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Oliver Burke](https://www.wikidata.org/wiki/Q18125392)** ([WP](https://en.wikipedia.org/wiki/Oliver_Burke)) (2014–2016) — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Percy Ashton](https://www.wikidata.org/wiki/Q30609908)** ([WP](https://en.wikipedia.org/wiki/Percy_Ashton_(footballer))) (1930–1939) — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Peter McCracken](https://www.wikidata.org/wiki/Q65963999)** ([WP](https://en.wikipedia.org/wiki/Peter_McCracken_(footballer,_born_1869))) (1892–1899) — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Peter Taylor](https://www.wikidata.org/wiki/Q403215)** ([WP](https://en.wikipedia.org/wiki/Peter_Taylor_(footballer,_born_1928))) (1944–1945) — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -172,7 +171,6 @@
 - **[Robert Tesche](https://www.wikidata.org/wiki/Q495292)** ([WP](https://en.wikipedia.org/wiki/Robert_Tesche)) — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Roy Felton](https://www.wikidata.org/wiki/Q7372798)** ([WP](https://en.wikipedia.org/wiki/Roy_Felton)) — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Roy Patrick](https://www.wikidata.org/wiki/Q7373251)** ([WP](https://en.wikipedia.org/wiki/Roy_Patrick)) — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Ryan Mendes](https://www.wikidata.org/wiki/Q1392925)** ([WP](https://en.wikipedia.org/wiki/Ryan_Mendes)) — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Samba Sow](https://www.wikidata.org/wiki/Q639606)** ([WP](https://en.wikipedia.org/wiki/Samba_Sow_(footballer,_born_1989))) (2019–2021) — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Sandy Higgins](https://www.wikidata.org/wiki/Q7417280)** ([WP](https://en.wikipedia.org/wiki/Sandy_Higgins)) (1920–1921) — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Sandy McMahon](https://www.wikidata.org/wiki/Q3472106)** ([WP](https://en.wikipedia.org/wiki/Sandy_McMahon)) — Add an end date (P582) to the membership → Nottingham Forest F.C. (Q19490); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

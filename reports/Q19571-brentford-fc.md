@@ -3,8 +3,8 @@
 - Wikidata item: [Q19571](https://www.wikidata.org/wiki/Q19571)
 - Wikipedia article: [Brentford F.C.](https://en.wikipedia.org/wiki/Brentford_F.C.)
 - Players in Wikipedia squad: 53
-- Current members on Wikidata: 200
-- Suggested edits: 234
+- Current members on Wikidata: 197
+- Suggested edits: 229
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (2)</strong></summary>
@@ -15,14 +15,13 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (31)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (30)</strong></summary>
 
 - **[Aaron Hickey](https://www.wikidata.org/wiki/Q64010525)** ([WP](https://en.wikipedia.org/wiki/Aaron_Hickey)) (2022–) — Add a 'member of sports team' (P54) statement → Brentford F.C. (Q19571); the player is in the current squad on Wikipedia.
 - **[Antoni Milambo](https://www.wikidata.org/wiki/Q108067127)** ([WP](https://en.wikipedia.org/wiki/Antoni_Milambo)) (2025–) — Add a 'member of sports team' (P54) statement → Brentford F.C. (Q19571); the player is in the current squad on Wikipedia.
 - **[Ben Krauhaus](https://www.wikidata.org/wiki/Q135602840)** ([WP](https://en.wikipedia.org/wiki/Ben_Krauhaus)) (2024–) — Add a 'member of sports team' (P54) statement → Brentford F.C. (Q19571); the player is in the current squad on Wikipedia.
 - **[Benjamin Arthur](https://www.wikidata.org/wiki/Q135426296)** ([WP](https://en.wikipedia.org/wiki/Benjamin_Arthur_(footballer))) (2025–) — Add a 'member of sports team' (P54) statement → Brentford F.C. (Q19571); the player is in the current squad on Wikipedia.
 - **[Benjamin Fredrick](https://www.wikidata.org/wiki/Q118957173)** ([WP](https://en.wikipedia.org/wiki/Benjamin_Fredrick)) (2024–) — Add a 'member of sports team' (P54) statement → Brentford F.C. (Q19571); the player is in the current squad on Wikipedia.
-- **[Callum Wilson](https://www.wikidata.org/wiki/Q5022998)** ([WP](https://en.wikipedia.org/wiki/Callum_Wilson)) (2026–) — Add a 'member of sports team' (P54) statement → Brentford F.C. (Q19571); the player is in the current squad on Wikipedia.
 - **[Dango Ouattara](https://www.wikidata.org/wiki/Q108000402)** ([WP](https://en.wikipedia.org/wiki/Dango_Ouattara)) (2025–) — Add a 'member of sports team' (P54) statement → Brentford F.C. (Q19571); the player is in the current squad on Wikipedia.
 - **[Darwin Guagua](https://www.wikidata.org/wiki/Q133566819)** ([WP](https://en.wikipedia.org/wiki/Darwin_Guagua)) (2026–) — Add a 'member of sports team' (P54) statement → Brentford F.C. (Q19571); the player is in the current squad on Wikipedia.
 - **[Ellery Balcombe](https://www.wikidata.org/wiki/Q104761621)** ([WP](https://en.wikipedia.org/wiki/Ellery_Balcombe)) (2018–) — Add a 'member of sports team' (P54) statement → Brentford F.C. (Q19571); the player is in the current squad on Wikipedia.
@@ -52,7 +51,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (189)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (185)</strong></summary>
 
 - **[Akaki Gogia](https://www.wikidata.org/wiki/Q415373)** ([WP](https://en.wikipedia.org/wiki/Akaki_Gogia)) (2015–2017) — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alan McCormack](https://www.wikidata.org/wiki/Q2206865)** ([WP](https://en.wikipedia.org/wiki/Alan_McCormack)) (2013–2017) — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -179,7 +178,6 @@
 - **[Johnny Mapson](https://www.wikidata.org/wiki/Q6267196)** ([WP](https://en.wikipedia.org/wiki/Johnny_Mapson)) — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Joseph Gettins](https://www.wikidata.org/wiki/Q20807631)** ([WP](https://en.wikipedia.org/wiki/Joseph_Gettins)) (1894–1895) — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Josh Clarke](https://www.wikidata.org/wiki/Q16236705)** ([WP](https://en.wikipedia.org/wiki/Josh_Clarke_(footballer,_born_1994))) (2013–2020) — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Josh McEachran](https://www.wikidata.org/wiki/Q310404)** ([WP](https://en.wikipedia.org/wiki/Josh_McEachran)) (2015–2019) — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Ken Moffitt](https://www.wikidata.org/wiki/Q55350862)** ([WP](https://en.wikipedia.org/wiki/Ken_Moffitt)) (1953–1955) — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Kieron Baker](https://www.wikidata.org/wiki/Q6405518)** ([WP](https://en.wikipedia.org/wiki/Kieron_Baker)) — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Kipper Luwalo](https://www.wikidata.org/wiki/Q130324144)** — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -188,7 +186,6 @@
 - **[Len Ramsell](https://www.wikidata.org/wiki/Q24579132)** ([WP](https://en.wikipedia.org/wiki/Len_Ramsell)) (1928–1929) — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Les Sinton](https://www.wikidata.org/wiki/Q67478870)** ([WP](https://en.wikipedia.org/wiki/Les_Sinton)) (1937–1938) — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Lewis Macleod](https://www.wikidata.org/wiki/Q6536837)** ([WP](https://en.wikipedia.org/wiki/Lewis_Macleod_(footballer))) (2015–2019) — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Li Ke](https://www.wikidata.org/wiki/Q59600)** ([WP](https://en.wikipedia.org/wiki/Nico_Yennaris)) (2014–2019) — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Luka Racic](https://www.wikidata.org/wiki/Q22901998)** ([WP](https://en.wikipedia.org/wiki/Luka_Racic)) (2019–2022) — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Mads Bech Sørensen](https://www.wikidata.org/wiki/Q26705271)** ([WP](https://en.wikipedia.org/wiki/Mads_Bech_S%C3%B8rensen)) (2017–2023) — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Marco Djuricin](https://www.wikidata.org/wiki/Q1796351)** ([WP](https://en.wikipedia.org/wiki/Marco_Djuricin)) (2015–2016) — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -213,9 +210,7 @@
 - **[Roy Stroud](https://www.wikidata.org/wiki/Q16850913)** ([WP](https://en.wikipedia.org/wiki/Roy_Stroud)) — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Ryan Woods](https://www.wikidata.org/wiki/Q16235980)** ([WP](https://en.wikipedia.org/wiki/Ryan_Woods_(footballer,_born_1993))) (2015–2019) — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Sam Saunders](https://www.wikidata.org/wiki/Q7408118)** ([WP](https://en.wikipedia.org/wiki/Sam_Saunders_(footballer))) (2009–2017) — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Saman Ghoddos](https://www.wikidata.org/wiki/Q16632974)** ([WP](https://en.wikipedia.org/wiki/Saman_Ghoddos)) (2021–2024) — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Sammy Brett](https://www.wikidata.org/wiki/Q20807044)** ([WP](https://en.wikipedia.org/wiki/Sammy_Brett)) — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Saïd Benrahma](https://www.wikidata.org/wiki/Q15082662)** ([WP](https://en.wikipedia.org/wiki/Sa%C3%AFd_Benrahma)) (2018–2021) — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Scott Hogan](https://www.wikidata.org/wiki/Q16234633)** ([WP](https://en.wikipedia.org/wiki/Scott_Hogan)) (2014–2017) — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Sergi Canós](https://www.wikidata.org/wiki/Q20977918)** ([WP](https://en.wikipedia.org/wiki/Sergi_Can%C3%B3s)) (2017–2023) — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Stephen James](https://www.wikidata.org/wiki/Q7609461)** ([WP](https://en.wikipedia.org/wiki/Stephen_James_(model))) (2008) — Add an end date (P582) to the membership → Brentford F.C. (Q19571); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

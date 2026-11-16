@@ -3,8 +3,8 @@
 - Wikidata item: [Q321061](https://www.wikidata.org/wiki/Q321061)
 - Wikipedia article: [FC Sion](https://de.wikipedia.org/wiki/FC_Sion)
 - Players in Wikipedia squad: 26
-- Current members on Wikidata: 84
-- Suggested edits: 108
+- Current members on Wikidata: 82
+- Suggested edits: 106
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (1)</strong></summary>
@@ -38,11 +38,10 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (82)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (80)</strong></summary>
 
 - **[Aimery Pinga](https://www.wikidata.org/wiki/Q30905620)** ([WP](https://de.wikipedia.org/wiki/Aimery_Pinga)) (2016–2021) — Add an end date (P582) to the membership → FC Sion (Q321061); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alex Leandro](https://www.wikidata.org/wiki/Q2832978)** ([WP](https://en.wikipedia.org/wiki/Alex_Leandro)) — Add an end date (P582) to the membership → FC Sion (Q321061); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Alex Song](https://www.wikidata.org/wiki/Q189012)** ([WP](https://de.wikipedia.org/wiki/Alex_Song)) (2018–2020) — Add an end date (P582) to the membership → FC Sion (Q321061); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alexandre Clot](https://www.wikidata.org/wiki/Q65548412)** ([WP](https://en.wikipedia.org/wiki/Alexandre_Clot)) — Add an end date (P582) to the membership → FC Sion (Q321061); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[André Bosson](https://www.wikidata.org/wiki/Q2847340)** — Add an end date (P582) to the membership → FC Sion (Q321061); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Anton Mitryushkin](https://www.wikidata.org/wiki/Q15072604)** ([WP](https://de.wikipedia.org/wiki/Anton_Wladimirowitsch_Mitrjuschkin)) (2016–2020) — Add an end date (P582) to the membership → FC Sion (Q321061); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -58,7 +57,6 @@
 - **[Damien Germanier](https://www.wikidata.org/wiki/Q5212439)** ([WP](https://en.wikipedia.org/wiki/Damien_Germanier)) — Add an end date (P582) to the membership → FC Sion (Q321061); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Daniel Follonier](https://www.wikidata.org/wiki/Q16300427)** ([WP](https://de.wikipedia.org/wiki/Daniel_Follonier)) (2014–2017) — Add an end date (P582) to the membership → FC Sion (Q321061); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Dany da Silva](https://www.wikidata.org/wiki/Q19903918)** ([WP](https://en.wikipedia.org/wiki/Dany_da_Silva)) — Add an end date (P582) to the membership → FC Sion (Q321061); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Edimilson Fernandes](https://www.wikidata.org/wiki/Q21005806)** ([WP](https://de.wikipedia.org/wiki/Edimilson_Fernandes)) (2015–2016) — Add an end date (P582) to the membership → FC Sion (Q321061); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Elhadji Ciss](https://www.wikidata.org/wiki/Q55114641)** ([WP](https://en.wikipedia.org/wiki/Elhadji_Ciss)) — Add an end date (P582) to the membership → FC Sion (Q321061); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Elsad Zverotić](https://www.wikidata.org/wiki/Q1333510)** ([WP](https://de.wikipedia.org/wiki/Elsad_Zveroti%C4%87)) (2015–2018) — Add an end date (P582) to the membership → FC Sion (Q321061); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Euclides Cabral](https://www.wikidata.org/wiki/Q63063139)** ([WP](https://de.wikipedia.org/wiki/Euclides_Cabral)) — Add an end date (P582) to the membership → FC Sion (Q321061); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

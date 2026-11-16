@@ -3,8 +3,8 @@
 - Wikidata item: [Q15789](https://www.wikidata.org/wiki/Q15789)
 - Wikipedia article: [FC Bayern München](https://de.wikipedia.org/wiki/FC_Bayern_München)
 - Players in Wikipedia squad: 87
-- Current members on Wikidata: 211
-- Suggested edits: 265
+- Current members on Wikidata: 207
+- Suggested edits: 261
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (2)</strong></summary>
@@ -15,7 +15,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (194)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (190)</strong></summary>
 
 - **[Adam Aznou](https://www.wikidata.org/wiki/Q117288501)** ([WP](https://de.wikipedia.org/wiki/Adam_Aznou)) (2024–2025) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Adrian Fein](https://www.wikidata.org/wiki/Q56705037)** ([WP](https://de.wikipedia.org/wiki/Adrian_Fein)) (2020–2022) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -45,7 +45,6 @@
 - **[Birgit Leitner](https://www.wikidata.org/wiki/Q865272)** ([WP](https://de.wikipedia.org/wiki/Birgit_Leitner)) (2004–2009) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Bryan Zaragoza](https://www.wikidata.org/wiki/Q109853508)** ([WP](https://de.wikipedia.org/wiki/Bryan_Zaragoza)) (2024–) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Bryce Taylor](https://www.wikidata.org/wiki/Q946284)** ([WP](https://de.wikipedia.org/wiki/Bryce_Taylor)) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Chris Richards](https://www.wikidata.org/wiki/Q60839691)** ([WP](https://de.wikipedia.org/wiki/Chris_Richards)) (2020–2022) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Christiane Schmidt](https://www.wikidata.org/wiki/Q66500881)** ([WP](https://de.wikipedia.org/wiki/Christiane_Schmidt_(Fu%C3%9Fballspielerin))) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Christine Francke](https://www.wikidata.org/wiki/Q1083533)** ([WP](https://de.wikipedia.org/wiki/Christine_Francke)) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Cornelia Doll](https://www.wikidata.org/wiki/Q27862716)** ([WP](https://de.wikipedia.org/wiki/Cornelia_Doll)) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -107,7 +106,6 @@
 - **[Josef Mauder](https://www.wikidata.org/wiki/Q16216118)** ([WP](https://de.wikipedia.org/wiki/Josef_Mauder)) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Josef Pollack](https://www.wikidata.org/wiki/Q18334012)** ([WP](https://de.wikipedia.org/wiki/Josef_Pollack)) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Julia Meier](https://www.wikidata.org/wiki/Q66364009)** ([WP](https://de.wikipedia.org/wiki/Julia_Meier)) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Julian Green](https://www.wikidata.org/wiki/Q15241424)** ([WP](https://de.wikipedia.org/wiki/Julian_Green)) (2013–2016) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Justin Butler](https://www.wikidata.org/wiki/Q96645790)** ([WP](https://de.wikipedia.org/wiki/Justin_Butler)) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Jutta Lehner](https://www.wikidata.org/wiki/Q30311584)** ([WP](https://de.wikipedia.org/wiki/Jutta_Lehner)) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Karl-Heinz Lappe](https://www.wikidata.org/wiki/Q1729907)** ([WP](https://de.wikipedia.org/wiki/Karl-Heinz_Lappe)) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -154,7 +152,6 @@
 - **[Michael Eberwein](https://www.wikidata.org/wiki/Q55819563)** ([WP](https://de.wikipedia.org/wiki/Michael_Eberwein)) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Michael Hobmeier](https://www.wikidata.org/wiki/Q84049644)** — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Michael Netolitzky](https://www.wikidata.org/wiki/Q54666767)** ([WP](https://de.wikipedia.org/wiki/Michael_Netolitzky)) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Michaël Cuisance](https://www.wikidata.org/wiki/Q40352866)** ([WP](https://de.wikipedia.org/wiki/Micha%C3%ABl_Cuisance)) (2019–2021) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Nadine Angerer](https://www.wikidata.org/wiki/Q273530)** ([WP](https://de.wikipedia.org/wiki/Nadine_Angerer)) (1999–2001) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Nicole Maurer](https://www.wikidata.org/wiki/Q1987036)** ([WP](https://de.wikipedia.org/wiki/Nicole_Maurer_(Fu%C3%9Fballspielerin))) (2010–2013) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Niklas Dorsch](https://www.wikidata.org/wiki/Q24449743)** ([WP](https://de.wikipedia.org/wiki/Niklas_Dorsch)) (2016–2018) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -176,7 +173,6 @@
 - **[Q136483556](https://www.wikidata.org/wiki/Q136483556)** — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Q32172600](https://www.wikidata.org/wiki/Q32172600)** — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Quirin Löppert](https://www.wikidata.org/wiki/Q2123442)** ([WP](https://de.wikipedia.org/wiki/Quirin_L%C3%B6ppert)) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Rafinha](https://www.wikidata.org/wiki/Q174926)** ([WP](https://de.wikipedia.org/wiki/Rafinha_(Fu%C3%9Fballspieler,_1985))) (2011–2019) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Raif Husic](https://www.wikidata.org/wiki/Q17488342)** ([WP](https://de.wikipedia.org/wiki/Raif_Husi%C4%87)) (2014) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Rainer Berg](https://www.wikidata.org/wiki/Q2127992)** ([WP](https://de.wikipedia.org/wiki/Rainer_Berg_(Fu%C3%9Fballspieler))) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Ramona Treyer](https://www.wikidata.org/wiki/Q2130289)** ([WP](https://de.wikipedia.org/wiki/Ramona_Treyer)) — Add an end date (P582) to the membership → FC Bayern München (Q15789); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -215,7 +211,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (32)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (33)</strong></summary>
 
 - **[Anton Heinz](https://www.wikidata.org/wiki/Q128497615)** ([WP](https://de.wikipedia.org/wiki/Anton_Heinz)) — Add a 'member of sports team' (P54) statement → FC Bayern München (Q15789); the player is in the current squad on Wikipedia.
 - **[Artur Degraf](https://www.wikidata.org/wiki/Q139666359)** ([WP](https://en.wikipedia.org/wiki/Artur_Degraf)) — Add a 'member of sports team' (P54) statement → FC Bayern München (Q15789); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
@@ -242,6 +238,7 @@
 - **[Michael Matosevic](https://www.wikidata.org/wiki/Q126102514)** ([WP](https://de.wikipedia.org/wiki/Michael_Matosevic)) — Add a 'member of sports team' (P54) statement → FC Bayern München (Q15789); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Mudaser Sadat](https://www.wikidata.org/wiki/Q136344041)** ([WP](https://de.wikipedia.org/wiki/Mudaser_Sadat)) — Add a 'member of sports team' (P54) statement → FC Bayern München (Q15789); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Nathaniel Brown](https://www.wikidata.org/wiki/Q122351097)** ([WP](https://de.wikipedia.org/wiki/Nathaniel_Brown_(Fußballspieler))) (2026–) — Add a 'member of sports team' (P54) statement → FC Bayern München (Q15789); the player is in the current squad on Wikipedia.
+- **[Oluwaseyi Wilson](https://www.wikidata.org/wiki/Q142109562)** ([WP](https://en.wikipedia.org/wiki/Oluwaseyi_Wilson)) — Add a 'member of sports team' (P54) statement → FC Bayern München (Q15789); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Raphael Pavlić](https://www.wikidata.org/wiki/Q139500780)** ([WP](https://en.wikipedia.org/wiki/Raphael_Pavli%C4%87)) — Add a 'member of sports team' (P54) statement → FC Bayern München (Q15789); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Richard Ajayi](https://www.wikidata.org/wiki/Q141717807)** ([WP](https://en.wikipedia.org/wiki/Richard_Ajayi)) — Add a 'member of sports team' (P54) statement → FC Bayern München (Q15789); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Roko Mijatović](https://www.wikidata.org/wiki/Q138926025)** ([WP](https://en.wikipedia.org/wiki/Roko_Mijatovi%C4%87)) — Add a 'member of sports team' (P54) statement → FC Bayern München (Q15789); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
@@ -260,7 +257,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no Wikidata item could be found (36)</strong></summary>
+<summary><strong>In current squad, but no Wikidata item could be found (35)</strong></summary>
 
 - **10. Januar 2007** — '10. Januar 2007' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **11. Februar 1996** — '11. Februar 1996' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
@@ -295,7 +292,6 @@
 - **Matteo Maric/** — 'Matteo Maric/' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Michael Scott** — 'Michael Scott' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Min-jae Kim** — 'Min-jae Kim' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Oluwaseyi Wilson** — 'Oluwaseyi Wilson' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Philipp von Taube** — 'Philipp von Taube' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Rayan Moumouni** — 'Rayan Moumouni' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 

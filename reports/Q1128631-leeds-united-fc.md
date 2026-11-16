@@ -4,7 +4,7 @@
 - Wikipedia article: [Leeds United F.C.](https://en.wikipedia.org/wiki/Leeds_United_F.C.)
 - Players in Wikipedia squad: 31
 - Current members on Wikidata: 181
-- Suggested edits: 190
+- Suggested edits: 186
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (1)</strong></summary>
@@ -14,7 +14,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (169)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (167)</strong></summary>
 
 - **[Aapo Halme](https://www.wikidata.org/wiki/Q17380497)** ([WP](https://en.wikipedia.org/wiki/Aapo_Halme)) (2018–2019) — Add an end date (P582) to the membership → Leeds United F.C. (Q1128631); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Adam Lockwood](https://www.wikidata.org/wiki/Q2823973)** ([WP](https://en.wikipedia.org/wiki/Adam_Lockwood)) — Add an end date (P582) to the membership → Leeds United F.C. (Q1128631); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -121,7 +121,6 @@
 - **[Leslie Murphy](https://www.wikidata.org/wiki/Q56289951)** ([WP](https://en.wikipedia.org/wiki/Leslie_Murphy_(footballer))) — Add an end date (P582) to the membership → Leeds United F.C. (Q1128631); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Lewie Coyle](https://www.wikidata.org/wiki/Q22003774)** ([WP](https://en.wikipedia.org/wiki/Lewie_Coyle)) (2014–2020) — Add an end date (P582) to the membership → Leeds United F.C. (Q1128631); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Liam Bridcutt](https://www.wikidata.org/wiki/Q2080923)** ([WP](https://en.wikipedia.org/wiki/Liam_Bridcutt)) (2016–2017) — Add an end date (P582) to the membership → Leeds United F.C. (Q1128631); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Liam Cooper](https://www.wikidata.org/wiki/Q771494)** ([WP](https://en.wikipedia.org/wiki/Liam_Cooper)) (2014–2024) — Add an end date (P582) to the membership → Leeds United F.C. (Q1128631); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Liam McCarron](https://www.wikidata.org/wiki/Q58008555)** ([WP](https://en.wikipedia.org/wiki/Liam_McCarron)) (2019–2022) — Add an end date (P582) to the membership → Leeds United F.C. (Q1128631); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Luis Sinisterra](https://www.wikidata.org/wiki/Q26838145)** ([WP](https://en.wikipedia.org/wiki/Luis_Sinisterra)) (2022–2024) — Add an end date (P582) to the membership → Leeds United F.C. (Q1128631); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Luke Murphy](https://www.wikidata.org/wiki/Q10462037)** ([WP](https://en.wikipedia.org/wiki/Luke_Murphy_(English_footballer))) (2013–2018) — Add an end date (P582) to the membership → Leeds United F.C. (Q1128631); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -157,7 +156,6 @@
 - **[Robbie Henderson](https://www.wikidata.org/wiki/Q7340914)** ([WP](https://en.wikipedia.org/wiki/Robbie_Henderson)) — Add an end date (P582) to the membership → Leeds United F.C. (Q1128631); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Romario Vieira](https://www.wikidata.org/wiki/Q50847573)** ([WP](https://en.wikipedia.org/wiki/Rom%C3%A1rio_Vieira)) (2018) — Add an end date (P582) to the membership → Leeds United F.C. (Q1128631); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Ronaldo Vieira](https://www.wikidata.org/wiki/Q17403515)** ([WP](https://en.wikipedia.org/wiki/Ronaldo_Vieira_(Brazilian_footballer))) — Add an end date (P582) to the membership → Leeds United F.C. (Q1128631); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Ross Turnbull](https://www.wikidata.org/wiki/Q245022)** ([WP](https://en.wikipedia.org/wiki/Ross_Turnbull)) (2015–2017) — Add an end date (P582) to the membership → Leeds United F.C. (Q1128631); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Roy Wood](https://www.wikidata.org/wiki/Q6246427)** ([WP](https://en.wikipedia.org/wiki/Royden_Wood)) (1952–1959) — Add an end date (P582) to the membership → Leeds United F.C. (Q1128631); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Russell Wainscoat](https://www.wikidata.org/wiki/Q6229232)** ([WP](https://en.wikipedia.org/wiki/Russell_Wainscoat)) — Add an end date (P582) to the membership → Leeds United F.C. (Q1128631); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Scott Kerr](https://www.wikidata.org/wiki/Q7436615)** ([WP](https://en.wikipedia.org/wiki/Scott_Kerr)) — Add an end date (P582) to the membership → Leeds United F.C. (Q1128631); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -189,12 +187,10 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (18)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (16)</strong></summary>
 
 - **[Brenden Aaronson](https://www.wikidata.org/wiki/Q33129609)** ([WP](https://en.wikipedia.org/wiki/Brenden_Aaronson)) (2022–) — Add a 'member of sports team' (P54) statement → Leeds United F.C. (Q1128631); the player is in the current squad on Wikipedia.
-- **[Daniel James](https://www.wikidata.org/wiki/Q30689579)** ([WP](https://en.wikipedia.org/wiki/Daniel_James_(footballer))) (2021–) — Add a 'member of sports team' (P54) statement → Leeds United F.C. (Q1128631); the player is in the current squad on Wikipedia.
 - **[Gabriel Gudmundsson](https://www.wikidata.org/wiki/Q29318963)** ([WP](https://en.wikipedia.org/wiki/Gabriel_Gudmundsson)) (2025–) — Add a 'member of sports team' (P54) statement → Leeds United F.C. (Q1128631); the player is in the current squad on Wikipedia.
-- **[Harry Wilson](https://www.wikidata.org/wiki/Q2476368)** ([WP](https://en.wikipedia.org/wiki/Harry_Wilson_(footballer,_born_1997))) (2026–) — Add a 'member of sports team' (P54) statement → Leeds United F.C. (Q1128631); the player is in the current squad on Wikipedia.
 - **[Ilia Gruev](https://www.wikidata.org/wiki/Q66433945)** ([WP](https://en.wikipedia.org/wiki/Ilia_Gruev_(footballer,_born_2000))) (2023–) — Add a 'member of sports team' (P54) statement → Leeds United F.C. (Q1128631); the player is in the current squad on Wikipedia.
 - **[James Trafford](https://www.wikidata.org/wiki/Q107985608)** ([WP](https://en.wikipedia.org/wiki/James_Trafford)) (2026–) — Add a 'member of sports team' (P54) statement → Leeds United F.C. (Q1128631); the player is in the current squad on Wikipedia.
 - **[Jayden Bogle](https://www.wikidata.org/wiki/Q56223640)** ([WP](https://en.wikipedia.org/wiki/Jayden_Bogle)) (2024–) — Add a 'member of sports team' (P54) statement → Leeds United F.C. (Q1128631); the player is in the current squad on Wikipedia.

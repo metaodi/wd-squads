@@ -3,8 +3,8 @@
 - Wikidata item: [Q19568](https://www.wikidata.org/wiki/Q19568)
 - Wikipedia article: [AFC Bournemouth](https://en.wikipedia.org/wiki/AFC_Bournemouth)
 - Players in Wikipedia squad: 31
-- Current members on Wikidata: 130
-- Suggested edits: 140
+- Current members on Wikidata: 127
+- Suggested edits: 137
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (1)</strong></summary>
@@ -14,7 +14,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (119)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (116)</strong></summary>
 
 - **[Alan Noble](https://www.wikidata.org/wiki/Q19577438)** ([WP](https://en.wikipedia.org/wiki/Alan_Noble_(footballer))) — Add an end date (P582) to the membership → AFC Bournemouth (Q19568); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alex Forbes](https://www.wikidata.org/wiki/Q4717736)** ([WP](https://en.wikipedia.org/wiki/Alex_S._Forbes)) — Add an end date (P582) to the membership → AFC Bournemouth (Q19568); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -27,7 +27,6 @@
 - **[Arnold Woollard](https://www.wikidata.org/wiki/Q140494655)** ([WP](https://en.wikipedia.org/wiki/Arnold_Woollard)) (1956–1962) — Add an end date (P582) to the membership → AFC Bournemouth (Q19568); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Baily Cargill](https://www.wikidata.org/wiki/Q16727828)** ([WP](https://en.wikipedia.org/wiki/Baily_Cargill)) (2012–2018) — Add an end date (P582) to the membership → AFC Bournemouth (Q19568); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Ben Whitfield](https://www.wikidata.org/wiki/Q26837660)** ([WP](https://en.wikipedia.org/wiki/Ben_Whitfield)) (2014–2018) — Add an end date (P582) to the membership → AFC Bournemouth (Q19568); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Benik Afobe](https://www.wikidata.org/wiki/Q276208)** ([WP](https://en.wikipedia.org/wiki/Benik_Afobe)) — Add an end date (P582) to the membership → AFC Bournemouth (Q19568); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Bill Kitchener](https://www.wikidata.org/wiki/Q4909750)** ([WP](https://en.wikipedia.org/wiki/Bill_Kitchener)) (1971–1972) — Add an end date (P582) to the membership → AFC Bournemouth (Q19568); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Bill Thompson](https://www.wikidata.org/wiki/Q4911140)** ([WP](https://en.wikipedia.org/wiki/Bill_Thompson_(Scottish_footballer))) — Add an end date (P582) to the membership → AFC Bournemouth (Q19568); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Billy Tyler](https://www.wikidata.org/wiki/Q28873077)** ([WP](https://en.wikipedia.org/wiki/Billy_Tyler)) — Add an end date (P582) to the membership → AFC Bournemouth (Q19568); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -40,7 +39,6 @@
 - **[Charlie Daniels](https://www.wikidata.org/wiki/Q5084755)** ([WP](https://en.wikipedia.org/wiki/Charlie_Daniels_(footballer))) (2012–2020) — Add an end date (P582) to the membership → AFC Bournemouth (Q19568); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Clive Payne](https://www.wikidata.org/wiki/Q5134645)** ([WP](https://en.wikipedia.org/wiki/Clive_Payne)) (1973–) — Add an end date (P582) to the membership → AFC Bournemouth (Q19568); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Corey Jordan](https://www.wikidata.org/wiki/Q27063996)** ([WP](https://en.wikipedia.org/wiki/Corey_Jordan)) (2016–2021) — Add an end date (P582) to the membership → AFC Bournemouth (Q19568); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Dan Gosling](https://www.wikidata.org/wiki/Q317756)** ([WP](https://en.wikipedia.org/wiki/Dan_Gosling)) (2014–2021) — Add an end date (P582) to the membership → AFC Bournemouth (Q19568); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Dango Ouattara](https://www.wikidata.org/wiki/Q108000402)** ([WP](https://en.wikipedia.org/wiki/Dango_Ouattara)) (2023–2025) — Add an end date (P582) to the membership → AFC Bournemouth (Q19568); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Darren Randolph](https://www.wikidata.org/wiki/Q3016542)** ([WP](https://en.wikipedia.org/wiki/Darren_Randolph)) (2023–2024) — Add an end date (P582) to the membership → AFC Bournemouth (Q19568); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Dave Bennett](https://www.wikidata.org/wiki/Q28313200)** ([WP](https://en.wikipedia.org/wiki/Dave_Bennett_(footballer,_born_1939))) — Add an end date (P582) to the membership → AFC Bournemouth (Q19568); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -101,7 +99,6 @@
 - **[Mark Newson](https://www.wikidata.org/wiki/Q6769020)** ([WP](https://en.wikipedia.org/wiki/Mark_Newson)) — Add an end date (P582) to the membership → AFC Bournemouth (Q19568); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Matt Butcher](https://www.wikidata.org/wiki/Q22958673)** ([WP](https://en.wikipedia.org/wiki/Matt_Butcher_(footballer))) (2015–2020) — Add an end date (P582) to the membership → AFC Bournemouth (Q19568); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Matt Worthington](https://www.wikidata.org/wiki/Q30147949)** ([WP](https://en.wikipedia.org/wiki/Matt_Worthington)) (2016–2019) — Add an end date (P582) to the membership → AFC Bournemouth (Q19568); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Max Gradel](https://www.wikidata.org/wiki/Q714036)** ([WP](https://en.wikipedia.org/wiki/Max_Gradel)) (2015–2018) — Add an end date (P582) to the membership → AFC Bournemouth (Q19568); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Mikael Ndjoli](https://www.wikidata.org/wiki/Q55820201)** ([WP](https://en.wikipedia.org/wiki/Mikael_Ndjoli)) (2018–2021) — Add an end date (P582) to the membership → AFC Bournemouth (Q19568); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Milton Graham](https://www.wikidata.org/wiki/Q6861104)** ([WP](https://en.wikipedia.org/wiki/Milton_Graham)) (1981–1985) — Add an end date (P582) to the membership → AFC Bournemouth (Q19568); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Nnamdi Ofoborh](https://www.wikidata.org/wiki/Q59913726)** ([WP](https://en.wikipedia.org/wiki/Nnamdi_Ofoborh)) (2017–2021) — Add an end date (P582) to the membership → AFC Bournemouth (Q19568); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

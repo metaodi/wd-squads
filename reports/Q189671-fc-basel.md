@@ -3,8 +3,8 @@
 - Wikidata item: [Q189671](https://www.wikidata.org/wiki/Q189671)
 - Wikipedia article: [FC Basel](https://de.wikipedia.org/wiki/FC_Basel)
 - Players in Wikipedia squad: 28
-- Current members on Wikidata: 278
-- Suggested edits: 299
+- Current members on Wikidata: 272
+- Suggested edits: 293
 
 <details open>
 <summary><strong>In current squad, but no membership statement on Wikidata (20)</strong></summary>
@@ -33,7 +33,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (274)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (268)</strong></summary>
 
 - **[Adama Traoré](https://www.wikidata.org/wiki/Q4680091)** ([WP](https://de.wikipedia.org/wiki/Adama_Traor%C3%A9_(Fu%C3%9Fballspieler,_1990))) (2015–2017) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Adolf Frey](https://www.wikidata.org/wiki/Q96371486)** ([WP](https://en.wikipedia.org/wiki/Adolf_Frey_(footballer))) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -44,7 +44,6 @@
 - **[Alberto Losa](https://www.wikidata.org/wiki/Q96217270)** ([WP](https://en.wikipedia.org/wiki/Alberto_Losa)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alex Mathys](https://www.wikidata.org/wiki/Q94372056)** ([WP](https://en.wikipedia.org/wiki/Alex_Mathys)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alexander Ebner](https://www.wikidata.org/wiki/Q95692548)** ([WP](https://en.wikipedia.org/wiki/Alexander_Ebner_(footballer))) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Alexander Fransson](https://www.wikidata.org/wiki/Q10404987)** ([WP](https://de.wikipedia.org/wiki/Alexander_Fransson)) (2016–2018) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alexandra Szarvas](https://www.wikidata.org/wiki/Q527066)** ([WP](https://de.wikipedia.org/wiki/Alexandra_Szarvas)) (2014–2017) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alfred Enderlin](https://www.wikidata.org/wiki/Q63184450)** ([WP](https://en.wikipedia.org/wiki/Alfred_Enderlin)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alfred Heidig](https://www.wikidata.org/wiki/Q88387536)** ([WP](https://en.wikipedia.org/wiki/Alfred_Heidig)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -99,7 +98,6 @@
 - **[Emil Schreyer](https://www.wikidata.org/wiki/Q61911382)** ([WP](https://en.wikipedia.org/wiki/Emil_Schreyer)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Enrico Ardizzoia](https://www.wikidata.org/wiki/Q91650394)** ([WP](https://en.wikipedia.org/wiki/Enrico_Ardizzoia)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Enrico Mazzola](https://www.wikidata.org/wiki/Q83559496)** ([WP](https://en.wikipedia.org/wiki/Enrico_Mazzola)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Eray Cömert](https://www.wikidata.org/wiki/Q24052364)** ([WP](https://de.wikipedia.org/wiki/Eray_C%C3%B6mert)) (2016–2022) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Erhard Grieder](https://www.wikidata.org/wiki/Q95693019)** ([WP](https://en.wikipedia.org/wiki/Erhard_Grieder)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Erich Andres](https://www.wikidata.org/wiki/Q92964872)** ([WP](https://en.wikipedia.org/wiki/Erich_Andres_(footballer))) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Erich Grether](https://www.wikidata.org/wiki/Q95955367)** ([WP](https://en.wikipedia.org/wiki/Erich_Grether)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -205,7 +203,6 @@
 - **[Ludwig Stroh](https://www.wikidata.org/wiki/Q91677037)** ([WP](https://en.wikipedia.org/wiki/Ludwig_Stroh)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Luka Lapenda](https://www.wikidata.org/wiki/Q6701606)** ([WP](https://en.wikipedia.org/wiki/Luka_Lapenda)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Madison Solow](https://www.wikidata.org/wiki/Q42693065)** ([WP](https://de.wikipedia.org/wiki/Madison_So%C5%82ow)) (2018–2019) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Marc Janko](https://www.wikidata.org/wiki/Q344107)** ([WP](https://de.wikipedia.org/wiki/Marc_Janko)) (2015–2017) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Markus Pfirter](https://www.wikidata.org/wiki/Q65560125)** ([WP](https://en.wikipedia.org/wiki/Markus_Pfirter)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Markus Tanner](https://www.wikidata.org/wiki/Q964739)** ([WP](https://de.wikipedia.org/wiki/Markus_Tanner)) (1973–1981) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Martin Hägele](https://www.wikidata.org/wiki/Q1904112)** ([WP](https://de.wikipedia.org/wiki/Martin_H%C3%A4gele_(Fu%C3%9Fballspieler))) (1974–1975) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -218,13 +215,11 @@
 - **[Max Senn](https://www.wikidata.org/wiki/Q66085032)** ([WP](https://de.wikipedia.org/wiki/Max_Senn)) (1906–1907) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Max Strasser](https://www.wikidata.org/wiki/Q87759006)** ([WP](https://en.wikipedia.org/wiki/Max_Strasser)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Micha Rahmen](https://www.wikidata.org/wiki/Q65622072)** ([WP](https://en.wikipedia.org/wiki/Micha_Rahmen)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Michael Lang](https://www.wikidata.org/wiki/Q679530)** ([WP](https://de.wikipedia.org/wiki/Michael_Lang_(Fussballspieler,_1991))) (2021–2024) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Nadine Rolser](https://www.wikidata.org/wiki/Q1563096)** ([WP](https://de.wikipedia.org/wiki/Nadine_Nilius)) (2013–2016) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Nicolas Hunziker](https://www.wikidata.org/wiki/Q24530635)** ([WP](https://de.wikipedia.org/wiki/Nicolas_Hunziker)) (2015–2017) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Noa Dundas](https://www.wikidata.org/wiki/Q111336227)** ([WP](https://en.wikipedia.org/wiki/Noa_Dundas)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Noah Okafor](https://www.wikidata.org/wiki/Q55286732)** ([WP](https://de.wikipedia.org/wiki/Noah_Okafor)) (2018–2020) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Olivier Bauer](https://www.wikidata.org/wiki/Q65622083)** ([WP](https://en.wikipedia.org/wiki/Olivier_Bauer)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Omar Gaber](https://www.wikidata.org/wiki/Q2736028)** ([WP](https://de.wikipedia.org/wiki/Omar_Gaber)) (2016–2018) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Orges Bunjaku](https://www.wikidata.org/wiki/Q84822581)** ([WP](https://de.wikipedia.org/wiki/Orges_Bunjaku)) (2021) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Oswald Capra](https://www.wikidata.org/wiki/Q96312919)** ([WP](https://en.wikipedia.org/wiki/Oswald_Capra)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Othmar Saner](https://www.wikidata.org/wiki/Q91689182)** ([WP](https://en.wikipedia.org/wiki/Othmar_Saner)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -249,7 +244,6 @@
 - **[Pierre Redolfi](https://www.wikidata.org/wiki/Q96217315)** ([WP](https://en.wikipedia.org/wiki/Pierre_Redolfi)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Raoul Petretta](https://www.wikidata.org/wiki/Q33044479)** ([WP](https://de.wikipedia.org/wiki/Raoul_Petretta)) (2017–2022) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Raymond Gilliéron](https://www.wikidata.org/wiki/Q97006349)** ([WP](https://en.wikipedia.org/wiki/Raymond_Gilli%C3%A9ron)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Renato Steffen](https://www.wikidata.org/wiki/Q16234212)** ([WP](https://de.wikipedia.org/wiki/Renato_Steffen)) (2016–2018) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[René Hebinger](https://www.wikidata.org/wiki/Q57292589)** ([WP](https://en.wikipedia.org/wiki/Ren%C3%A9_Hebinger)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[René Klauser](https://www.wikidata.org/wiki/Q96654510)** ([WP](https://en.wikipedia.org/wiki/Ren%C3%A9_Klauser)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[René Schaller](https://www.wikidata.org/wiki/Q94371278)** ([WP](https://en.wikipedia.org/wiki/Ren%C3%A9_Schaller)) — Add an end date (P582) to the membership → FC Basel (Q189671); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

@@ -3,8 +3,8 @@
 - Wikidata item: [Q19467](https://www.wikidata.org/wiki/Q19467)
 - Wikipedia article: [Crystal Palace F.C.](https://en.wikipedia.org/wiki/Crystal_Palace_F.C.)
 - Players in Wikipedia squad: 34
-- Current members on Wikidata: 175
-- Suggested edits: 178
+- Current members on Wikidata: 172
+- Suggested edits: 173
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (1)</strong></summary>
@@ -14,7 +14,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (159)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (155)</strong></summary>
 
 - **[Adrian Birch](https://www.wikidata.org/wiki/Q14527004)** ([WP](https://en.wikipedia.org/wiki/Adrian_Birch)) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Adrian Mariappa](https://www.wikidata.org/wiki/Q10572)** ([WP](https://en.wikipedia.org/wiki/Adrian_Mariappa)) (2013–2016) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -45,7 +45,6 @@
 - **[Cliff Rodgers](https://www.wikidata.org/wiki/Q18922685)** ([WP](https://en.wikipedia.org/wiki/Cliff_Rodgers)) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Clifford Coupland](https://www.wikidata.org/wiki/Q28474431)** ([WP](https://en.wikipedia.org/wiki/Clifford_Coupland)) (1930–1931) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Connor Dymond](https://www.wikidata.org/wiki/Q22098258)** ([WP](https://en.wikipedia.org/wiki/Connor_Dymond)) (2013–2016) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Connor Wickham](https://www.wikidata.org/wiki/Q126422)** ([WP](https://en.wikipedia.org/wiki/Connor_Wickham)) (2015–2021) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Craig Dobson](https://www.wikidata.org/wiki/Q10397456)** ([WP](https://en.wikipedia.org/wiki/Craig_Dobson)) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Damien Delaney](https://www.wikidata.org/wiki/Q2736210)** ([WP](https://en.wikipedia.org/wiki/Damien_Delaney)) (2012–2018) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Danny Allen-Page](https://www.wikidata.org/wiki/Q5220091)** ([WP](https://en.wikipedia.org/wiki/Danny_Allen-Page)) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -58,7 +57,6 @@
 - **[Edwin Myers](https://www.wikidata.org/wiki/Q28939106)** ([WP](https://en.wikipedia.org/wiki/Edwin_Myers_(sportsman))) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Ernie Walley](https://www.wikidata.org/wiki/Q5394780)** ([WP](https://en.wikipedia.org/wiki/Ernie_Walley)) (1959–) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Fisayo Adarabioyo](https://www.wikidata.org/wiki/Q26837817)** ([WP](https://en.wikipedia.org/wiki/Fisayo_Adarabioyo)) (2014–2015) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Fraizer Campbell](https://www.wikidata.org/wiki/Q126181)** ([WP](https://en.wikipedia.org/wiki/Fraizer_Campbell)) (2014–2017) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Frank Beresford](https://www.wikidata.org/wiki/Q41451088)** ([WP](https://en.wikipedia.org/wiki/Frank_Beresford_(footballer))) (1936–1937) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Frank Boulton](https://www.wikidata.org/wiki/Q50528952)** ([WP](https://en.wikipedia.org/wiki/Frank_Boulton_(footballer))) (1950–) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Frank Manders](https://www.wikidata.org/wiki/Q28810365)** ([WP](https://en.wikipedia.org/wiki/Frank_Manders)) (1931–1935) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -106,7 +104,6 @@
 - **[John Phillips](https://www.wikidata.org/wiki/Q15462015)** ([WP](https://en.wikipedia.org/wiki/John_Phillips_(footballer))) (1982) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[John Salthouse](https://www.wikidata.org/wiki/Q10857106)** ([WP](https://en.wikipedia.org/wiki/John_Salthouse)) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[John Taylor](https://www.wikidata.org/wiki/Q65050487)** ([WP](https://en.wikipedia.org/wiki/John_Taylor_(footballer,_born_1926))) (1948–1949) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Jonny Williams](https://www.wikidata.org/wiki/Q2066985)** ([WP](https://en.wikipedia.org/wiki/Jonny_Williams)) (2011–2019) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Jordon Mutch](https://www.wikidata.org/wiki/Q582549)** ([WP](https://en.wikipedia.org/wiki/Jordon_Mutch)) (2015–2019) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Joseph Hungbo](https://www.wikidata.org/wiki/Q83688339)** ([WP](https://en.wikipedia.org/wiki/Joseph_Hungbo)) (2018–2019) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Julián Speroni](https://www.wikidata.org/wiki/Q690663)** ([WP](https://en.wikipedia.org/wiki/Juli%C3%A1n_Speroni)) (2004–2019) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -141,7 +138,6 @@
 - **[Reece Deakin](https://www.wikidata.org/wiki/Q36489387)** ([WP](https://en.wikipedia.org/wiki/Reece_Deakin)) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Reg Cropper](https://www.wikidata.org/wiki/Q65617346)** ([WP](https://en.wikipedia.org/wiki/Reg_Cropper)) (1931–1932) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Rinsola Babajide](https://www.wikidata.org/wiki/Q28864269)** ([WP](https://en.wikipedia.org/wiki/Rinsola_Babajide)) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Rob Holding](https://www.wikidata.org/wiki/Q21061767)** ([WP](https://en.wikipedia.org/wiki/Rob_Holding)) (2023–2025) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Robert McCracken](https://www.wikidata.org/wiki/Q27922186)** ([WP](https://en.wikipedia.org/wiki/Robert_McCracken_(footballer))) (1920–1926) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Robert Orr](https://www.wikidata.org/wiki/Q96402236)** ([WP](https://en.wikipedia.org/wiki/Robert_Orr_(footballer))) (1926–1928) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Roger McDonald](https://www.wikidata.org/wiki/Q78823154)** ([WP](https://en.wikipedia.org/wiki/Roger_McDonald_(footballer))) (1957) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -179,14 +175,13 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (17)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (16)</strong></summary>
 
 - **[Chadi Riad](https://www.wikidata.org/wiki/Q104784108)** ([WP](https://en.wikipedia.org/wiki/Chadi_Riad)) (2024–) — Add a 'member of sports team' (P54) statement → Crystal Palace F.C. (Q19467); the player is in the current squad on Wikipedia.
 - **[Cheick Doucouré](https://www.wikidata.org/wiki/Q47490408)** ([WP](https://en.wikipedia.org/wiki/Cheick_Doucouré)) (2022–) — Add a 'member of sports team' (P54) statement → Crystal Palace F.C. (Q19467); the player is in the current squad on Wikipedia.
 - **[Darío Osorio](https://www.wikidata.org/wiki/Q110805295)** ([WP](https://en.wikipedia.org/wiki/Darío_Osorio)) (2026–) — Add a 'member of sports team' (P54) statement → Crystal Palace F.C. (Q19467); the player is in the current squad on Wikipedia.
 - **[Dwight McNeil](https://www.wikidata.org/wiki/Q53652291)** ([WP](https://en.wikipedia.org/wiki/Dwight_McNeil)) (2026–) — Add a 'member of sports team' (P54) statement → Crystal Palace F.C. (Q19467); the player is in the current squad on Wikipedia.
 - **[Evann Guessand](https://www.wikidata.org/wiki/Q98593672)** ([WP](https://en.wikipedia.org/wiki/Evann_Guessand)) (2026–) — Add a 'member of sports team' (P54) statement → Crystal Palace F.C. (Q19467); the player is in the current squad on Wikipedia.
-- **[Ismaïla Sarr](https://www.wikidata.org/wiki/Q26924482)** ([WP](https://en.wikipedia.org/wiki/Ismaïla_Sarr)) (2024–) — Add a 'member of sports team' (P54) statement → Crystal Palace F.C. (Q19467); the player is in the current squad on Wikipedia.
 - **[Jaydee Canvot](https://www.wikidata.org/wiki/Q129404148)** ([WP](https://en.wikipedia.org/wiki/Jaydee_Canvot)) (2025–) — Add a 'member of sports team' (P54) statement → Crystal Palace F.C. (Q19467); the player is in the current squad on Wikipedia.
 - **[Jesurun Rak-Sakyi](https://www.wikidata.org/wiki/Q108094357)** ([WP](https://en.wikipedia.org/wiki/Jesurun_Rak-Sakyi)) (2021–) — Add a 'member of sports team' (P54) statement → Crystal Palace F.C. (Q19467); the player is in the current squad on Wikipedia.
 - **[Jørgen Strand Larsen](https://www.wikidata.org/wiki/Q28933132)** ([WP](https://en.wikipedia.org/wiki/Jørgen_Strand_Larsen)) (2026–) — Add a 'member of sports team' (P54) statement → Crystal Palace F.C. (Q19467); the player is in the current squad on Wikipedia.

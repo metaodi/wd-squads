@@ -3,8 +3,8 @@
 - Wikidata item: [Q141971](https://www.wikidata.org/wiki/Q141971)
 - Wikipedia article: [1. FC Union Berlin](https://de.wikipedia.org/wiki/1._FC_Union_Berlin)
 - Players in Wikipedia squad: 53
-- Current members on Wikidata: 88
-- Suggested edits: 128
+- Current members on Wikidata: 83
+- Suggested edits: 121
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (19)</strong></summary>
@@ -32,18 +32,16 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (80)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (74)</strong></summary>
 
 - **[Abdallah Gomaa](https://www.wikidata.org/wiki/Q15770027)** ([WP](https://de.wikipedia.org/wiki/Abdallah_Gomaa)) (2014) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Adrian Nikçi](https://www.wikidata.org/wiki/Q373742)** ([WP](https://de.wikipedia.org/wiki/Adrian_Nikci)) (2015–2017) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Ailien Poese](https://www.wikidata.org/wiki/Q405123)** ([WP](https://de.wikipedia.org/wiki/Ailien_Poese)) (2000–2012) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Alex Král](https://www.wikidata.org/wiki/Q29963119)** ([WP](https://de.wikipedia.org/wiki/Alex_Kr%C3%A1l)) (2023–2026) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Andreas Anter](https://www.wikidata.org/wiki/Q495812)** ([WP](https://de.wikipedia.org/wiki/Andreas_Anter_(Fu%C3%9Fballspieler))) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Andreas Baingo](https://www.wikidata.org/wiki/Q55517220)** ([WP](https://de.wikipedia.org/wiki/Andreas_Baingo)) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Andreas Wegener](https://www.wikidata.org/wiki/Q501168)** ([WP](https://de.wikipedia.org/wiki/Andreas_Wegener_(Fu%C3%9Fballspieler))) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[André Hofschneider](https://www.wikidata.org/wiki/Q519675)** ([WP](https://de.wikipedia.org/wiki/Andr%C3%A9_Hofschneider)) (1988–1994) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Anthony Ujah](https://www.wikidata.org/wiki/Q574080)** ([WP](https://de.wikipedia.org/wiki/Anthony_Ujah)) (2019–2022) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Atsuto Uchida](https://www.wikidata.org/wiki/Q310607)** ([WP](https://de.wikipedia.org/wiki/Atsuto_Uchida)) (2017) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[August Hamann](https://www.wikidata.org/wiki/Q65697068)** ([WP](https://de.wikipedia.org/wiki/August_Hamann_(Fu%C3%9Fballspieler))) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Benedict Hollerbach](https://www.wikidata.org/wiki/Q99484682)** ([WP](https://de.wikipedia.org/wiki/Benedict_Hollerbach)) (2023–2025) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Benjamin Kessel](https://www.wikidata.org/wiki/Q817567)** ([WP](https://de.wikipedia.org/wiki/Benjamin_Kessel)) (2015–2017) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -60,7 +58,6 @@
 - **[Dieter Wünsch](https://www.wikidata.org/wiki/Q1223052)** ([WP](https://de.wikipedia.org/wiki/Dieter_W%C3%BCnsch_(Fu%C3%9Fballspieler))) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Dirk Ketzer](https://www.wikidata.org/wiki/Q1227914)** ([WP](https://de.wikipedia.org/wiki/Dirk_Ketzer)) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Dirk Koenen](https://www.wikidata.org/wiki/Q1227917)** ([WP](https://de.wikipedia.org/wiki/Dirk_Koenen)) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Emanuel Pogatetz](https://www.wikidata.org/wiki/Q310504)** ([WP](https://de.wikipedia.org/wiki/Emanuel_Pogatetz)) (2016–2017) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Erich Standke](https://www.wikidata.org/wiki/Q67198701)** ([WP](https://de.wikipedia.org/wiki/Erich_Standke)) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Erwin Wax](https://www.wikidata.org/wiki/Q27825188)** ([WP](https://de.wikipedia.org/wiki/Erwin_Wax)) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Felix Kroos](https://www.wikidata.org/wiki/Q280341)** ([WP](https://de.wikipedia.org/wiki/Felix_Kroos)) (2016–2020) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -77,8 +74,6 @@
 - **[Jakob Busk](https://www.wikidata.org/wiki/Q12318944)** ([WP](https://de.wikipedia.org/wiki/Jakob_Busk)) (2016–2024) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Joshua Mees](https://www.wikidata.org/wiki/Q33854739)** ([WP](https://de.wikipedia.org/wiki/Joshua_Mees)) (2018–2020) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Karl-Heinz Burwieck](https://www.wikidata.org/wiki/Q1438211)** ([WP](https://de.wikipedia.org/wiki/Karl-Heinz_Burwieck)) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Keita Endo](https://www.wikidata.org/wiki/Q24872420)** ([WP](https://de.wikipedia.org/wiki/Keita_End%C5%8D)) (2020–2024) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Kenny Prince Redondo](https://www.wikidata.org/wiki/Q15478102)** ([WP](https://de.wikipedia.org/wiki/Kenny_Prince_Redondo)) (2015–2018) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Keven Schlotterbeck](https://www.wikidata.org/wiki/Q56712044)** ([WP](https://de.wikipedia.org/wiki/Keven_Schlotterbeck)) (2019–2020) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Kurt Hallex](https://www.wikidata.org/wiki/Q74798415)** ([WP](https://de.wikipedia.org/wiki/Kurt_Hallex)) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Leonard Koch](https://www.wikidata.org/wiki/Q20172809)** ([WP](https://de.wikipedia.org/wiki/Leonard_Koch)) (2015–2016) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -102,7 +97,6 @@
 - **[Ralf Quest](https://www.wikidata.org/wiki/Q1551543)** ([WP](https://de.wikipedia.org/wiki/Ralf_Quest)) (1962–1970) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[René Adamczewski](https://www.wikidata.org/wiki/Q2144500)** ([WP](https://de.wikipedia.org/wiki/Ren%C3%A9_Adamczewski)) (1987–1994) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Roberto Punčec](https://www.wikidata.org/wiki/Q556703)** ([WP](https://de.wikipedia.org/wiki/Roberto_Pun%C4%8Dec)) (2013–2017) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Robin Knoche](https://www.wikidata.org/wiki/Q80236)** ([WP](https://de.wikipedia.org/wiki/Robin_Knoche)) (2020–2024) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Sheraldo Becker](https://www.wikidata.org/wiki/Q16069260)** ([WP](https://de.wikipedia.org/wiki/Sheraldo_Becker)) (2019–2024) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Steffen Enge](https://www.wikidata.org/wiki/Q2338606)** ([WP](https://de.wikipedia.org/wiki/Steffen_Enge)) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Stephan Fürstner](https://www.wikidata.org/wiki/Q705264)** ([WP](https://de.wikipedia.org/wiki/Stephan_F%C3%BCrstner)) (2015–2018) — Add an end date (P582) to the membership → 1. FC Union Berlin (Q141971); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -118,7 +112,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (25)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (24)</strong></summary>
 
 - **[Andrej Ilić](https://www.wikidata.org/wiki/Q97924313)** ([WP](https://de.wikipedia.org/wiki/Andrej_Ilić)) (2024–) — Add a 'member of sports team' (P54) statement → 1. FC Union Berlin (Q141971); the player is in the current squad on Wikipedia.
 - **[Andrik Markgraf](https://www.wikidata.org/wiki/Q135393237)** — Add a 'member of sports team' (P54) statement → 1. FC Union Berlin (Q141971); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
@@ -140,7 +134,6 @@
 - **[Matheo Raab](https://www.wikidata.org/wiki/Q104418651)** ([WP](https://de.wikipedia.org/wiki/Matheo_Raab)) (2025–) — Add a 'member of sports team' (P54) statement → 1. FC Union Berlin (Q141971); the player is in the current squad on Wikipedia.
 - **[Oliver Burke](https://www.wikidata.org/wiki/Q18125392)** ([WP](https://de.wikipedia.org/wiki/Oliver_Burke)) (2025–) — Add a 'member of sports team' (P54) statement → 1. FC Union Berlin (Q141971); the player is in the current squad on Wikipedia.
 - **[Rani Khedira](https://www.wikidata.org/wiki/Q86312)** ([WP](https://de.wikipedia.org/wiki/Rani_Khedira)) (2021–) — Add a 'member of sports team' (P54) statement → 1. FC Union Berlin (Q141971); the player is in the current squad on Wikipedia.
-- **[Robert Skov](https://www.wikidata.org/wiki/Q19973701)** ([WP](https://de.wikipedia.org/wiki/Robert_Skov)) (2024–) — Add a 'member of sports team' (P54) statement → 1. FC Union Berlin (Q141971); the player is in the current squad on Wikipedia.
 - **[Stanley N’Soki](https://www.wikidata.org/wiki/Q46258476)** ([WP](https://de.wikipedia.org/wiki/Stanley_N’Soki)) (2025–) — Add a 'member of sports team' (P54) statement → 1. FC Union Berlin (Q141971); the player is in the current squad on Wikipedia.
 - **[Tim Skarke](https://www.wikidata.org/wiki/Q21146090)** ([WP](https://de.wikipedia.org/wiki/Tim_Skarke)) (2022–) — Add a 'member of sports team' (P54) statement → 1. FC Union Berlin (Q141971); the player is in the current squad on Wikipedia.
 - **[Tom Rothe](https://www.wikidata.org/wiki/Q111626301)** ([WP](https://de.wikipedia.org/wiki/Tom_Rothe)) (2024–) — Add a 'member of sports team' (P54) statement → 1. FC Union Berlin (Q141971); the player is in the current squad on Wikipedia.

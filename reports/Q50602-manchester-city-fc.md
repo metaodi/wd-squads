@@ -3,8 +3,8 @@
 - Wikidata item: [Q50602](https://www.wikidata.org/wiki/Q50602)
 - Wikipedia article: [Manchester City F.C.](https://en.wikipedia.org/wiki/Manchester_City_F.C.)
 - Players in Wikipedia squad: 47
-- Current members on Wikidata: 216
-- Suggested edits: 207
+- Current members on Wikidata: 214
+- Suggested edits: 205
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (2)</strong></summary>
@@ -15,7 +15,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (187)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (185)</strong></summary>
 
 - **[Adam Carson](https://www.wikidata.org/wiki/Q4678835)** ([WP](https://en.wikipedia.org/wiki/Adam_Carson_(footballer))) — Add an end date (P582) to the membership → Manchester City F.C. (Q50602); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Adrián Bernabé](https://www.wikidata.org/wiki/Q56809124)** ([WP](https://en.wikipedia.org/wiki/Adri%C3%A1n_Bernab%C3%A9)) — Add an end date (P582) to the membership → Manchester City F.C. (Q50602); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -137,7 +137,6 @@
 - **[Karen Bardsley](https://www.wikidata.org/wiki/Q10864)** ([WP](https://en.wikipedia.org/wiki/Karen_Bardsley)) — Add an end date (P582) to the membership → Manchester City F.C. (Q50602); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Karima Benameur](https://www.wikidata.org/wiki/Q3193230)** ([WP](https://en.wikipedia.org/wiki/Karima_Benameur_Taieb)) — Add an end date (P582) to the membership → Manchester City F.C. (Q50602); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Kayky](https://www.wikidata.org/wiki/Q105969622)** ([WP](https://en.wikipedia.org/wiki/Kayky)) (2021–2025) — Add an end date (P582) to the membership → Manchester City F.C. (Q50602); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Kelechi Iheanacho](https://www.wikidata.org/wiki/Q15506789)** ([WP](https://en.wikipedia.org/wiki/Kelechi_Iheanacho)) (2015–2017) — Add an end date (P582) to the membership → Manchester City F.C. (Q50602); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Kim Turner](https://www.wikidata.org/wiki/Q6409519)** ([WP](https://en.wikipedia.org/wiki/Kim_Turner_(footballer))) — Add an end date (P582) to the membership → Manchester City F.C. (Q50602); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Lawrence Furniss](https://www.wikidata.org/wiki/Q6504071)** ([WP](https://en.wikipedia.org/wiki/Lawrence_Furniss)) — Add an end date (P582) to the membership → Manchester City F.C. (Q50602); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Len Langford](https://www.wikidata.org/wiki/Q6521856)** ([WP](https://en.wikipedia.org/wiki/Len_Langford)) — Add an end date (P582) to the membership → Manchester City F.C. (Q50602); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -160,7 +159,6 @@
 - **[Nicola Twohig](https://www.wikidata.org/wiki/Q10484148)** — Add an end date (P582) to the membership → Manchester City F.C. (Q50602); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Paddy Kelly](https://www.wikidata.org/wiki/Q138000464)** — Add an end date (P582) to the membership → Manchester City F.C. (Q50602); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Pat Finnerhan](https://www.wikidata.org/wiki/Q7143440)** ([WP](https://en.wikipedia.org/wiki/Pat_Finnerhan)) — Add an end date (P582) to the membership → Manchester City F.C. (Q50602); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Patrick Roberts](https://www.wikidata.org/wiki/Q15980269)** ([WP](https://en.wikipedia.org/wiki/Patrick_Roberts)) (2015–2022) — Add an end date (P582) to the membership → Manchester City F.C. (Q50602); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Patsy Hendren](https://www.wikidata.org/wiki/Q3527299)** ([WP](https://en.wikipedia.org/wiki/Patsy_Hendren)) (1908–1909) — Add an end date (P582) to the membership → Manchester City F.C. (Q50602); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Paul Sanderson](https://www.wikidata.org/wiki/Q7153431)** ([WP](https://en.wikipedia.org/wiki/Paul_Sanderson_(footballer))) — Add an end date (P582) to the membership → Manchester City F.C. (Q50602); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Paul Taylor](https://www.wikidata.org/wiki/Q1818773)** ([WP](https://en.wikipedia.org/wiki/Paul_Taylor_(footballer,_born_1987))) — Add an end date (P582) to the membership → Manchester City F.C. (Q50602); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

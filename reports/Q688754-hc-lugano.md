@@ -2,9 +2,9 @@
 
 - Wikidata item: [Q688754](https://www.wikidata.org/wiki/Q688754)
 - Wikipedia article: [HC Lugano](https://de.wikipedia.org/wiki/HC_Lugano)
-- Players in Wikipedia squad: 27
+- Players in Wikipedia squad: 29
 - Current members on Wikidata: 188
-- Suggested edits: 209
+- Suggested edits: 211
 
 <details open>
 <summary><strong>Recorded as a current member, but no longer in the squad (182)</strong></summary>
@@ -195,20 +195,24 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (14)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (18)</strong></summary>
 
+- **[Aleksi Peltonen](https://www.wikidata.org/wiki/Q139571297)** — Add a 'member of sports team' (P54) statement → HC Lugano (Q688754); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Alessio Beglieri](https://www.wikidata.org/wiki/Q81901797)** — Add a 'member of sports team' (P54) statement → HC Lugano (Q688754); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Brendan Perlini](https://www.wikidata.org/wiki/Q17180838)** ([WP](https://de.wikipedia.org/wiki/Brendan_Perlini)) (2025–) — Add a 'member of sports team' (P54) statement → HC Lugano (Q688754); the player is in the current squad on Wikipedia.
 - **[Calvin Thürkauf](https://www.wikidata.org/wiki/Q28098197)** ([WP](https://de.wikipedia.org/wiki/Calvin_Thürkauf)) (2021–) — Add a 'member of sports team' (P54) statement → HC Lugano (Q688754); the player is in the current squad on Wikipedia.
 - **[Carl Dahlström](https://www.wikidata.org/wiki/Q15737254)** ([WP](https://en.wikipedia.org/wiki/Carl_Dahlstr%C3%B6m)) — Add a 'member of sports team' (P54) statement → HC Lugano (Q688754); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Connor Carrick](https://www.wikidata.org/wiki/Q15142785)** ([WP](https://de.wikipedia.org/wiki/Connor_Carrick)) (2025–) — Add a 'member of sports team' (P54) statement → HC Lugano (Q688754); the player is in the current squad on Wikipedia.
+- **[Daniel Olsson](https://www.wikidata.org/wiki/Q105747133)** ([WP](https://en.wikipedia.org/wiki/Daniel_Olsson)) — Add a 'member of sports team' (P54) statement → HC Lugano (Q688754); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Dario Simion](https://www.wikidata.org/wiki/Q3702665)** ([WP](https://de.wikipedia.org/wiki/Dario_Simion)) (2025–) — Add a 'member of sports team' (P54) statement → HC Lugano (Q688754); the player is in the current squad on Wikipedia.
+- **[Enzo Guebey](https://www.wikidata.org/wiki/Q68224425)** ([WP](https://en.wikipedia.org/wiki/Enzo_Guebey)) — Add a 'member of sports team' (P54) statement → HC Lugano (Q688754); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Jere Innala](https://www.wikidata.org/wiki/Q28028776)** ([WP](https://en.wikipedia.org/wiki/Jere_Innala)) — Add a 'member of sports team' (P54) statement → HC Lugano (Q688754); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Jesper Peltonen](https://www.wikidata.org/wiki/Q115777732)** — Add a 'member of sports team' (P54) statement → HC Lugano (Q688754); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Jiří Sekáč](https://www.wikidata.org/wiki/Q531052)** ([WP](https://de.wikipedia.org/wiki/Jiří_Sekáč)) (2024–) — Add a 'member of sports team' (P54) statement → HC Lugano (Q688754); the player is in the current squad on Wikipedia.
-- **[Joren van Pottelberghe](https://www.wikidata.org/wiki/Q27555079)** ([WP](https://de.wikipedia.org/wiki/Joren_van_Pottelberghe)) (2024–) — Add a 'member of sports team' (P54) statement → HC Lugano (Q688754); the player is in the current squad on Wikipedia.
+- **[Lassi Thomson](https://www.wikidata.org/wiki/Q64781761)** ([WP](https://en.wikipedia.org/wiki/Lassi_Thomson)) — Add a 'member of sports team' (P54) statement → HC Lugano (Q688754); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Mirco Müller](https://www.wikidata.org/wiki/Q13533315)** ([WP](https://de.wikipedia.org/wiki/Mirco_Müller_(Eishockeyspieler))) (2021–) — Add a 'member of sports team' (P54) statement → HC Lugano (Q688754); the player is in the current squad on Wikipedia.
+- **[Nick Shore](https://www.wikidata.org/wiki/Q19666014)** ([WP](https://de.wikipedia.org/wiki/Nick_Shore)) (2026–) — Add a 'member of sports team' (P54) statement → HC Lugano (Q688754); the player is in the current squad on Wikipedia.
+- **[Olle Lycksell](https://www.wikidata.org/wiki/Q43303365)** ([WP](https://en.wikipedia.org/wiki/Olle_Lycksell)) — Add a 'member of sports team' (P54) statement → HC Lugano (Q688754); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Ramon Tanner](https://www.wikidata.org/wiki/Q110243304)** ([WP](https://de.wikipedia.org/wiki/Ramon_Tanner)) (2025–) — Add a 'member of sports team' (P54) statement → HC Lugano (Q688754); the player is in the current squad on Wikipedia.
 - **[Rasmus Kupari](https://www.wikidata.org/wiki/Q40039433)** ([WP](https://en.wikipedia.org/wiki/Rasmus_Kupari)) — Add a 'member of sports team' (P54) statement → HC Lugano (Q688754); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Robert Mayer](https://www.wikidata.org/wiki/Q693688)** ([WP](https://de.wikipedia.org/wiki/Robert_Mayer_(Eishockeyspieler))) (2026–) — Add a 'member of sports team' (P54) statement → HC Lugano (Q688754); the player is in the current squad on Wikipedia.
 - **[Santeri Alatalo](https://www.wikidata.org/wiki/Q2223389)** ([WP](https://de.wikipedia.org/wiki/Santeri_Alatalo)) (2021–) — Add a 'member of sports team' (P54) statement → HC Lugano (Q688754); the player is in the current squad on Wikipedia.
 - **[Zach Sanford](https://www.wikidata.org/wiki/Q16236508)** ([WP](https://de.wikipedia.org/wiki/Zach_Sanford)) (2025–) — Add a 'member of sports team' (P54) statement → HC Lugano (Q688754); the player is in the current squad on Wikipedia.
 
@@ -227,14 +231,12 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no Wikidata item could be found (7)</strong></summary>
+<summary><strong>In current squad, but no Wikidata item could be found (5)</strong></summary>
 
-- **Aleksi Peltonen** — 'Aleksi Peltonen' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Bruno Zanetti** — 'Bruno Zanetti' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Cyrill Henry** — 'Cyrill Henry' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Enea Togni** — 'Enea Togni' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Jakob Lee** — 'Jakob Lee' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Harijs Cjunskis** — 'Harijs Cjunskis' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Lorenzo Canonica** — 'Lorenzo Canonica' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Nick Meile** — 'Nick Meile' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Roberts Cjunskis** — 'Roberts Cjunskis' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 
 </details>

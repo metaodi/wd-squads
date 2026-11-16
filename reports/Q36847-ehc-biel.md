@@ -2,9 +2,16 @@
 
 - Wikidata item: [Q36847](https://www.wikidata.org/wiki/Q36847)
 - Wikipedia article: [EHC Biel](https://de.wikipedia.org/wiki/EHC_Biel)
-- Players in Wikipedia squad: 29
+- Players in Wikipedia squad: 31
 - Current members on Wikidata: 236
-- Suggested edits: 263
+- Suggested edits: 265
+
+<details open>
+<summary><strong>Membership marked ended, but player is in the current squad (1)</strong></summary>
+
+- **[Dario Trutmann](https://www.wikidata.org/wiki/Q3016151)** ([WP](https://de.wikipedia.org/wiki/Dario_Trutmann)) (2026–) — Wikidata records this membership as ended (P582 set), but the player is in the current squad on Wikipedia. They may have returned, or the end date may be wrong.
+
+</details>
 
 <details open>
 <summary><strong>Recorded as a current member, but no longer in the squad (234)</strong></summary>
@@ -130,8 +137,8 @@
 - **[Manuel Zigerli](https://www.wikidata.org/wiki/Q687096)** ([WP](https://de.wikipedia.org/wiki/Manuel_Zigerli)) (2005–2012) — Add an end date (P582) to the membership → EHC Biel (Q36847); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Marc Gautschi](https://www.wikidata.org/wiki/Q3845365)** — Add an end date (P582) to the membership → EHC Biel (Q36847); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Marc Grieder](https://www.wikidata.org/wiki/Q3288082)** ([WP](https://de.wikipedia.org/wiki/Marc_Grieder)) (2011–2013) — Add an end date (P582) to the membership → EHC Biel (Q36847); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Marc Leuenberger](https://www.wikidata.org/wiki/Q3288210)** ([WP](https://de.wikipedia.org/wiki/Marc_Leuenberger_(Eishockeyspieler,_1979))) — Add an end date (P582) to the membership → EHC Biel (Q36847); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Marc Leuenberger](https://www.wikidata.org/wiki/Q1892697)** ([WP](https://de.wikipedia.org/wiki/Marc_Leuenberger_(Eishockeyspieler,_1962))) (1983–1991) — Add an end date (P582) to the membership → EHC Biel (Q36847); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Marc Leuenberger](https://www.wikidata.org/wiki/Q3288210)** ([WP](https://de.wikipedia.org/wiki/Marc_Leuenberger_(Eishockeyspieler,_1979))) — Add an end date (P582) to the membership → EHC Biel (Q36847); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Marc Reichert](https://www.wikidata.org/wiki/Q681511)** ([WP](https://de.wikipedia.org/wiki/Marc_Reichert)) (1998) — Add an end date (P582) to the membership → EHC Biel (Q36847); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Marc Weber](https://www.wikidata.org/wiki/Q211834)** ([WP](https://de.wikipedia.org/wiki/Marc_Weber_(Eishockeyspieler))) (1990–1994) — Add an end date (P582) to the membership → EHC Biel (Q36847); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Marc Welti](https://www.wikidata.org/wiki/Q3288485)** — Add an end date (P582) to the membership → EHC Biel (Q36847); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -247,21 +254,19 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (14)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (12)</strong></summary>
 
+- **[Dominic Zwerger](https://www.wikidata.org/wiki/Q16225827)** ([WP](https://de.wikipedia.org/wiki/Dominic_Zwerger)) (2026–) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia.
 - **[Fabio Hofer](https://www.wikidata.org/wiki/Q27146447)** ([WP](https://de.wikipedia.org/wiki/Fabio_Hofer)) (2020–) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia.
 - **[Harri Säteri](https://www.wikidata.org/wiki/Q3034189)** ([WP](https://de.wikipedia.org/wiki/Harri_Säteri)) (2022–) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia.
-- **[Jere Sallinen](https://www.wikidata.org/wiki/Q3177268)** ([WP](https://en.wikipedia.org/wiki/Jere_Sallinen)) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Johnny Kneubuehler](https://www.wikidata.org/wiki/Q116077286)** — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Jeff Skinner](https://www.wikidata.org/wiki/Q553283)** ([WP](https://de.wikipedia.org/wiki/Jeff_Skinner)) (2026–) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia.
+- **[Jonah Neuenschwander](https://www.wikidata.org/wiki/Q131698855)** — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Joël Vermin](https://www.wikidata.org/wiki/Q533021)** ([WP](https://de.wikipedia.org/wiki/Joël_Vermin)) (2026–) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia.
 - **[Lias Andersson](https://www.wikidata.org/wiki/Q23926009)** ([WP](https://de.wikipedia.org/wiki/Lias_Andersson)) (2024–) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia.
-- **[Linus Hultström](https://www.wikidata.org/wiki/Q5816899)** ([WP](https://en.wikipedia.org/wiki/Linus_Hultstr%C3%B6m)) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Luis Janett](https://www.wikidata.org/wiki/Q141688775)** — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Marcus Sylvegård](https://www.wikidata.org/wiki/Q58002263)** ([WP](https://en.wikipedia.org/wiki/Marcus_Sylveg%C3%A5rd)) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Miro Zryd](https://www.wikidata.org/wiki/Q30235475)** ([WP](https://de.wikipedia.org/wiki/Miro_Zryd)) (2024–) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia.
 - **[Petr Čajka](https://www.wikidata.org/wiki/Q81417287)** ([WP](https://en.wikipedia.org/wiki/Petr_%C4%8Cajka)) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Toni Rajala](https://www.wikidata.org/wiki/Q139756)** ([WP](https://de.wikipedia.org/wiki/Toni_Rajala)) (2016–) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia.
-- **[Viktor Lööv](https://www.wikidata.org/wiki/Q6381352)** ([WP](https://en.wikipedia.org/wiki/Viktor_L%C3%B6%C3%B6v)) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Yanik Burren](https://www.wikidata.org/wiki/Q47037000)** ([WP](https://de.wikipedia.org/wiki/Yanik_Burren)) (2023–) — Add a 'member of sports team' (P54) statement → EHC Biel (Q36847); the player is in the current squad on Wikipedia.
 
 </details>
@@ -275,19 +280,22 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no Wikidata item could be found (13)</strong></summary>
+<summary><strong>In current squad, but no Wikidata item could be found (16)</strong></summary>
 
 - **Alexander Jakowenko** — 'Alexander Jakowenko' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Gaël Christe** — 'Gaël Christe' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Guillaume Kaser** — 'Guillaume Kaser' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Cédric Aeschbach** — 'Cédric Aeschbach' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Finn Bichsel** — 'Finn Bichsel' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Florian Scheu** — 'Florian Scheu' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Jamie Villard** — 'Jamie Villard' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Jérémie Bärtschi** — 'Jérémie Bärtschi' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Leo Braillard** — 'Leo Braillard' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Livio Christen** — 'Livio Christen' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Luca Christen** — 'Luca Christen' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Léo Braillard** — 'Léo Braillard' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Manuel von Rohr** — 'Manuel von Rohr' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Mark Sever** — 'Mark Sever' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Nicolas Müller** — 'Nicolas Müller' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Niklas Blessing** — 'Niklas Blessing' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Nolan Cattin** — 'Nolan Cattin' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Victor Söderström** — 'Victor Söderström' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Viktor Östlund** — 'Viktor Östlund' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Yanick Sablatnig** — 'Yanick Sablatnig' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Yanick Stampfli** — 'Yanick Stampfli' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 

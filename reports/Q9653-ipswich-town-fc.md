@@ -3,11 +3,11 @@
 - Wikidata item: [Q9653](https://www.wikidata.org/wiki/Q9653)
 - Wikipedia article: [Ipswich Town F.C.](https://en.wikipedia.org/wiki/Ipswich_Town_F.C.)
 - Players in Wikipedia squad: 35
-- Current members on Wikidata: 102
-- Suggested edits: 118
+- Current members on Wikidata: 103
+- Suggested edits: 115
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (25)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (23)</strong></summary>
 
 - **[Abdoul Ouattara](https://www.wikidata.org/wiki/Q131366878)** ([WP](https://en.wikipedia.org/wiki/Abdoul_Ouattara)) (2026–) — Add a 'member of sports team' (P54) statement → Ipswich Town F.C. (Q9653); the player is in the current squad on Wikipedia.
 - **[Abdul Fatawu](https://www.wikidata.org/wiki/Q105812639)** ([WP](https://en.wikipedia.org/wiki/Abdul_Fatawu)) (2026–) — Add a 'member of sports team' (P54) statement → Ipswich Town F.C. (Q9653); the player is in the current squad on Wikipedia.
@@ -17,7 +17,6 @@
 - **[Cameron Humphreys](https://www.wikidata.org/wiki/Q108353361)** ([WP](https://en.wikipedia.org/wiki/Cameron_Humphreys_(footballer,_born_2003))) (2021–) — Add a 'member of sports team' (P54) statement → Ipswich Town F.C. (Q9653); the player is in the current squad on Wikipedia.
 - **[Chiedozie Ogbene](https://www.wikidata.org/wiki/Q51727160)** ([WP](https://en.wikipedia.org/wiki/Chiedozie_Ogbene)) (2024–) — Add a 'member of sports team' (P54) statement → Ipswich Town F.C. (Q9653); the player is in the current squad on Wikipedia.
 - **[Christian Walton](https://www.wikidata.org/wiki/Q18387424)** ([WP](https://en.wikipedia.org/wiki/Christian_Walton)) (2022–) — Add a 'member of sports team' (P54) statement → Ipswich Town F.C. (Q9653); the player is in the current squad on Wikipedia.
-- **[Chuba Akpom](https://www.wikidata.org/wiki/Q13467456)** ([WP](https://en.wikipedia.org/wiki/Chuba_Akpom)) (2026–) — Add a 'member of sports team' (P54) statement → Ipswich Town F.C. (Q9653); the player is in the current squad on Wikipedia.
 - **[Cieran Slicker](https://www.wikidata.org/wiki/Q105477368)** ([WP](https://en.wikipedia.org/wiki/Cieran_Slicker)) (2023–) — Add a 'member of sports team' (P54) statement → Ipswich Town F.C. (Q9653); the player is in the current squad on Wikipedia.
 - **[Cédric Kipré](https://www.wikidata.org/wiki/Q33129919)** ([WP](https://en.wikipedia.org/wiki/Cédric_Kipré)) (2026–) — Add a 'member of sports team' (P54) statement → Ipswich Town F.C. (Q9653); the player is in the current squad on Wikipedia.
 - **[Dara O'Shea](https://www.wikidata.org/wiki/Q56331751)** ([WP](https://en.wikipedia.org/wiki/Dara_O'Shea)) (2024–) — Add a 'member of sports team' (P54) statement → Ipswich Town F.C. (Q9653); the player is in the current squad on Wikipedia.
@@ -25,7 +24,6 @@
 - **[David Button](https://www.wikidata.org/wiki/Q1173879)** ([WP](https://en.wikipedia.org/wiki/David_Button)) (2025–) — Add a 'member of sports team' (P54) statement → Ipswich Town F.C. (Q9653); the player is in the current squad on Wikipedia.
 - **[Emersonn](https://www.wikidata.org/wiki/Q117089936)** ([WP](https://en.wikipedia.org/wiki/Emersonn)) — Add a 'member of sports team' (P54) statement → Ipswich Town F.C. (Q9653); the player is in the current squad on Wikipedia.
 - **[Florentino Luís](https://www.wikidata.org/wiki/Q26924424)** ([WP](https://en.wikipedia.org/wiki/Florentino_Luís)) (2026–) — Add a 'member of sports team' (P54) statement → Ipswich Town F.C. (Q9653); the player is in the current squad on Wikipedia.
-- **[Issa Diop](https://www.wikidata.org/wiki/Q21621180)** ([WP](https://en.wikipedia.org/wiki/Issa_Diop_(footballer))) (2026–) — Add a 'member of sports team' (P54) statement → Ipswich Town F.C. (Q9653); the player is in the current squad on Wikipedia.
 - **[Jack Clarke](https://www.wikidata.org/wiki/Q57078908)** ([WP](https://en.wikipedia.org/wiki/Jack_Clarke_(footballer,_born_2000))) (2024–) — Add a 'member of sports team' (P54) statement → Ipswich Town F.C. (Q9653); the player is in the current squad on Wikipedia.
 - **[Jack Taylor](https://www.wikidata.org/wiki/Q27915090)** ([WP](https://en.wikipedia.org/wiki/Jack_Taylor_(footballer,_born_1998))) (2023–) — Add a 'member of sports team' (P54) statement → Ipswich Town F.C. (Q9653); the player is in the current squad on Wikipedia.
 - **[Jacob Greaves](https://www.wikidata.org/wiki/Q66685109)** ([WP](https://en.wikipedia.org/wiki/Jacob_Greaves)) (2024–) — Add a 'member of sports team' (P54) statement → Ipswich Town F.C. (Q9653); the player is in the current squad on Wikipedia.
@@ -38,7 +36,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (92)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (91)</strong></summary>
 
 - **[Adam McDonnell](https://www.wikidata.org/wiki/Q23008196)** ([WP](https://en.wikipedia.org/wiki/Adam_McDonnell)) (2014–2018) — Add an end date (P582) to the membership → Ipswich Town F.C. (Q9653); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Albert Day](https://www.wikidata.org/wiki/Q4710020)** ([WP](https://en.wikipedia.org/wiki/Albert_Day_(English_footballer))) (1946–) — Add an end date (P582) to the membership → Ipswich Town F.C. (Q9653); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -93,7 +91,6 @@
 - **[Joe Robinson](https://www.wikidata.org/wiki/Q24005262)** ([WP](https://en.wikipedia.org/wiki/Joe_Robinson_(footballer,_born_1996))) (2015–2017) — Add an end date (P582) to the membership → Ipswich Town F.C. (Q9653); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[John Friar](https://www.wikidata.org/wiki/Q10467750)** ([WP](https://en.wikipedia.org/wiki/John_Friar)) (1939) — Add an end date (P582) to the membership → Ipswich Town F.C. (Q9653); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Jon Nolan](https://www.wikidata.org/wiki/Q26678338)** ([WP](https://en.wikipedia.org/wiki/Jon_Nolan)) (2018–2022) — Add an end date (P582) to the membership → Ipswich Town F.C. (Q9653); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Jonas Knudsen](https://www.wikidata.org/wiki/Q2106995)** ([WP](https://en.wikipedia.org/wiki/Jonas_Knudsen)) (2015–2019) — Add an end date (P582) to the membership → Ipswich Town F.C. (Q9653); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Jonathan Douglas](https://www.wikidata.org/wiki/Q742372)** ([WP](https://en.wikipedia.org/wiki/Jonathan_Douglas)) (2015–2017) — Add an end date (P582) to the membership → Ipswich Town F.C. (Q9653); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Jonathan Henly](https://www.wikidata.org/wiki/Q16236192)** — Add an end date (P582) to the membership → Ipswich Town F.C. (Q9653); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Josh Emmanuel](https://www.wikidata.org/wiki/Q20807452)** ([WP](https://en.wikipedia.org/wiki/Josh_Emmanuel)) (2015–2019) — Add an end date (P582) to the membership → Ipswich Town F.C. (Q9653); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

@@ -233,7 +233,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (14)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (15)</strong></summary>
 
 - **[Anthony Richard](https://www.wikidata.org/wiki/Q60823149)** ([WP](https://en.wikipedia.org/wiki/Anthony_Richard)) — Add a 'member of sports team' (P54) statement → Fribourg-Gottéron (Q33699); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Benoît Jecker](https://www.wikidata.org/wiki/Q17486021)** ([WP](https://de.wikipedia.org/wiki/Benoît_Jecker)) (2020–) — Add a 'member of sports team' (P54) statement → Fribourg-Gottéron (Q33699); the player is in the current squad on Wikipedia.
@@ -247,6 +247,7 @@
 - **[Ludvig Johnson](https://www.wikidata.org/wiki/Q135222780)** — Add a 'member of sports team' (P54) statement → Fribourg-Gottéron (Q33699); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Marcus Sörensen](https://www.wikidata.org/wiki/Q6758475)** ([WP](https://de.wikipedia.org/wiki/Marcus_Sörensen)) (2022–) — Add a 'member of sports team' (P54) statement → Fribourg-Gottéron (Q33699); the player is in the current squad on Wikipedia.
 - **[Michael Kapla](https://www.wikidata.org/wiki/Q29110117)** ([WP](https://en.wikipedia.org/wiki/Michael_Kapla)) — Add a 'member of sports team' (P54) statement → Fribourg-Gottéron (Q33699); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Nathan Marchon](https://www.wikidata.org/wiki/Q97173600)** — Add a 'member of sports team' (P54) statement → Fribourg-Gottéron (Q33699); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Patrik Nemeth](https://www.wikidata.org/wiki/Q978162)** ([WP](https://de.wikipedia.org/wiki/Patrik_Nemeth)) (2025–) — Add a 'member of sports team' (P54) statement → Fribourg-Gottéron (Q33699); the player is in the current squad on Wikipedia.
 - **[Samuel Walser](https://www.wikidata.org/wiki/Q3471257)** ([WP](https://de.wikipedia.org/wiki/Samuel_Walser)) (2018–) — Add a 'member of sports team' (P54) statement → Fribourg-Gottéron (Q33699); the player is in the current squad on Wikipedia.
 
@@ -262,7 +263,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no Wikidata item could be found (9)</strong></summary>
+<summary><strong>In current squad, but no Wikidata item could be found (8)</strong></summary>
 
 - **Alessio Guignard** — 'Alessio Guignard' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Jan Dorthe** — 'Jan Dorthe' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
@@ -270,7 +271,6 @@
 - **Loïc Galley** — 'Loïc Galley' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Ludovic Waeber** — 'Ludovic Waeber' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Maximilian Streule** — 'Maximilian Streule' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Nathan Marchon** — 'Nathan Marchon' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Simon Seiler** — 'Simon Seiler' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Yannik Boppart** — 'Yannik Boppart' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 

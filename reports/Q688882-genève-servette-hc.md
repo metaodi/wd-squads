@@ -2,12 +2,37 @@
 
 - Wikidata item: [Q688882](https://www.wikidata.org/wiki/Q688882)
 - Wikipedia article: [Genève-Servette HC](https://de.wikipedia.org/wiki/Genève-Servette_HC)
-- Players in Wikipedia squad: 28
+- Players in Wikipedia squad: 29
 - Current members on Wikidata: 163
-- Suggested edits: 186
+- Suggested edits: 188
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (158)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (19)</strong></summary>
+
+- **[Adam Boqvist](https://www.wikidata.org/wiki/Q40592571)** ([WP](https://de.wikipedia.org/wiki/Adam_Boqvist)) (2026–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
+- **[Giancarlo Chanton](https://www.wikidata.org/wiki/Q107648835)** ([WP](https://de.wikipedia.org/wiki/Giancarlo_Chanton)) (2022–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
+- **[Jason Akeson](https://www.wikidata.org/wiki/Q6161907)** ([WP](https://de.wikipedia.org/wiki/Jason_Akeson)) (2025–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
+- **[Jesse Puljujärvi](https://www.wikidata.org/wiki/Q18633590)** ([WP](https://de.wikipedia.org/wiki/Jesse_Puljujärvi)) (2025–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
+- **[Jimmy Vesey](https://www.wikidata.org/wiki/Q11866464)** ([WP](https://de.wikipedia.org/wiki/Jimmy_Vesey)) (2025–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
+- **[Johnny Kneubuehler](https://www.wikidata.org/wiki/Q116077286)** — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Joren van Pottelberghe](https://www.wikidata.org/wiki/Q27555079)** ([WP](https://de.wikipedia.org/wiki/Joren_van_Pottelberghe)) (2026–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
+- **[Josh Jooris](https://www.wikidata.org/wiki/Q18325179)** ([WP](https://de.wikipedia.org/wiki/Josh_Jooris)) (2021–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
+- **[Luca Hischier](https://www.wikidata.org/wiki/Q22132719)** ([WP](https://de.wikipedia.org/wiki/Luca_Hischier)) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
+- **[Marco Miranda](https://www.wikidata.org/wiki/Q47044565)** ([WP](https://de.wikipedia.org/wiki/Marco_Miranda)) (2019–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
+- **[Markus Granlund](https://www.wikidata.org/wiki/Q979688)** ([WP](https://de.wikipedia.org/wiki/Markus_Granlund)) (2024–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
+- **[Ramon Untersander](https://www.wikidata.org/wiki/Q2130267)** ([WP](https://de.wikipedia.org/wiki/Ramon_Untersander)) (2026–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
+- **[Roger Karrer](https://www.wikidata.org/wiki/Q40444623)** ([WP](https://de.wikipedia.org/wiki/Roger_Karrer)) (2019–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
+- **[Sakari Manninen](https://www.wikidata.org/wiki/Q16986320)** ([WP](https://en.wikipedia.org/wiki/Sakari_Manninen)) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Simas Ignatavičius](https://www.wikidata.org/wiki/Q139053676)** ([WP](https://en.wikipedia.org/wiki/Simas_Ignatavi%C4%8Dius)) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Tanner Richard](https://www.wikidata.org/wiki/Q6381287)** ([WP](https://de.wikipedia.org/wiki/Tanner_Richard)) (2017–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
+- **[Tim Bozon](https://www.wikidata.org/wiki/Q6380137)** ([WP](https://de.wikipedia.org/wiki/Tim_Bozon)) (2025–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
+- **[Vili Saarijärvi](https://www.wikidata.org/wiki/Q20250419)** ([WP](https://de.wikipedia.org/wiki/Vili_Saarijärvi)) (2025–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
+- **[Vincent Praplan](https://www.wikidata.org/wiki/Q27670160)** ([WP](https://de.wikipedia.org/wiki/Vincent_Praplan)) (2022–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
+
+</details>
+
+<details open>
+<summary><strong>Recorded as a current member, but no longer in the squad (159)</strong></summary>
 
 - **[Alexandre Picard](https://www.wikidata.org/wiki/Q549125)** ([WP](https://de.wikipedia.org/wiki/Alexandre_Picard_(Eishockeyspieler,_Oktober_1985))) (2012–2016) — Add an end date (P582) to the membership → Genève-Servette HC (Q688882); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alexandre Tremblay](https://www.wikidata.org/wiki/Q2643783)** ([WP](https://de.wikipedia.org/wiki/Alexandre_Tremblay)) — Add an end date (P582) to the membership → Genève-Servette HC (Q688882); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -130,6 +155,7 @@
 - **[Reto Suri](https://www.wikidata.org/wiki/Q2146231)** ([WP](https://de.wikipedia.org/wiki/Reto_Suri)) (2008–2010) — Add an end date (P582) to the membership → Genève-Servette HC (Q688882); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Richard Park](https://www.wikidata.org/wiki/Q562194)** ([WP](https://de.wikipedia.org/wiki/Richard_Park)) (2010–2011) — Add an end date (P582) to the membership → Genève-Servette HC (Q688882); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Rico Fata](https://www.wikidata.org/wiki/Q471637)** ([WP](https://de.wikipedia.org/wiki/Rico_Fata)) — Add an end date (P582) to the membership → Genève-Servette HC (Q688882); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Robert Mayer](https://www.wikidata.org/wiki/Q693688)** ([WP](https://de.wikipedia.org/wiki/Robert_Mayer_(Eishockeyspieler))) (2022–2026) — Add an end date (P582) to the membership → Genève-Servette HC (Q688882); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Robin Breitbach](https://www.wikidata.org/wiki/Q1525303)** ([WP](https://de.wikipedia.org/wiki/Robin_Breitbach)) (2003–2011) — Add an end date (P582) to the membership → Genève-Servette HC (Q688882); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Rodolphe Cuendet](https://www.wikidata.org/wiki/Q2161248)** ([WP](https://de.wikipedia.org/wiki/Rodolphe_Cuendet)) — Add an end date (P582) to the membership → Genève-Servette HC (Q688882); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Roland Gerber](https://www.wikidata.org/wiki/Q2162757)** ([WP](https://de.wikipedia.org/wiki/Roland_Gerber_(Eishockeyspieler,_1984))) (2011–2016) — Add an end date (P582) to the membership → Genève-Servette HC (Q688882); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -171,47 +197,23 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (20)</strong></summary>
-
-- **[Derick Brassard](https://www.wikidata.org/wiki/Q1200180)** ([WP](https://de.wikipedia.org/wiki/Derick_Brassard)) (2025–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
-- **[Giancarlo Chanton](https://www.wikidata.org/wiki/Q107648835)** ([WP](https://de.wikipedia.org/wiki/Giancarlo_Chanton)) (2022–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
-- **[Jan Rutta](https://www.wikidata.org/wiki/Q15733918)** ([WP](https://de.wikipedia.org/wiki/Jan_Rutta)) (2025–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
-- **[Jason Akeson](https://www.wikidata.org/wiki/Q6161907)** ([WP](https://de.wikipedia.org/wiki/Jason_Akeson)) (2025–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
-- **[Jesse Puljujärvi](https://www.wikidata.org/wiki/Q18633590)** ([WP](https://de.wikipedia.org/wiki/Jesse_Puljujärvi)) (2025–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
-- **[Jimmy Vesey](https://www.wikidata.org/wiki/Q11866464)** ([WP](https://de.wikipedia.org/wiki/Jimmy_Vesey)) (2025–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
-- **[Josh Jooris](https://www.wikidata.org/wiki/Q18325179)** ([WP](https://de.wikipedia.org/wiki/Josh_Jooris)) (2021–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
-- **[Luca Hischier](https://www.wikidata.org/wiki/Q22132719)** ([WP](https://de.wikipedia.org/wiki/Luca_Hischier)) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
-- **[Marc-Antoine Pouliot](https://www.wikidata.org/wiki/Q1892506)** ([WP](https://de.wikipedia.org/wiki/Marc-Antoine_Pouliot)) (2021–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
-- **[Marco Miranda](https://www.wikidata.org/wiki/Q47044565)** ([WP](https://de.wikipedia.org/wiki/Marco_Miranda)) (2019–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
-- **[Markus Granlund](https://www.wikidata.org/wiki/Q979688)** ([WP](https://de.wikipedia.org/wiki/Markus_Granlund)) (2024–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
-- **[Ramon Untersander](https://www.wikidata.org/wiki/Q2130267)** ([WP](https://de.wikipedia.org/wiki/Ramon_Untersander)) (2026–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
-- **[Roger Karrer](https://www.wikidata.org/wiki/Q40444623)** ([WP](https://de.wikipedia.org/wiki/Roger_Karrer)) (2019–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
-- **[Sakari Manninen](https://www.wikidata.org/wiki/Q16986320)** ([WP](https://en.wikipedia.org/wiki/Sakari_Manninen)) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Simas Ignatavičius](https://www.wikidata.org/wiki/Q139053676)** ([WP](https://en.wikipedia.org/wiki/Simas_Ignatavi%C4%8Dius)) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Tanner Richard](https://www.wikidata.org/wiki/Q6381287)** ([WP](https://de.wikipedia.org/wiki/Tanner_Richard)) (2017–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
-- **[Tim Berni](https://www.wikidata.org/wiki/Q78747531)** ([WP](https://en.wikipedia.org/wiki/Tim_Berni)) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Tim Bozon](https://www.wikidata.org/wiki/Q6380137)** ([WP](https://de.wikipedia.org/wiki/Tim_Bozon)) (2025–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
-- **[Vili Saarijärvi](https://www.wikidata.org/wiki/Q20250419)** ([WP](https://de.wikipedia.org/wiki/Vili_Saarijärvi)) (2025–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
-- **[Vincent Praplan](https://www.wikidata.org/wiki/Q27670160)** ([WP](https://de.wikipedia.org/wiki/Vincent_Praplan)) (2022–) — Add a 'member of sports team' (P54) statement → Genève-Servette HC (Q688882); the player is in the current squad on Wikipedia.
-
-</details>
-
-<details open>
-<summary><strong>Current member, but the membership has no start date (5)</strong></summary>
+<summary><strong>Current member, but the membership has no start date (4)</strong></summary>
 
 - **[Dave Sutter](https://www.wikidata.org/wiki/Q19841137)** ([WP](https://de.wikipedia.org/wiki/Dave_Sutter)) (2025–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
 - **[Noah Rod](https://www.wikidata.org/wiki/Q17294341)** ([WP](https://de.wikipedia.org/wiki/Noah_Rod)) (2018–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
-- **[Robert Mayer](https://www.wikidata.org/wiki/Q693688)** ([WP](https://de.wikipedia.org/wiki/Robert_Mayer_(Eishockeyspieler))) (2022–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
 - **[Simon Le Coultre](https://www.wikidata.org/wiki/Q66241394)** ([WP](https://en.wikipedia.org/wiki/Simon_Le_Coultre)) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Stéphane Charlin](https://www.wikidata.org/wiki/Q78152219)** ([WP](https://en.wikipedia.org/wiki/St%C3%A9phane_Charlin)) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 
 </details>
 
 <details open>
-<summary><strong>In current squad, but no Wikidata item could be found (3)</strong></summary>
+<summary><strong>In current squad, but no Wikidata item could be found (6)</strong></summary>
 
-- **Dovydas Jukna** — 'Dovydas Jukna' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Eric Schneller** — 'Eric Schneller' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Jérémie Bucheler** — 'Jérémie Bucheler' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Matthew Verboon** — 'Matthew Verboon' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Mika Henauer** — 'Mika Henauer' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Nicolas Müller** — 'Nicolas Müller' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Tristan Lemyre** — 'Tristan Lemyre' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **William Hedlund** — 'William Hedlund' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 
 </details>

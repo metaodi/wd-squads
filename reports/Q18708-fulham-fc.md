@@ -3,8 +3,8 @@
 - Wikidata item: [Q18708](https://www.wikidata.org/wiki/Q18708)
 - Wikipedia article: [Fulham F.C.](https://en.wikipedia.org/wiki/Fulham_F.C.)
 - Players in Wikipedia squad: 30
-- Current members on Wikidata: 279
-- Suggested edits: 287
+- Current members on Wikidata: 278
+- Suggested edits: 284
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (1)</strong></summary>
@@ -14,13 +14,12 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (17)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (16)</strong></summary>
 
 - **[Aaron Loupalo-Bi](https://www.wikidata.org/wiki/Q138763995)** ([WP](https://en.wikipedia.org/wiki/Aaron_Loupalo-Bi)) (2024–) — Add a 'member of sports team' (P54) statement → Fulham F.C. (Q18708); the player is in the current squad on Wikipedia.
 - **[Alex Borto](https://www.wikidata.org/wiki/Q141321320)** — Add a 'member of sports team' (P54) statement → Fulham F.C. (Q18708); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Alfie McNally](https://www.wikidata.org/wiki/Q140843161)** ([WP](https://en.wikipedia.org/wiki/Alfie_McNally)) (2026–) — Add a 'member of sports team' (P54) statement → Fulham F.C. (Q18708); the player is in the current squad on Wikipedia.
 - **[Benjamin Lecomte](https://www.wikidata.org/wiki/Q2070900)** ([WP](https://en.wikipedia.org/wiki/Benjamin_Lecomte)) — Add a 'member of sports team' (P54) statement → Fulham F.C. (Q18708); the player is in the current squad on Wikipedia.
-- **[Emile Smith Rowe](https://www.wikidata.org/wiki/Q55820249)** ([WP](https://en.wikipedia.org/wiki/Emile_Smith_Rowe)) (2024–) — Add a 'member of sports team' (P54) statement → Fulham F.C. (Q18708); the player is in the current squad on Wikipedia.
 - **[Gonzalo García](https://www.wikidata.org/wiki/Q118869601)** ([WP](https://en.wikipedia.org/wiki/Gonzalo_García_(footballer,_born_2004))) (2026–) — Add a 'member of sports team' (P54) statement → Fulham F.C. (Q18708); the player is in the current squad on Wikipedia.
 - **[Hugo Larsson](https://www.wikidata.org/wiki/Q111586862)** ([WP](https://en.wikipedia.org/wiki/Hugo_Larsson_(footballer))) — Add a 'member of sports team' (P54) statement → Fulham F.C. (Q18708); the player is in the current squad on Wikipedia.
 - **[Joachim Andersen](https://www.wikidata.org/wiki/Q15943423)** ([WP](https://en.wikipedia.org/wiki/Joachim_Andersen_(footballer))) (2024–) — Add a 'member of sports team' (P54) statement → Fulham F.C. (Q18708); the player is in the current squad on Wikipedia.
@@ -37,7 +36,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (267)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (265)</strong></summary>
 
 - **[Aboubakar Kamara](https://www.wikidata.org/wiki/Q18206847)** ([WP](https://en.wikipedia.org/wiki/Aboubakar_Kamara)) (2017–2021) — Add an end date (P582) to the membership → Fulham F.C. (Q18708); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Abraham Wales](https://www.wikidata.org/wiki/Q96313674)** ([WP](https://en.wikipedia.org/wiki/Abraham_Wales_(footballer,_born_1874))) (1904) — Add an end date (P582) to the membership → Fulham F.C. (Q18708); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -241,7 +240,6 @@
 - **[Percy Champion](https://www.wikidata.org/wiki/Q27178190)** ([WP](https://en.wikipedia.org/wiki/Percy_Champion)) (1912–1913) — Add an end date (P582) to the membership → Fulham F.C. (Q18708); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Peter Docherty](https://www.wikidata.org/wiki/Q27914824)** ([WP](https://en.wikipedia.org/wiki/Peter_Docherty)) (1949–1950) — Add an end date (P582) to the membership → Fulham F.C. (Q18708); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Peter Scott](https://www.wikidata.org/wiki/Q85792950)** ([WP](https://en.wikipedia.org/wiki/Peter_Scott_(footballer,_born_1963))) — Add an end date (P582) to the membership → Fulham F.C. (Q18708); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Q21621180](https://www.wikidata.org/wiki/Q21621180)** ([WP](https://en.wikipedia.org/wiki/Issa_Diop_(footballer))) (2022–2026) — Add an end date (P582) to the membership → Fulham F.C. (Q18708); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Rachel Unitt](https://www.wikidata.org/wiki/Q10869)** ([WP](https://en.wikipedia.org/wiki/Rachel_Unitt)) — Add an end date (P582) to the membership → Fulham F.C. (Q18708); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Randolph Jenkins](https://www.wikidata.org/wiki/Q28868012)** ([WP](https://en.wikipedia.org/wiki/Randolph_Jenkins)) (1948–1950) — Add an end date (P582) to the membership → Fulham F.C. (Q18708); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Reece Jones](https://www.wikidata.org/wiki/Q7306576)** ([WP](https://en.wikipedia.org/wiki/Reece_Jones_(footballer))) — Add an end date (P582) to the membership → Fulham F.C. (Q18708); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -264,7 +262,6 @@
 - **[Shaun Hutchinson](https://www.wikidata.org/wiki/Q7490887)** ([WP](https://en.wikipedia.org/wiki/Shaun_Hutchinson)) (2014–2016) — Add an end date (P582) to the membership → Fulham F.C. (Q18708); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Sid Jones](https://www.wikidata.org/wiki/Q16008222)** ([WP](https://en.wikipedia.org/wiki/Sid_Jones)) — Add an end date (P582) to the membership → Fulham F.C. (Q18708); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Sid Thomas](https://www.wikidata.org/wiki/Q23991683)** ([WP](https://en.wikipedia.org/wiki/Syd_Thomas)) (1938–1950) — Add an end date (P582) to the membership → Fulham F.C. (Q18708); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Sone Aluko](https://www.wikidata.org/wiki/Q572260)** ([WP](https://en.wikipedia.org/wiki/Sone_Aluko)) (2016–2017) — Add an end date (P582) to the membership → Fulham F.C. (Q18708); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Sonny Gibbon](https://www.wikidata.org/wiki/Q66816262)** ([WP](https://en.wikipedia.org/wiki/Sonny_Gibbon)) (1929–1935) — Add an end date (P582) to the membership → Fulham F.C. (Q18708); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Stefan Johansen](https://www.wikidata.org/wiki/Q3972254)** ([WP](https://en.wikipedia.org/wiki/Stefan_Johansen)) (2016–2021) — Add an end date (P582) to the membership → Fulham F.C. (Q18708); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Stephen Arthurworrey](https://www.wikidata.org/wiki/Q16146070)** ([WP](https://en.wikipedia.org/wiki/Stephen_Arthurworrey)) (2012–2016) — Add an end date (P582) to the membership → Fulham F.C. (Q18708); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

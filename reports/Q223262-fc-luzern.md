@@ -3,8 +3,8 @@
 - Wikidata item: [Q223262](https://www.wikidata.org/wiki/Q223262)
 - Wikipedia article: [FC Luzern](https://de.wikipedia.org/wiki/FC_Luzern)
 - Players in Wikipedia squad: 29
-- Current members on Wikidata: 61
-- Suggested edits: 88
+- Current members on Wikidata: 59
+- Suggested edits: 86
 
 <details open>
 <summary><strong>In current squad, but no membership statement on Wikidata (15)</strong></summary>
@@ -28,7 +28,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (59)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (57)</strong></summary>
 
 - **[Aldo Moscatelli](https://www.wikidata.org/wiki/Q84369675)** ([WP](https://en.wikipedia.org/wiki/Aldo_Moscatelli)) — Add an end date (P582) to the membership → FC Luzern (Q223262); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alex Brown](https://www.wikidata.org/wiki/Q11685265)** ([WP](https://en.wikipedia.org/wiki/Alex_Brown_(Liberian_footballer))) — Add an end date (P582) to the membership → FC Luzern (Q223262); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -52,8 +52,6 @@
 - **[François Affolter](https://www.wikidata.org/wiki/Q676384)** ([WP](https://de.wikipedia.org/wiki/Fran%C3%A7ois_Affolter)) (2014–2017) — Add an end date (P582) to the membership → FC Luzern (Q223262); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Haxhi Neziraj](https://www.wikidata.org/wiki/Q16235682)** ([WP](https://de.wikipedia.org/wiki/Haxhi_Neziraj)) (2013–2016) — Add an end date (P582) to the membership → FC Luzern (Q223262); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Idriz Voca](https://www.wikidata.org/wiki/Q29169132)** ([WP](https://de.wikipedia.org/wiki/Idriz_Voca)) (2017–2020) — Add an end date (P582) to the membership → FC Luzern (Q223262); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Jahmir Hyka](https://www.wikidata.org/wiki/Q463863)** ([WP](https://de.wikipedia.org/wiki/Jahmir_Hyka)) (2011–2017) — Add an end date (P582) to the membership → FC Luzern (Q223262); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Jakob Jantscher](https://www.wikidata.org/wiki/Q689503)** ([WP](https://de.wikipedia.org/wiki/Jakob_Jantscher)) (2014–2016) — Add an end date (P582) to the membership → FC Luzern (Q223262); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[James Thompson](https://www.wikidata.org/wiki/Q6144190)** ([WP](https://en.wikipedia.org/wiki/James_Thompson_(footballer))) — Add an end date (P582) to the membership → FC Luzern (Q223262); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[João Oliveira](https://www.wikidata.org/wiki/Q21035500)** ([WP](https://de.wikipedia.org/wiki/Jo%C3%A3o_Oliveira_(Fussballspieler))) (2015–2018) — Add an end date (P582) to the membership → FC Luzern (Q223262); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Jérôme Thiesson](https://www.wikidata.org/wiki/Q674948)** ([WP](https://de.wikipedia.org/wiki/J%C3%A9r%C3%B4me_Thiesson)) (2011–2017) — Add an end date (P582) to the membership → FC Luzern (Q223262); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

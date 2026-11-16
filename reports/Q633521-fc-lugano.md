@@ -4,7 +4,7 @@
 - Wikipedia article: [FC Lugano](https://de.wikipedia.org/wiki/FC_Lugano)
 - Players in Wikipedia squad: 32
 - Current members on Wikidata: 58
-- Suggested edits: 83
+- Suggested edits: 81
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (1)</strong></summary>
@@ -14,7 +14,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (54)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (53)</strong></summary>
 
 - **[Adrian Durrer](https://www.wikidata.org/wiki/Q105952426)** ([WP](https://de.wikipedia.org/wiki/Adrian_Durrer)) (2022–2026) — Add an end date (P582) to the membership → FC Lugano (Q633521); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Albert Harrison](https://www.wikidata.org/wiki/Q16077734)** ([WP](https://en.wikipedia.org/wiki/Albert_Harrison_(footballer,_born_1904))) — Add an end date (P582) to the membership → FC Lugano (Q633521); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -66,7 +66,6 @@
 - **[Q16236715](https://www.wikidata.org/wiki/Q16236715)** ([WP](https://en.wikipedia.org/wiki/Domen_%C4%8Crnigoj)) — Add an end date (P582) to the membership → FC Lugano (Q633521); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[René Morf](https://www.wikidata.org/wiki/Q65548587)** ([WP](https://en.wikipedia.org/wiki/Ren%C3%A9_Morf)) — Add an end date (P582) to the membership → FC Lugano (Q633521); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Shane Rufer](https://www.wikidata.org/wiki/Q7488254)** ([WP](https://en.wikipedia.org/wiki/Shane_Rufer)) — Add an end date (P582) to the membership → FC Lugano (Q633521); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Tasos Donis](https://www.wikidata.org/wiki/Q19957563)** ([WP](https://de.wikipedia.org/wiki/Anastasios_Donis)) (2015–2016) — Add an end date (P582) to the membership → FC Lugano (Q633521); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Valmir Pontes Arantes](https://www.wikidata.org/wiki/Q7912499)** ([WP](https://en.wikipedia.org/wiki/Valmir_(footballer,_born_1981))) — Add an end date (P582) to the membership → FC Lugano (Q633521); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Zachary Brault-Guillard](https://www.wikidata.org/wiki/Q55281269)** ([WP](https://de.wikipedia.org/wiki/Zachary_Brault-Guillard)) (2024–2026) — Add an end date (P582) to the membership → FC Lugano (Q633521); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Zdeněk Zeman](https://www.wikidata.org/wiki/Q169092)** ([WP](https://de.wikipedia.org/wiki/Zden%C4%9Bk_Zeman)) — Add an end date (P582) to the membership → FC Lugano (Q633521); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -74,7 +73,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (18)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (17)</strong></summary>
 
 - **[Ahmadou Ndiaye](https://www.wikidata.org/wiki/Q137888701)** — Add a 'member of sports team' (P54) statement → FC Lugano (Q633521); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Ahmed Kendouci](https://www.wikidata.org/wiki/Q107171535)** ([WP](https://en.wikipedia.org/wiki/Ahmed_Kendouci)) — Add a 'member of sports team' (P54) statement → FC Lugano (Q633521); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
@@ -92,7 +91,6 @@
 - **[Lukas Mai](https://www.wikidata.org/wiki/Q52084009)** ([WP](https://de.wikipedia.org/wiki/Lars_Lukas_Mai)) (2022–) — Add a 'member of sports team' (P54) statement → FC Lugano (Q633521); the player is in the current squad on Wikipedia.
 - **[Martim Marques](https://www.wikidata.org/wiki/Q120637543)** ([WP](https://en.wikipedia.org/wiki/Martim_Marques)) — Add a 'member of sports team' (P54) statement → FC Lugano (Q633521); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Mattia Zanotti](https://www.wikidata.org/wiki/Q110074272)** ([WP](https://de.wikipedia.org/wiki/Mattia_Zanotti)) (2024–) — Add a 'member of sports team' (P54) statement → FC Lugano (Q633521); the player is in the current squad on Wikipedia.
-- **[Renato Steffen](https://www.wikidata.org/wiki/Q16234212)** ([WP](https://de.wikipedia.org/wiki/Renato_Steffen)) (2022–) — Add a 'member of sports team' (P54) statement → FC Lugano (Q633521); the player is in the current squad on Wikipedia.
 - **[Yanis Cimignani](https://www.wikidata.org/wiki/Q98642596)** ([WP](https://de.wikipedia.org/wiki/Yanis_Cimignani)) (2023–) — Add a 'member of sports team' (P54) statement → FC Lugano (Q633521); the player is in the current squad on Wikipedia.
 
 </details>

@@ -3,11 +3,11 @@
 - Wikidata item: [Q9617](https://www.wikidata.org/wiki/Q9617)
 - Wikipedia article: [Arsenal F.C.](https://en.wikipedia.org/wiki/Arsenal_F.C.)
 - Players in Wikipedia squad: 36
-- Current members on Wikidata: 179
-- Suggested edits: 166
+- Current members on Wikidata: 178
+- Suggested edits: 165
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (154)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (153)</strong></summary>
 
 - **[Afaf Al-Sadiq](https://www.wikidata.org/wiki/Q47092717)** — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alan Morton](https://www.wikidata.org/wiki/Q4707382)** ([WP](https://en.wikipedia.org/wiki/Alan_Morton_(footballer,_born_1942))) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -102,11 +102,10 @@
 - **[John Ryan](https://www.wikidata.org/wiki/Q6256071)** ([WP](https://en.wikipedia.org/wiki/John_Ryan_(footballer,_born_1947))) (1964–1965) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Jordan Nobbs](https://www.wikidata.org/wiki/Q10513796)** ([WP](https://en.wikipedia.org/wiki/Jordan_Nobbs)) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Josephine Henning](https://www.wikidata.org/wiki/Q529225)** ([WP](https://en.wikipedia.org/wiki/Josephine_Henning)) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Josh Robinson](https://www.wikidata.org/wiki/Q137848843)** ([WP](https://en.wikipedia.org/wiki/Josh_Robinson_(footballer))) (2024–2025) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Josh Robinson](https://www.wikidata.org/wiki/Q137848843)** ([WP](https://en.wikipedia.org/wiki/Josh_Robinson_(footballer))) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Julie Fleeting](https://www.wikidata.org/wiki/Q273681)** ([WP](https://en.wikipedia.org/wiki/Julie_Fleeting)) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Kevin Kennerley](https://www.wikidata.org/wiki/Q6396681)** ([WP](https://en.wikipedia.org/wiki/Kevin_Kennerley)) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Lawrie Madden](https://www.wikidata.org/wiki/Q6504851)** ([WP](https://en.wikipedia.org/wiki/Lawrie_Madden)) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Leandro Trossard](https://www.wikidata.org/wiki/Q6509762)** ([WP](https://en.wikipedia.org/wiki/Leandro_Trossard)) (2023–2026) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Leonard Garrett](https://www.wikidata.org/wiki/Q65552823)** ([WP](https://en.wikipedia.org/wiki/Leonard_Garrett)) (1954–1958) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Leslie Lack](https://www.wikidata.org/wiki/Q127599718)** ([WP](https://en.wikipedia.org/wiki/Leslie_Lack)) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Maldini Kacurri](https://www.wikidata.org/wiki/Q130305495)** ([WP](https://en.wikipedia.org/wiki/Maldini_Kacurri)) (2024–2026) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

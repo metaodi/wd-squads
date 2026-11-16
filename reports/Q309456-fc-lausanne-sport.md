@@ -3,8 +3,8 @@
 - Wikidata item: [Q309456](https://www.wikidata.org/wiki/Q309456)
 - Wikipedia article: [FC Lausanne-Sport](https://de.wikipedia.org/wiki/FC_Lausanne-Sport)
 - Players in Wikipedia squad: 30
-- Current members on Wikidata: 68
-- Suggested edits: 94
+- Current members on Wikidata: 66
+- Suggested edits: 92
 
 <details open>
 <summary><strong>In current squad, but no membership statement on Wikidata (20)</strong></summary>
@@ -33,7 +33,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (65)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (63)</strong></summary>
 
 - **[Aleksandr Pavlenko](https://www.wikidata.org/wiki/Q2530580)** ([WP](https://en.wikipedia.org/wiki/Aleksandr_Pavlenko_(footballer,_born_1985))) — Add an end date (P582) to the membership → FC Lausanne-Sport (Q309456); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alexandre Pasche](https://www.wikidata.org/wiki/Q681607)** ([WP](https://de.wikipedia.org/wiki/Alexandre_Pasche)) (2015–2020) — Add an end date (P582) to the membership → FC Lausanne-Sport (Q309456); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -91,11 +91,9 @@
 - **[Samuele Campo](https://www.wikidata.org/wiki/Q25990549)** ([WP](https://de.wikipedia.org/wiki/Samuele_Campo)) (2016–2017) — Add an end date (P582) to the membership → FC Lausanne-Sport (Q309456); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Serge Gogoua](https://www.wikidata.org/wiki/Q55813339)** — Add an end date (P582) to the membership → FC Lausanne-Sport (Q309456); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Stéphane Gonçalves](https://www.wikidata.org/wiki/Q20641037)** ([WP](https://en.wikipedia.org/wiki/St%C3%A9phane_Gon%C3%A7alves)) — Add an end date (P582) to the membership → FC Lausanne-Sport (Q309456); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Taye Taiwo](https://www.wikidata.org/wiki/Q208422)** ([WP](https://de.wikipedia.org/wiki/Taye_Taiwo)) (2017–2018) — Add an end date (P582) to the membership → FC Lausanne-Sport (Q309456); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Thomas Käslin](https://www.wikidata.org/wiki/Q65548625)** ([WP](https://en.wikipedia.org/wiki/Thomas_K%C3%A4slin)) — Add an end date (P582) to the membership → FC Lausanne-Sport (Q309456); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Walter Bielser](https://www.wikidata.org/wiki/Q65031380)** ([WP](https://en.wikipedia.org/wiki/Walter_Bielser)) — Add an end date (P582) to the membership → FC Lausanne-Sport (Q309456); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Walter Fernandez](https://www.wikidata.org/wiki/Q9370659)** ([WP](https://en.wikipedia.org/wiki/Walter_Fernandez)) — Add an end date (P582) to the membership → FC Lausanne-Sport (Q309456); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Walter Pandiani](https://www.wikidata.org/wiki/Q316778)** ([WP](https://de.wikipedia.org/wiki/Walter_Pandiani)) (2015–2016) — Add an end date (P582) to the membership → FC Lausanne-Sport (Q309456); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Xavier Margairaz](https://www.wikidata.org/wiki/Q450970)** ([WP](https://de.wikipedia.org/wiki/Xavier_Margairaz)) (2015–2017) — Add an end date (P582) to the membership → FC Lausanne-Sport (Q309456); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Yane Bugnard](https://www.wikidata.org/wiki/Q65548648)** ([WP](https://en.wikipedia.org/wiki/Yane_Bugnard)) — Add an end date (P582) to the membership → FC Lausanne-Sport (Q309456); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Zoltán Aczél](https://www.wikidata.org/wiki/Q482077)** ([WP](https://en.wikipedia.org/wiki/Zolt%C3%A1n_Acz%C3%A9l)) — Add an end date (P582) to the membership → FC Lausanne-Sport (Q309456); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

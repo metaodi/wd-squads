@@ -3,8 +3,8 @@
 - Wikidata item: [Q32494](https://www.wikidata.org/wiki/Q32494)
 - Wikipedia article: [FC Schalke 04](https://de.wikipedia.org/wiki/FC_Schalke_04)
 - Players in Wikipedia squad: 27
-- Current members on Wikidata: 144
-- Suggested edits: 161
+- Current members on Wikidata: 140
+- Suggested edits: 155
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (2)</strong></summary>
@@ -15,7 +15,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (20)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (19)</strong></summary>
 
 - **[Adil Aouchiche](https://www.wikidata.org/wiki/Q63636233)** ([WP](https://de.wikipedia.org/wiki/Adil_Aouchiche)) (2026–) — Add a 'member of sports team' (P54) statement → FC Schalke 04 (Q32494); the player is in the current squad on Wikipedia.
 - **[Adrian Gantenbein](https://www.wikidata.org/wiki/Q113371053)** ([WP](https://de.wikipedia.org/wiki/Adrian_Gantenbein)) (2024–) — Add a 'member of sports team' (P54) statement → FC Schalke 04 (Q32494); the player is in the current squad on Wikipedia.
@@ -29,7 +29,6 @@
 - **[Kenan Karaman](https://www.wikidata.org/wiki/Q15901932)** ([WP](https://de.wikipedia.org/wiki/Kenan_Karaman)) (2022–) — Add a 'member of sports team' (P54) statement → FC Schalke 04 (Q32494); the player is in the current squad on Wikipedia.
 - **[Kevin Müller](https://www.wikidata.org/wiki/Q1740225)** ([WP](https://de.wikipedia.org/wiki/Kevin_Müller)) (2026–) — Add a 'member of sports team' (P54) statement → FC Schalke 04 (Q32494); the player is in the current squad on Wikipedia.
 - **[Luca Vozar](https://www.wikidata.org/wiki/Q140855128)** ([WP](https://de.wikipedia.org/wiki/Luca_Vozar)) (2026–) — Add a 'member of sports team' (P54) statement → FC Schalke 04 (Q32494); the player is in the current squad on Wikipedia.
-- **[Maximilian Wöber](https://www.wikidata.org/wiki/Q22951388)** ([WP](https://de.wikipedia.org/wiki/Maximilian_Wöber)) (2026–) — Add a 'member of sports team' (P54) statement → FC Schalke 04 (Q32494); the player is in the current squad on Wikipedia.
 - **[Mertcan Ayhan](https://www.wikidata.org/wiki/Q135563356)** ([WP](https://de.wikipedia.org/wiki/Mertcan_Ayhan)) (2025–) — Add a 'member of sports team' (P54) statement → FC Schalke 04 (Q32494); the player is in the current squad on Wikipedia.
 - **[Moussa Sylla](https://www.wikidata.org/wiki/Q52765781)** ([WP](https://de.wikipedia.org/wiki/Moussa_Sylla_(Fußballspieler,_1999))) (2024–) — Add a 'member of sports team' (P54) statement → FC Schalke 04 (Q32494); the player is in the current squad on Wikipedia.
 - **[Ron Schallenberg](https://www.wikidata.org/wiki/Q97344688)** ([WP](https://de.wikipedia.org/wiki/Ron_Schallenberg)) (2023–) — Add a 'member of sports team' (P54) statement → FC Schalke 04 (Q32494); the player is in the current squad on Wikipedia.
@@ -41,7 +40,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (139)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (134)</strong></summary>
 
 - **[Ahmed Kutucu](https://www.wikidata.org/wiki/Q59641577)** ([WP](https://de.wikipedia.org/wiki/Ahmed_Kutucu)) (2018–2021) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alban Sabah](https://www.wikidata.org/wiki/Q2637203)** ([WP](https://de.wikipedia.org/wiki/Alban_Sabah)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -54,14 +53,13 @@
 - **[Bernd Tilner](https://www.wikidata.org/wiki/Q824315)** ([WP](https://de.wikipedia.org/wiki/Bernd_Tilner)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Bernhard Füller](https://www.wikidata.org/wiki/Q825068)** ([WP](https://de.wikipedia.org/wiki/Bernhard_F%C3%BCller)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Danilinho](https://www.wikidata.org/wiki/Q616009)** ([WP](https://de.wikipedia.org/wiki/Danilo_Veron_Bairros)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Dennis Aogo](https://www.wikidata.org/wiki/Q154311)** ([WP](https://de.wikipedia.org/wiki/Dennis_Aogo)) (2013–2017) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Derry Murkin](https://www.wikidata.org/wiki/Q61741137)** ([WP](https://de.wikipedia.org/wiki/Derry_Murkin)) (2023–2025) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Emil Rothardt](https://www.wikidata.org/wiki/Q1336763)** ([WP](https://de.wikipedia.org/wiki/Emil_Rothardt)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Ernst Sontow](https://www.wikidata.org/wiki/Q59140665)** ([WP](https://de.wikipedia.org/wiki/Ernst_Sontow)) (1936–1948) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Erwin Harkener](https://www.wikidata.org/wiki/Q59428832)** ([WP](https://de.wikipedia.org/wiki/Erwin_Harkener)) (1953–1957) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Fabian Giefer](https://www.wikidata.org/wiki/Q692073)** ([WP](https://de.wikipedia.org/wiki/Fabian_Giefer)) (2014–2017) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Fabian Reese](https://www.wikidata.org/wiki/Q21554897)** ([WP](https://de.wikipedia.org/wiki/Fabian_Reese)) (2015–2020) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Farat Toku](https://www.wikidata.org/wiki/Q113000183)** — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Farat Toku](https://www.wikidata.org/wiki/Q113000183)** ([WP](https://en.wikipedia.org/wiki/Farat_Toku)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Felix Schröter](https://www.wikidata.org/wiki/Q20827816)** ([WP](https://de.wikipedia.org/wiki/Felix_Schr%C3%B6ter)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Ferdinand Zajons](https://www.wikidata.org/wiki/Q1405917)** ([WP](https://de.wikipedia.org/wiki/Ferdinand_Zajons)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Fritz Wohlgemuth](https://www.wikidata.org/wiki/Q1468957)** ([WP](https://de.wikipedia.org/wiki/Fritz_Wohlgemuth)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -69,7 +67,6 @@
 - **[Günter Karnhof](https://www.wikidata.org/wiki/Q1560655)** ([WP](https://de.wikipedia.org/wiki/G%C3%BCnter_Karnhof)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Günter Siebert](https://www.wikidata.org/wiki/Q1561069)** ([WP](https://de.wikipedia.org/wiki/G%C3%BCnter_Siebert_(Fu%C3%9Fballspieler))) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Günther Schubert](https://www.wikidata.org/wiki/Q1441348)** ([WP](https://de.wikipedia.org/wiki/G%C3%BCnther_Schubert_(Fu%C3%9Fballspieler))) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Hamza Mendyl](https://www.wikidata.org/wiki/Q27174724)** ([WP](https://de.wikipedia.org/wiki/Hamza_Mendyl)) (2018–2022) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Hanna Hamdi](https://www.wikidata.org/wiki/Q97732718)** ([WP](https://de.wikipedia.org/wiki/Hanna_Hamdi)) (2024–) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Hans Bornemann](https://www.wikidata.org/wiki/Q1578794)** ([WP](https://de.wikipedia.org/wiki/Hans_Bornemann_(Fu%C3%9Fballspieler))) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Hans Krämer](https://www.wikidata.org/wiki/Q1580884)** ([WP](https://de.wikipedia.org/wiki/Hans_Kr%C3%A4mer_(Fu%C3%9Fballspieler,_1928))) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -151,9 +148,7 @@
 - **[Rabbi Matondo](https://www.wikidata.org/wiki/Q56071338)** ([WP](https://de.wikipedia.org/wiki/Rabbi_Matondo)) (2019–2022) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Rainer Borgmeier](https://www.wikidata.org/wiki/Q15841623)** ([WP](https://de.wikipedia.org/wiki/Rainer_Borgmeier)) (–1994) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Rainer Schönwälder](https://www.wikidata.org/wiki/Q15841634)** ([WP](https://de.wikipedia.org/wiki/Rainer_Sch%C3%B6nw%C3%A4lder)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Ralf Fährmann](https://www.wikidata.org/wiki/Q276428)** ([WP](https://de.wikipedia.org/wiki/Ralf_F%C3%A4hrmann)) (2011–2025) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[René Klingenburg](https://www.wikidata.org/wiki/Q55809731)** ([WP](https://de.wikipedia.org/wiki/Ren%C3%A9_Klingenburg)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Roman Neustädter](https://www.wikidata.org/wiki/Q26233)** ([WP](https://de.wikipedia.org/wiki/Roman_Petrowitsch_Neust%C3%A4dter)) (2012–2016) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Rudolf Schonhoff](https://www.wikidata.org/wiki/Q26236366)** ([WP](https://de.wikipedia.org/wiki/Rudolf_Schonhoff)) (1962–1979) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Salih Altın](https://www.wikidata.org/wiki/Q832205)** ([WP](https://de.wikipedia.org/wiki/Salih_Alt%C4%B1n)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Sascha Riether](https://www.wikidata.org/wiki/Q449214)** ([WP](https://de.wikipedia.org/wiki/Sascha_Riether)) (2017–2019) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -181,6 +176,5 @@
 - **[Willi Soya](https://www.wikidata.org/wiki/Q2577526)** ([WP](https://de.wikipedia.org/wiki/Willi_Soya)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Willy Gies](https://www.wikidata.org/wiki/Q1536665)** ([WP](https://de.wikipedia.org/wiki/Willy_Gies)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Winfried Geier](https://www.wikidata.org/wiki/Q2584199)** ([WP](https://de.wikipedia.org/wiki/Winfried_Geier)) (1979–1984) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Younès Belhanda](https://www.wikidata.org/wiki/Q348266)** ([WP](https://de.wikipedia.org/wiki/Youn%C3%A8s_Belhanda)) (2016) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 
 </details>

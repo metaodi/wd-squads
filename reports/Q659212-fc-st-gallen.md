@@ -2,9 +2,9 @@
 
 - Wikidata item: [Q659212](https://www.wikidata.org/wiki/Q659212)
 - Wikipedia article: [FC St. Gallen](https://de.wikipedia.org/wiki/FC_St._Gallen)
-- Players in Wikipedia squad: 31
-- Current members on Wikidata: 95
-- Suggested edits: 118
+- Players in Wikipedia squad: 30
+- Current members on Wikidata: 94
+- Suggested edits: 117
 
 <details open>
 <summary><strong>Recorded as a current member, but no longer in the squad (89)</strong></summary>
@@ -19,6 +19,7 @@
 - **[Batuhan Karadeniz](https://www.wikidata.org/wiki/Q811050)** ([WP](https://de.wikipedia.org/wiki/Batuhan_Karadeniz)) (2016) — Add an end date (P582) to the membership → FC St. Gallen (Q659212); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Beat Rietmann](https://www.wikidata.org/wiki/Q90877080)** — Add an end date (P582) to the membership → FC St. Gallen (Q659212); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Boris Babic](https://www.wikidata.org/wiki/Q28967840)** ([WP](https://de.wikipedia.org/wiki/Boris_Babi%C4%87)) (2016–2022) — Add an end date (P582) to the membership → FC St. Gallen (Q659212); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Cyrill May](https://www.wikidata.org/wiki/Q141493531)** — Add an end date (P582) to the membership → FC St. Gallen (Q659212); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Cédric Gasser](https://www.wikidata.org/wiki/Q50808518)** ([WP](https://de.wikipedia.org/wiki/C%C3%A9dric_Gasser)) (2018) — Add an end date (P582) to the membership → FC St. Gallen (Q659212); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Damian Bellón](https://www.wikidata.org/wiki/Q686604)** ([WP](https://de.wikipedia.org/wiki/Damian_Bell%C3%B3n)) — Add an end date (P582) to the membership → FC St. Gallen (Q659212); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Daniel Lopar](https://www.wikidata.org/wiki/Q869895)** ([WP](https://de.wikipedia.org/wiki/Daniel_Lopar)) (2006–2019) — Add an end date (P582) to the membership → FC St. Gallen (Q659212); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -83,7 +84,6 @@
 - **[Rudolf Gussnig](https://www.wikidata.org/wiki/Q27058419)** ([WP](https://en.wikipedia.org/wiki/Rudolf_Gussnig)) — Add an end date (P582) to the membership → FC St. Gallen (Q659212); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Sebastian Kollar](https://www.wikidata.org/wiki/Q328085)** ([WP](https://de.wikipedia.org/wiki/Sebastian_Kollar)) (2008–2009) — Add an end date (P582) to the membership → FC St. Gallen (Q659212); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Seifedin Chabbi](https://www.wikidata.org/wiki/Q21523344)** ([WP](https://de.wikipedia.org/wiki/Seifedin_Chabbi)) (2016–2017) — Add an end date (P582) to the membership → FC St. Gallen (Q659212); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Sejad Salihović](https://www.wikidata.org/wiki/Q361199)** ([WP](https://de.wikipedia.org/wiki/Sejad_Salihovi%C4%87)) (2017) — Add an end date (P582) to the membership → FC St. Gallen (Q659212); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Serdal Kul](https://www.wikidata.org/wiki/Q7453020)** ([WP](https://en.wikipedia.org/wiki/Serdal_K%C3%BCl)) — Add an end date (P582) to the membership → FC St. Gallen (Q659212); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Silvan Gönitzer](https://www.wikidata.org/wiki/Q50808125)** ([WP](https://en.wikipedia.org/wiki/Silvan_G%C3%B6nitzer)) — Add an end date (P582) to the membership → FC St. Gallen (Q659212); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Silvan Hefti](https://www.wikidata.org/wiki/Q23880684)** ([WP](https://de.wikipedia.org/wiki/Silvan_Hefti)) (2015–2020) — Add an end date (P582) to the membership → FC St. Gallen (Q659212); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -126,10 +126,9 @@
 </details>
 
 <details open>
-<summary><strong>Current member, but the membership has no start date (4)</strong></summary>
+<summary><strong>Current member, but the membership has no start date (3)</strong></summary>
 
 - **[Betim Fazliji](https://www.wikidata.org/wiki/Q71600065)** ([WP](https://de.wikipedia.org/wiki/Betim_Fazliji)) (2023–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
-- **[Cyrill May](https://www.wikidata.org/wiki/Q141493531)** — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Nevio Scherrer](https://www.wikidata.org/wiki/Q141495993)** — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Nino Weibel](https://www.wikidata.org/wiki/Q141775850)** ([WP](https://de.wikipedia.org/wiki/Nino_Weibel)) (2025–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
 

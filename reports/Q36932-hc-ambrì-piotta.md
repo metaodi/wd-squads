@@ -2,9 +2,9 @@
 
 - Wikidata item: [Q36932](https://www.wikidata.org/wiki/Q36932)
 - Wikipedia article: [HC Ambrì-Piotta](https://de.wikipedia.org/wiki/HC_Ambrì-Piotta)
-- Players in Wikipedia squad: 29
+- Players in Wikipedia squad: 28
 - Current members on Wikidata: 163
-- Suggested edits: 190
+- Suggested edits: 189
 
 <details open>
 <summary><strong>Recorded as a current member, but no longer in the squad (161)</strong></summary>
@@ -43,7 +43,7 @@
 - **[Dmitri Kvartalnov](https://www.wikidata.org/wiki/Q1232750)** ([WP](https://de.wikipedia.org/wiki/Dmitri_Wjatscheslawowitsch_Kwartalnow)) (1994–1997) — Add an end date (P582) to the membership → HC Ambrì-Piotta (Q36932); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Dmitry Denisov](https://www.wikidata.org/wiki/Q3033148)** ([WP](https://en.wikipedia.org/wiki/Dmitry_Denisov)) — Add an end date (P582) to the membership → HC Ambrì-Piotta (Q36932); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Dominic Forget](https://www.wikidata.org/wiki/Q7439603)** — Add an end date (P582) to the membership → HC Ambrì-Piotta (Q36932); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Dominic Zwerger](https://www.wikidata.org/wiki/Q16225827)** ([WP](https://de.wikipedia.org/wiki/Dominic_Zwerger)) (2017–) — Add an end date (P582) to the membership → HC Ambrì-Piotta (Q36932); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Dominic Zwerger](https://www.wikidata.org/wiki/Q16225827)** ([WP](https://de.wikipedia.org/wiki/Dominic_Zwerger)) (2017–2026) — Add an end date (P582) to the membership → HC Ambrì-Piotta (Q36932); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Doug Honegger](https://www.wikidata.org/wiki/Q1251746)** ([WP](https://de.wikipedia.org/wiki/Doug_Honegger)) (1986–1990) — Add an end date (P582) to the membership → HC Ambrì-Piotta (Q36932); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Eero Somervuori](https://www.wikidata.org/wiki/Q720794)** ([WP](https://de.wikipedia.org/wiki/Eero_Somervuori)) (2005–2007) — Add an end date (P582) to the membership → HC Ambrì-Piotta (Q36932); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Erik Westrum](https://www.wikidata.org/wiki/Q3731746)** ([WP](https://de.wikipedia.org/wiki/Erik_Westrum)) (2007–2012) — Add an end date (P582) to the membership → HC Ambrì-Piotta (Q36932); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -204,7 +204,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no Wikidata item could be found (11)</strong></summary>
+<summary><strong>In current squad, but no Wikidata item could be found (10)</strong></summary>
 
 - **Aris Häfliger** — 'Aris Häfliger' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **David Bosson** — 'David Bosson' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
@@ -215,7 +215,6 @@
 - **Manix Landry** — 'Manix Landry' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Nassim Jaafri-Hayani** — 'Nassim Jaafri-Hayani' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Nathan Borradori** — 'Nathan Borradori' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **William Hedlund** — 'William Hedlund' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **William Worge Kreü** — 'William Worge Kreü' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 
 </details>

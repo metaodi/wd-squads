@@ -3,8 +3,8 @@
 - Wikidata item: [Q1130849](https://www.wikidata.org/wiki/Q1130849)
 - Wikipedia article: [Liverpool F.C.](https://en.wikipedia.org/wiki/Liverpool_F.C.)
 - Players in Wikipedia squad: 43
-- Current members on Wikidata: 365
-- Suggested edits: 361
+- Current members on Wikidata: 361
+- Suggested edits: 357
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (6)</strong></summary>
@@ -19,7 +19,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (341)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (337)</strong></summary>
 
 - **[Abe Rosenthal](https://www.wikidata.org/wiki/Q4666434)** ([WP](https://en.wikipedia.org/wiki/Abe_Rosenthal)) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Abraham Foxall](https://www.wikidata.org/wiki/Q4668858)** ([WP](https://en.wikipedia.org/wiki/Abraham_Foxall)) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -99,7 +99,6 @@
 - **[Danielle Gibbons](https://www.wikidata.org/wiki/Q24053884)** ([WP](https://en.wikipedia.org/wiki/Danielle_Gibbons)) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Danny McRorie](https://www.wikidata.org/wiki/Q5220619)** ([WP](https://en.wikipedia.org/wiki/Danny_McRorie)) (1930–1933) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Danny Shone](https://www.wikidata.org/wiki/Q5220827)** ([WP](https://en.wikipedia.org/wiki/Danny_Shone)) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Danny Ward](https://www.wikidata.org/wiki/Q19281946)** ([WP](https://en.wikipedia.org/wiki/Danny_Ward_(Welsh_footballer))) (2012–2018) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Dave Watson](https://www.wikidata.org/wiki/Q1173381)** ([WP](https://en.wikipedia.org/wiki/Dave_Watson)) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Dave Wright](https://www.wikidata.org/wiki/Q4389211)** ([WP](https://en.wikipedia.org/wiki/Dave_Wright_(Scottish_footballer))) (1930–1934) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[David Hannah](https://www.wikidata.org/wiki/Q5234703)** ([WP](https://en.wikipedia.org/wiki/David_Hannah_(footballer,_born_1867))) (1894–1897) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -154,7 +153,6 @@
 - **[Harry Lowe](https://www.wikidata.org/wiki/Q5670744)** ([WP](https://en.wikipedia.org/wiki/Harry_Lowe_(footballer,_born_March_1886))) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Harry McNaughton](https://www.wikidata.org/wiki/Q5671012)** — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Harry Storer, Sr.](https://www.wikidata.org/wiki/Q5672651)** ([WP](https://en.wikipedia.org/wiki/Harry_Storer_Sr.)) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Harry Wilson](https://www.wikidata.org/wiki/Q2476368)** ([WP](https://en.wikipedia.org/wiki/Harry_Wilson_(footballer,_born_1997))) (2014–2022) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Harvey Jones](https://www.wikidata.org/wiki/Q10548318)** ([WP](https://en.wikipedia.org/wiki/Harvey_Jones_(footballer))) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Henry Race](https://www.wikidata.org/wiki/Q5727324)** ([WP](https://en.wikipedia.org/wiki/Henry_Race)) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Herbert Craik](https://www.wikidata.org/wiki/Q16066958)** ([WP](https://en.wikipedia.org/wiki/Herbert_Craik)) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -324,7 +322,6 @@
 - **[Steve Torpey](https://www.wikidata.org/wiki/Q7614151)** ([WP](https://en.wikipedia.org/wiki/Steve_Torpey_(footballer,_born_1981))) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Steve Warriner](https://www.wikidata.org/wiki/Q7614240)** ([WP](https://en.wikipedia.org/wiki/Steve_Warriner)) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Steve Wignall](https://www.wikidata.org/wiki/Q7614301)** ([WP](https://en.wikipedia.org/wiki/Steve_Wignall)) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Steven Caulker](https://www.wikidata.org/wiki/Q26192)** ([WP](https://en.wikipedia.org/wiki/Steven_Caulker)) (2016) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Steven Gillespie](https://www.wikidata.org/wiki/Q7614745)** ([WP](https://en.wikipedia.org/wiki/Steven_Gillespie)) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Sunday Olayemi](https://www.wikidata.org/wiki/Q124170230)** — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Sydney Smith](https://www.wikidata.org/wiki/Q7660152)** — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -335,7 +332,6 @@
 - **[Thomas John Hunter](https://www.wikidata.org/wiki/Q7791340)** ([WP](https://en.wikipedia.org/wiki/Thomas_John_Hunter)) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Thomas Reid](https://www.wikidata.org/wiki/Q4394449)** ([WP](https://en.wikipedia.org/wiki/Tommy_Reid_(footballer))) (1926–1929) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Thomas Robertson](https://www.wikidata.org/wiki/Q19586208)** ([WP](https://en.wikipedia.org/wiki/Thomas_Robertson_(footballer,_born_1877))) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Tiago Ilori](https://www.wikidata.org/wiki/Q7800063)** ([WP](https://en.wikipedia.org/wiki/Tiago_Ilori)) (2013–2017) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Tom Bromilow](https://www.wikidata.org/wiki/Q2400634)** ([WP](https://en.wikipedia.org/wiki/Tom_Bromilow)) (1919–) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Tom Jenkinson](https://www.wikidata.org/wiki/Q19874639)** ([WP](https://en.wikipedia.org/wiki/Tom_Jenkinson_(footballer))) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Tom Morrison](https://www.wikidata.org/wiki/Q7816949)** ([WP](https://en.wikipedia.org/wiki/Tom_Morrison_(footballer))) (1928–1935) — Add an end date (P582) to the membership → Liverpool F.C. (Q1130849); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

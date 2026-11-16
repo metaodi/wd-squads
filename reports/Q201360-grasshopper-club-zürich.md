@@ -3,8 +3,8 @@
 - Wikidata item: [Q201360](https://www.wikidata.org/wiki/Q201360)
 - Wikipedia article: [Grasshopper Club Zürich](https://de.wikipedia.org/wiki/Grasshopper_Club_Zürich)
 - Players in Wikipedia squad: 34
-- Current members on Wikidata: 61
-- Suggested edits: 89
+- Current members on Wikidata: 60
+- Suggested edits: 88
 
 <details open>
 <summary><strong>In current squad, but no membership statement on Wikidata (12)</strong></summary>
@@ -25,7 +25,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (56)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (55)</strong></summary>
 
 - **[Alban Pnishi](https://www.wikidata.org/wiki/Q20873461)** ([WP](https://en.wikipedia.org/wiki/Alban_Pnishi)) — Add an end date (P582) to the membership → Grasshopper Club Zürich (Q201360); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alexandre Barthe](https://www.wikidata.org/wiki/Q946477)** ([WP](https://en.wikipedia.org/wiki/Alexandre_Barthe)) — Add an end date (P582) to the membership → Grasshopper Club Zürich (Q201360); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -41,7 +41,6 @@
 - **[Djibril Diani](https://www.wikidata.org/wiki/Q64009826)** ([WP](https://de.wikipedia.org/wiki/Djibril_Diani)) (2018–2022) — Add an end date (P582) to the membership → Grasshopper Club Zürich (Q201360); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Edmond de Weck](https://www.wikidata.org/wiki/Q26034198)** ([WP](https://en.wikipedia.org/wiki/Edmond_De_Weck)) — Add an end date (P582) to the membership → Grasshopper Club Zürich (Q201360); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Elmar Landolt](https://www.wikidata.org/wiki/Q68783609)** ([WP](https://de.wikipedia.org/wiki/Elmar_Landolt)) (1985–1986) — Add an end date (P582) to the membership → Grasshopper Club Zürich (Q201360); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Ermir Lenjani](https://www.wikidata.org/wiki/Q6068571)** ([WP](https://de.wikipedia.org/wiki/Ermir_Lenjani)) (2020–2022) — Add an end date (P582) to the membership → Grasshopper Club Zürich (Q201360); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Ernst Hug](https://www.wikidata.org/wiki/Q1358765)** ([WP](https://de.wikipedia.org/wiki/Ernst_Hug)) (1931–1938) — Add an end date (P582) to the membership → Grasshopper Club Zürich (Q201360); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Eugen Rupf](https://www.wikidata.org/wiki/Q778150)** ([WP](https://de.wikipedia.org/wiki/Eugen_Rupf)) (1943–1945) — Add an end date (P582) to the membership → Grasshopper Club Zürich (Q201360); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Fritz Wagner](https://www.wikidata.org/wiki/Q2464677)** ([WP](https://de.wikipedia.org/wiki/Fritz_Wagner_(Fussballspieler))) (1936–1939) — Add an end date (P582) to the membership → Grasshopper Club Zürich (Q201360); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

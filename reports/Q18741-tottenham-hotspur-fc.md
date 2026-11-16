@@ -3,8 +3,8 @@
 - Wikidata item: [Q18741](https://www.wikidata.org/wiki/Q18741)
 - Wikipedia article: [Tottenham Hotspur F.C.](https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.)
 - Players in Wikipedia squad: 44
-- Current members on Wikidata: 199
-- Suggested edits: 179
+- Current members on Wikidata: 194
+- Suggested edits: 174
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (1)</strong></summary>
@@ -14,7 +14,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (166)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (161)</strong></summary>
 
 - **[Aaron McEneff](https://www.wikidata.org/wiki/Q53567638)** ([WP](https://en.wikipedia.org/wiki/Aaron_McEneff)) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alan Connell](https://www.wikidata.org/wiki/Q4706403)** ([WP](https://en.wikipedia.org/wiki/Alan_Connell)) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -132,9 +132,7 @@
 - **[Martin McIntosh](https://www.wikidata.org/wiki/Q6776165)** ([WP](https://en.wikipedia.org/wiki/Martin_McIntosh)) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Martin Robinson](https://www.wikidata.org/wiki/Q6776477)** ([WP](https://en.wikipedia.org/wiki/Martin_Robinson_(footballer))) (1975–1978) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Martin Thomas](https://www.wikidata.org/wiki/Q6776739)** ([WP](https://en.wikipedia.org/wiki/Martin_Thomas_(footballer,_born_1959))) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Matt Doherty](https://www.wikidata.org/wiki/Q4167438)** ([WP](https://en.wikipedia.org/wiki/Matt_Doherty_(footballer,_born_1992))) (2020–2023) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Musa Yahaya](https://www.wikidata.org/wiki/Q20056621)** ([WP](https://en.wikipedia.org/wiki/Musa_Yahaya)) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Nabil Bentaleb](https://www.wikidata.org/wiki/Q15410320)** ([WP](https://en.wikipedia.org/wiki/Nabil_Bentaleb)) (2013–2017) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Nathan Oduwa](https://www.wikidata.org/wiki/Q19577463)** ([WP](https://en.wikipedia.org/wiki/Nathan_Oduwa)) (2013–2017) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Neil Smith](https://www.wikidata.org/wiki/Q6989325)** ([WP](https://en.wikipedia.org/wiki/Neil_Smith_(footballer))) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Nesta Guinness-Walker](https://www.wikidata.org/wiki/Q66132333)** ([WP](https://en.wikipedia.org/wiki/Nesta_Guinness-Walker)) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -155,7 +153,6 @@
 - **[Roy Cotton](https://www.wikidata.org/wiki/Q17402856)** ([WP](https://en.wikipedia.org/wiki/Roy_Cotton)) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Roy Hollis](https://www.wikidata.org/wiki/Q7372966)** ([WP](https://en.wikipedia.org/wiki/Roy_Hollis)) (1952–1953) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Ryan Maxwell](https://www.wikidata.org/wiki/Q7384290)** ([WP](https://en.wikipedia.org/wiki/Ryan_Maxwell)) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Ryan Sessegnon](https://www.wikidata.org/wiki/Q26250297)** ([WP](https://en.wikipedia.org/wiki/Ryan_Sessegnon)) (2019–2024) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Shaun Murray](https://www.wikidata.org/wiki/Q7490926)** ([WP](https://en.wikipedia.org/wiki/Shaun_Murray_(footballer))) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Simon Wormull](https://www.wikidata.org/wiki/Q10431301)** ([WP](https://en.wikipedia.org/wiki/Simon_Wormull)) (–1997) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Taffy O'Callaghan](https://www.wikidata.org/wiki/Q7674966)** ([WP](https://en.wikipedia.org/wiki/Taffy_O%27Callaghan)) (1927–1935) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -165,7 +162,6 @@
 - **[Thomas Clay](https://www.wikidata.org/wiki/Q7788455)** ([WP](https://en.wikipedia.org/wiki/Thomas_Clay)) (1914–1929) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Thomas Fitchie](https://www.wikidata.org/wiki/Q7789608)** ([WP](https://en.wikipedia.org/wiki/Thomas_Fitchie)) (1902) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[TJ Eyoma](https://www.wikidata.org/wiki/Q44737868)** ([WP](https://en.wikipedia.org/wiki/Timothy_Eyoma)) (2018–2021) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Tom Carroll](https://www.wikidata.org/wiki/Q599963)** ([WP](https://en.wikipedia.org/wiki/Tom_Carroll_(English_footballer))) (2010–2017) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Tom Evans](https://www.wikidata.org/wiki/Q7815737)** ([WP](https://en.wikipedia.org/wiki/Tom_Evans_(footballer,_born_1907))) (1927–) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Tom Glover](https://www.wikidata.org/wiki/Q42287927)** ([WP](https://en.wikipedia.org/wiki/Tom_Glover_(soccer))) (2017–2019) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Tom Morris](https://www.wikidata.org/wiki/Q7816944)** ([WP](https://en.wikipedia.org/wiki/Tom_Morris_(footballer,_born_1875))) (1899–1913) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -173,7 +169,6 @@
 - **[Tommy Atherton](https://www.wikidata.org/wiki/Q20806863)** ([WP](https://en.wikipedia.org/wiki/Tommy_Atherton)) (1898–1899) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Tommy Gipps](https://www.wikidata.org/wiki/Q7819443)** ([WP](https://en.wikipedia.org/wiki/Tommy_Gipps)) (1907–1911) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Trevor Smith](https://www.wikidata.org/wiki/Q23301493)** ([WP](https://en.wikipedia.org/wiki/Trevor_Smith_(footballer,_born_1910))) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Vincent Janssen](https://www.wikidata.org/wiki/Q14856634)** ([WP](https://en.wikipedia.org/wiki/Vincent_Janssen)) (2016–2019) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Wally Odell](https://www.wikidata.org/wiki/Q28023268)** ([WP](https://en.wikipedia.org/wiki/Wally_Odell)) (1935–1937) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Walter Bull](https://www.wikidata.org/wiki/Q7964415)** ([WP](https://en.wikipedia.org/wiki/Walter_Bull)) (1904–1909) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Warney Cresswell](https://www.wikidata.org/wiki/Q3566357)** ([WP](https://en.wikipedia.org/wiki/Warney_Cresswell)) — Add an end date (P582) to the membership → Tottenham Hotspur F.C. (Q18741); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

@@ -3,19 +3,20 @@
 - Wikidata item: [Q9616](https://www.wikidata.org/wiki/Q9616)
 - Wikipedia article: [Chelsea F.C.](https://en.wikipedia.org/wiki/Chelsea_F.C.)
 - Players in Wikipedia squad: 56
-- Current members on Wikidata: 153
-- Suggested edits: 146
+- Current members on Wikidata: 147
+- Suggested edits: 142
 
 <details open>
-<summary><strong>Membership marked ended, but player is in the current squad (2)</strong></summary>
+<summary><strong>Membership marked ended, but player is in the current squad (3)</strong></summary>
 
+- **[Alejandro Garnacho](https://www.wikidata.org/wiki/Q111366053)** ([WP](https://en.wikipedia.org/wiki/Alejandro_Garnacho)) (2025–) — Wikidata records this membership as ended (P582 set), but the player is in the current squad on Wikipedia. They may have returned, or the end date may be wrong.
 - **[Filip Jörgensen](https://www.wikidata.org/wiki/Q108776426)** ([WP](https://en.wikipedia.org/wiki/Filip_Jörgensen)) (2024–) — Wikidata records this membership as ended (P582 set), but the player is in the current squad on Wikipedia. They may have returned, or the end date may be wrong.
 - **[Wesley Fofana](https://www.wikidata.org/wiki/Q65029821)** ([WP](https://en.wikipedia.org/wiki/Wesley_Fofana_(footballer))) (2022–) — Wikidata records this membership as ended (P582 set), but the player is in the current squad on Wikipedia. They may have returned, or the end date may be wrong.
 
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (121)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (116)</strong></summary>
 
 - **[Adeagbo David Ibikunle](https://www.wikidata.org/wiki/Q125217753)** — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Aisultan Nazarbayev](https://www.wikidata.org/wiki/Q34528778)** ([WP](https://en.wikipedia.org/wiki/Aisultan_Nazarbayev)) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -30,7 +31,6 @@
 - **[Angus Douglas](https://www.wikidata.org/wiki/Q4764104)** ([WP](https://en.wikipedia.org/wiki/Angus_Douglas)) (1908–1913) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Bashir Humphreys](https://www.wikidata.org/wiki/Q116137865)** ([WP](https://en.wikipedia.org/wiki/Bashir_Humphreys)) (2023–2025) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Bill Whittaker](https://www.wikidata.org/wiki/Q4911363)** ([WP](https://en.wikipedia.org/wiki/Bill_Whittaker_(footballer))) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Billy Gilmour](https://www.wikidata.org/wiki/Q42847487)** ([WP](https://en.wikipedia.org/wiki/Billy_Gilmour)) (2019–2022) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Billy Sperrin](https://www.wikidata.org/wiki/Q18128286)** ([WP](https://en.wikipedia.org/wiki/Billy_Sperrin)) (1943–1944) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Billy Wayne Sinclair](https://www.wikidata.org/wiki/Q64432921)** — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Bob Edwards](https://www.wikidata.org/wiki/Q37190392)** — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -97,12 +97,10 @@
 - **[Lewis Baker](https://www.wikidata.org/wiki/Q15608535)** ([WP](https://en.wikipedia.org/wiki/Lewis_Baker_(footballer))) (2014–2022) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Lola Brown](https://www.wikidata.org/wiki/Q134958434)** ([WP](https://en.wikipedia.org/wiki/Lola_Brown)) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Lucas Bergström](https://www.wikidata.org/wiki/Q108044559)** ([WP](https://en.wikipedia.org/wiki/Lucas_Bergstr%C3%B6m)) (2022–2025) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Lucas Piazon](https://www.wikidata.org/wiki/Q126903)** ([WP](https://en.wikipedia.org/wiki/Lucas_Piazon)) (2012–2021) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Matej Delač](https://www.wikidata.org/wiki/Q256604)** ([WP](https://en.wikipedia.org/wiki/Matej_Dela%C4%8D)) (2010–2018) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Mathis Eboué](https://www.wikidata.org/wiki/Q139718786)** ([WP](https://en.wikipedia.org/wiki/Mathis_Ebou%C3%A9)) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Michael Hector](https://www.wikidata.org/wiki/Q10514868)** ([WP](https://en.wikipedia.org/wiki/Michael_Hector)) (2015–2019) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Mike Adams](https://www.wikidata.org/wiki/Q2033463)** ([WP](https://en.wikipedia.org/wiki/Mike_Adams_(football_manager))) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Nathaniel Chalobah](https://www.wikidata.org/wiki/Q10788)** ([WP](https://en.wikipedia.org/wiki/Nathaniel_Chalobah)) (2012–2017) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Nikki Ahamed](https://www.wikidata.org/wiki/Q6042963)** ([WP](https://en.wikipedia.org/wiki/Nikki_Ahamed)) (2009–2010) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Nortei Nortey](https://www.wikidata.org/wiki/Q6045129)** ([WP](https://en.wikipedia.org/wiki/Nortei_Nortey)) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Ola Aina](https://www.wikidata.org/wiki/Q20730338)** ([WP](https://en.wikipedia.org/wiki/Ola_Aina)) (2015–2019) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -129,13 +127,11 @@
 - **[Todd Kane](https://www.wikidata.org/wiki/Q6147874)** ([WP](https://en.wikipedia.org/wiki/Todd_Kane)) (2012–2019) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Tom Baxter](https://www.wikidata.org/wiki/Q7814910)** ([WP](https://en.wikipedia.org/wiki/Tom_Baxter_(footballer,_born_1893))) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Tom Hewitt](https://www.wikidata.org/wiki/Q24004668)** ([WP](https://en.wikipedia.org/wiki/Tom_Hewitt_(footballer))) (1911–1913) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Tomáš Kalas](https://www.wikidata.org/wiki/Q862539)** ([WP](https://en.wikipedia.org/wiki/Tom%C3%A1%C5%A1_Kalas)) (2010–2019) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Toon Effern](https://www.wikidata.org/wiki/Q2596109)** — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Trevoh Chalobah](https://www.wikidata.org/wiki/Q36696865)** ([WP](https://en.wikipedia.org/wiki/Trevoh_Chalobah)) (2018–2026) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Walter Bettridge](https://www.wikidata.org/wiki/Q7964301)** ([WP](https://en.wikipedia.org/wiki/Walter_Bettridge)) (1909–1922) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[William Lewis](https://www.wikidata.org/wiki/Q648243)** ([WP](https://en.wikipedia.org/wiki/William_Lewis_(football))) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[William Steer](https://www.wikidata.org/wiki/Q27888990)** ([WP](https://en.wikipedia.org/wiki/William_Steer)) (1912–1918) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Willy Caballero](https://www.wikidata.org/wiki/Q441986)** ([WP](https://en.wikipedia.org/wiki/Willy_Caballero)) (2017–2021) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Yuriel Celi](https://www.wikidata.org/wiki/Q64008958)** ([WP](https://en.wikipedia.org/wiki/Yuriel_Celi)) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Álvaro Fernández](https://www.wikidata.org/wiki/Q110001765)** ([WP](https://en.wikipedia.org/wiki/%C3%81lvaro_Carreras)) — Add an end date (P582) to the membership → Chelsea F.C. (Q9616); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 
@@ -157,7 +153,7 @@
 - **[Mahdi Nicoll-Jazuli](https://www.wikidata.org/wiki/Q136678208)** ([WP](https://en.wikipedia.org/wiki/Mahdi_Nicoll-Jazuli)) (2026–) — Add a 'member of sports team' (P54) statement → Chelsea F.C. (Q9616); the player is in the current squad on Wikipedia.
 - **[Max Merrick](https://www.wikidata.org/wiki/Q132128998)** — Add a 'member of sports team' (P54) statement → Chelsea F.C. (Q9616); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Ollie Harrison](https://www.wikidata.org/wiki/Q132129011)** — Add a 'member of sports team' (P54) statement → Chelsea F.C. (Q9616); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Olutayo Subuloye](https://www.wikidata.org/wiki/Q141950721)** ([WP](https://en.wikipedia.org/wiki/Olutayo_Subuloye)) (2026–) — Add a 'member of sports team' (P54) statement → Chelsea F.C. (Q9616); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Olutayo Subuloye](https://www.wikidata.org/wiki/Q141950721)** ([WP](https://en.wikipedia.org/wiki/Olutayo_Subuloye)) — Add a 'member of sports team' (P54) statement → Chelsea F.C. (Q9616); the player is in the current squad on Wikipedia.
 - **[Reggie Walsh](https://www.wikidata.org/wiki/Q133443961)** ([WP](https://en.wikipedia.org/wiki/Reggie_Walsh)) (2025–) — Add a 'member of sports team' (P54) statement → Chelsea F.C. (Q9616); the player is in the current squad on Wikipedia.
 - **[Reggie Watson](https://www.wikidata.org/wiki/Q140775528)** ([WP](https://en.wikipedia.org/wiki/Reggie_Watson)) — Add a 'member of sports team' (P54) statement → Chelsea F.C. (Q9616); the player is in the current squad on Wikipedia.
 - **[Shim Mheuka](https://www.wikidata.org/wiki/Q114907868)** ([WP](https://en.wikipedia.org/wiki/Shim_Mheuka)) (2024–) — Add a 'member of sports team' (P54) statement → Chelsea F.C. (Q9616); the player is in the current squad on Wikipedia.

@@ -2,16 +2,15 @@
 
 - Wikidata item: [Q668549](https://www.wikidata.org/wiki/Q668549)
 - Wikipedia article: [SC Rapperswil-Jona Lakers](https://de.wikipedia.org/wiki/SC_Rapperswil-Jona_Lakers)
-- Players in Wikipedia squad: 28
+- Players in Wikipedia squad: 29
 - Current members on Wikidata: 132
-- Suggested edits: 160
+- Suggested edits: 159
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (132)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (131)</strong></summary>
 
 - **[Ahren Spylo](https://www.wikidata.org/wiki/Q402683)** ([WP](https://de.wikipedia.org/wiki/Ahren_Spylo)) — Add an end date (P582) to the membership → SC Rapperswil-Jona Lakers (Q668549); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alain Reist](https://www.wikidata.org/wiki/Q2830214)** ([WP](https://en.wikipedia.org/wiki/Alain_Reist)) — Add an end date (P582) to the membership → SC Rapperswil-Jona Lakers (Q668549); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Alessandro Segafredo](https://www.wikidata.org/wiki/Q81906861)** — Add an end date (P582) to the membership → SC Rapperswil-Jona Lakers (Q668549); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alex Hutchings](https://www.wikidata.org/wiki/Q4717211)** ([WP](https://en.wikipedia.org/wiki/Alex_Hutchings_(ice_hockey))) — Add an end date (P582) to the membership → SC Rapperswil-Jona Lakers (Q668549); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Andreas Küng](https://www.wikidata.org/wiki/Q2846464)** — Add an end date (P582) to the membership → SC Rapperswil-Jona Lakers (Q668549); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Andreas Ritsch](https://www.wikidata.org/wiki/Q500257)** ([WP](https://de.wikipedia.org/wiki/Andreas_Ritsch)) — Add an end date (P582) to the membership → SC Rapperswil-Jona Lakers (Q668549); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -145,19 +144,18 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (17)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (16)</strong></summary>
 
 - **[Dominic Lammer](https://www.wikidata.org/wiki/Q1237597)** ([WP](https://de.wikipedia.org/wiki/Dominic_Lammer)) (2021–) — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia.
+- **[Fabrice Herzog](https://www.wikidata.org/wiki/Q14410851)** ([WP](https://de.wikipedia.org/wiki/Fabrice_Herzog)) (2026–) — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia.
 - **[Ivars Punnenovs](https://www.wikidata.org/wiki/Q15238436)** ([WP](https://de.wikipedia.org/wiki/Ivars_Punnenovs)) (2012–2015) — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia.
 - **[Jacob Larsson](https://www.wikidata.org/wiki/Q19518913)** ([WP](https://de.wikipedia.org/wiki/Jacob_Larsson_(Eishockeyspieler))) (2024–) — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia.
 - **[Jan Hornecker](https://www.wikidata.org/wiki/Q81903686)** — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Jonas Taibel](https://www.wikidata.org/wiki/Q81907445)** — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Julius Honka](https://www.wikidata.org/wiki/Q16236780)** ([WP](https://de.wikipedia.org/wiki/Julius_Honka)) (2025–2026) — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia.
+- **[Kevin Labanc](https://www.wikidata.org/wiki/Q27213317)** ([WP](https://de.wikipedia.org/wiki/Kevin_Labanc)) (2026–) — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia.
 - **[Lawrence Pilut](https://www.wikidata.org/wiki/Q16224655)** ([WP](https://en.wikipedia.org/wiki/Lawrence_Pilut)) — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Mauro Dufner](https://www.wikidata.org/wiki/Q24951379)** ([WP](https://de.wikipedia.org/wiki/Mauro_Dufner)) (2025–) — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia.
 - **[Melvin Nyffeler](https://www.wikidata.org/wiki/Q28740072)** ([WP](https://de.wikipedia.org/wiki/Melvin_Nyffeler)) — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia.
 - **[Nicklas Jensen](https://www.wikidata.org/wiki/Q1253280)** ([WP](https://de.wikipedia.org/wiki/Nicklas_Jensen)) (2022–) — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia.
-- **[Philippe Maillet](https://www.wikidata.org/wiki/Q97495786)** ([WP](https://en.wikipedia.org/wiki/Philippe_Maillet)) — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Sandro Zangger](https://www.wikidata.org/wiki/Q28735524)** ([WP](https://de.wikipedia.org/wiki/Sandro_Zangger)) (2021–) — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia.
 - **[Tanner Fritz](https://www.wikidata.org/wiki/Q47011158)** ([WP](https://en.wikipedia.org/wiki/Tanner_Fritz)) — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Tyler Moy](https://www.wikidata.org/wiki/Q99197425)** ([WP](https://en.wikipedia.org/wiki/Tyler_Moy)) — Add a 'member of sports team' (P54) statement → SC Rapperswil-Jona Lakers (Q668549); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
@@ -168,17 +166,18 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no Wikidata item could be found (11)</strong></summary>
+<summary><strong>In current squad, but no Wikidata item could be found (12)</strong></summary>
 
 - **Benjamin Quinn** — 'Benjamin Quinn' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Daniil Ustinkow** — 'Daniil Ustinkow' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Fabian Maier** — 'Fabian Maier' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Flavio Sauser** — 'Flavio Sauser' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Gian-Marco Wetter** — 'Gian-Marco Wetter' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Igor Jelovac** — 'Igor Jelovac' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Jannis Embacher** — 'Jannis Embacher' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Janis Embacher** — 'Janis Embacher' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Luca Capaul** — 'Luca Capaul' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Marc Diethelm** — 'Marc Diethelm' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Marlon Graf** — 'Marlon Graf' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Matthew Kellenberger** — 'Matthew Kellenberger' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Mika Henauer** — 'Mika Henauer' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Nico Dünner** — 'Nico Dünner' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Robin Bisig** — 'Robin Bisig' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 
