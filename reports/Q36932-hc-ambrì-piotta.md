@@ -2,9 +2,9 @@
 
 - Wikidata item: [Q36932](https://www.wikidata.org/wiki/Q36932)
 - Wikipedia article: [HC Ambrì-Piotta](https://de.wikipedia.org/wiki/HC_Ambrì-Piotta)
-- Players in Wikipedia squad: 28
+- Players in Wikipedia squad: 27
 - Current members on Wikidata: 163
-- Suggested edits: 189
+- Suggested edits: 188
 
 <details open>
 <summary><strong>Recorded as a current member, but no longer in the squad (161)</strong></summary>
@@ -204,7 +204,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no Wikidata item could be found (10)</strong></summary>
+<summary><strong>In current squad, but no Wikidata item could be found (9)</strong></summary>
 
 - **Aris Häfliger** — 'Aris Häfliger' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **David Bosson** — 'David Bosson' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
@@ -215,6 +215,5 @@
 - **Manix Landry** — 'Manix Landry' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Nassim Jaafri-Hayani** — 'Nassim Jaafri-Hayani' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Nathan Borradori** — 'Nathan Borradori' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **William Worge Kreü** — 'William Worge Kreü' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 
 </details>

@@ -2,9 +2,9 @@
 
 - Wikidata item: [Q33699](https://www.wikidata.org/wiki/Q33699)
 - Wikipedia article: [Fribourg-Gottéron](https://de.wikipedia.org/wiki/Fribourg-Gottéron)
-- Players in Wikipedia squad: 26
+- Players in Wikipedia squad: 28
 - Current members on Wikidata: 223
-- Suggested edits: 246
+- Suggested edits: 248
 
 <details open>
 <summary><strong>Recorded as a current member, but no longer in the squad (220)</strong></summary>
@@ -87,7 +87,7 @@
 - **[Frédy Bobillier](https://www.wikidata.org/wiki/Q18221131)** — Add an end date (P582) to the membership → Fribourg-Gottéron (Q33699); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Frédéric Dorthe](https://www.wikidata.org/wiki/Q3089768)** — Add an end date (P582) to the membership → Fribourg-Gottéron (Q33699); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Gaëtan Voisard](https://www.wikidata.org/wiki/Q3099931)** ([WP](https://de.wikipedia.org/wiki/Ga%C3%ABtan_Voisard)) (2009–2010) — Add an end date (P582) to the membership → Fribourg-Gottéron (Q33699); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Geoffrey Vauclair](https://www.wikidata.org/wiki/Q3101103)** — Add an end date (P582) to the membership → Fribourg-Gottéron (Q33699); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Geoffrey Vauclair](https://www.wikidata.org/wiki/Q3101103)** ([WP](https://de.wikipedia.org/wiki/Geoffrey_Vauclair)) (2002–2009) — Add an end date (P582) to the membership → Fribourg-Gottéron (Q33699); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Gerd Zenhäusern](https://www.wikidata.org/wiki/Q16638947)** ([WP](https://de.wikipedia.org/wiki/Gerd_Zenh%C3%A4usern)) — Add an end date (P582) to the membership → Fribourg-Gottéron (Q33699); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Gianluca Mona](https://www.wikidata.org/wiki/Q3105224)** — Add an end date (P582) to the membership → Fribourg-Gottéron (Q33699); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Gil Montandon](https://www.wikidata.org/wiki/Q3105542)** ([WP](https://de.wikipedia.org/wiki/Gil_Montandon)) (2000–2009) — Add an end date (P582) to the membership → Fribourg-Gottéron (Q33699); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -233,7 +233,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (15)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (16)</strong></summary>
 
 - **[Anthony Richard](https://www.wikidata.org/wiki/Q60823149)** ([WP](https://en.wikipedia.org/wiki/Anthony_Richard)) — Add a 'member of sports team' (P54) statement → Fribourg-Gottéron (Q33699); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Benoît Jecker](https://www.wikidata.org/wiki/Q17486021)** ([WP](https://de.wikipedia.org/wiki/Benoît_Jecker)) (2020–) — Add a 'member of sports team' (P54) statement → Fribourg-Gottéron (Q33699); the player is in the current squad on Wikipedia.
@@ -250,6 +250,7 @@
 - **[Nathan Marchon](https://www.wikidata.org/wiki/Q97173600)** — Add a 'member of sports team' (P54) statement → Fribourg-Gottéron (Q33699); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Patrik Nemeth](https://www.wikidata.org/wiki/Q978162)** ([WP](https://de.wikipedia.org/wiki/Patrik_Nemeth)) (2025–) — Add a 'member of sports team' (P54) statement → Fribourg-Gottéron (Q33699); the player is in the current squad on Wikipedia.
 - **[Samuel Walser](https://www.wikidata.org/wiki/Q3471257)** ([WP](https://de.wikipedia.org/wiki/Samuel_Walser)) (2018–) — Add a 'member of sports team' (P54) statement → Fribourg-Gottéron (Q33699); the player is in the current squad on Wikipedia.
+- **[Thierry Schild](https://www.wikidata.org/wiki/Q81906798)** — Add a 'member of sports team' (P54) statement → Fribourg-Gottéron (Q33699); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 
 </details>
 
@@ -263,7 +264,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no Wikidata item could be found (8)</strong></summary>
+<summary><strong>In current squad, but no Wikidata item could be found (9)</strong></summary>
 
 - **Alessio Guignard** — 'Alessio Guignard' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Jan Dorthe** — 'Jan Dorthe' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
@@ -272,6 +273,7 @@
 - **Ludovic Waeber** — 'Ludovic Waeber' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Maximilian Streule** — 'Maximilian Streule' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Simon Seiler** — 'Simon Seiler' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **William Worge Kreü** — 'William Worge Kreü' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Yannik Boppart** — 'Yannik Boppart' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 
 </details>

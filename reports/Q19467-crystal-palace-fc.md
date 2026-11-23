@@ -169,7 +169,7 @@
 - **[Wally Hanlon](https://www.wikidata.org/wiki/Q24566001)** ([WP](https://en.wikipedia.org/wiki/Wally_Hanlon)) (1949–1955) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Wes McDonald](https://www.wikidata.org/wiki/Q56063016)** ([WP](https://en.wikipedia.org/wiki/Wes_McDonald)) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Wesley Fonguck](https://www.wikidata.org/wiki/Q24039506)** ([WP](https://en.wikipedia.org/wiki/Wesley_Fonguck)) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Will Donkin](https://www.wikidata.org/wiki/Q43179695)** ([WP](https://en.wikipedia.org/wiki/Will_Donkin)) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Will Donkin](https://www.wikidata.org/wiki/Q43179695)** ([WP](https://en.wikipedia.org/wiki/Will_Donkin)) (2019) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Zeki Fryers](https://www.wikidata.org/wiki/Q511997)** ([WP](https://en.wikipedia.org/wiki/Zeki_Fryers)) (2014–2017) — Add an end date (P582) to the membership → Crystal Palace F.C. (Q19467); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 
 </details>

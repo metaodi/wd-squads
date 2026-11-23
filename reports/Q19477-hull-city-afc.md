@@ -3,7 +3,7 @@
 - Wikidata item: [Q19477](https://www.wikidata.org/wiki/Q19477)
 - Wikipedia article: [Hull City A.F.C.](https://en.wikipedia.org/wiki/Hull_City_A.F.C.)
 - Players in Wikipedia squad: 68
-- Current members on Wikidata: 94
+- Current members on Wikidata: 95
 - Suggested edits: 141
 
 <details open>
@@ -96,7 +96,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (37)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (36)</strong></summary>
 
 - **[Cathal McCarthy](https://www.wikidata.org/wiki/Q134664423)** ([WP](https://en.wikipedia.org/wiki/Cathal_McCarthy_(footballer))) (2025–) — Add a 'member of sports team' (P54) statement → Hull City A.F.C. (Q19477); the player is in the current squad on Wikipedia.
 - **[Charlie Hughes](https://www.wikidata.org/wiki/Q116413058)** ([WP](https://en.wikipedia.org/wiki/Charlie_Hughes_(footballer,_born_2003))) (2024–) — Add a 'member of sports team' (P54) statement → Hull City A.F.C. (Q19477); the player is in the current squad on Wikipedia.
@@ -110,7 +110,6 @@
 - **[Harvey Cartwright](https://www.wikidata.org/wiki/Q110966213)** ([WP](https://en.wikipedia.org/wiki/Harvey_Cartwright)) (2019–) — Add a 'member of sports team' (P54) statement → Hull City A.F.C. (Q19477); the player is in the current squad on Wikipedia.
 - **[Hugh Parker](https://www.wikidata.org/wiki/Q133544851)** ([WP](https://en.wikipedia.org/wiki/Hugh_Parker_(footballer))) (2025–) — Add a 'member of sports team' (P54) statement → Hull City A.F.C. (Q19477); the player is in the current squad on Wikipedia.
 - **[James Debayo](https://www.wikidata.org/wiki/Q131317904)** ([WP](https://en.wikipedia.org/wiki/James_Debayo)) (2026–) — Add a 'member of sports team' (P54) statement → Hull City A.F.C. (Q19477); the player is in the current squad on Wikipedia.
-- **[Jens Hjertø-Dahl](https://www.wikidata.org/wiki/Q119997086)** ([WP](https://en.wikipedia.org/wiki/Jens_Hjertø-Dahl)) (2026–) — Add a 'member of sports team' (P54) statement → Hull City A.F.C. (Q19477); the player is in the current squad on Wikipedia.
 - **[Joe Gelhardt](https://www.wikidata.org/wiki/Q62209358)** ([WP](https://en.wikipedia.org/wiki/Joe_Gelhardt)) (2026–) — Add a 'member of sports team' (P54) statement → Hull City A.F.C. (Q19477); the player is in the current squad on Wikipedia.
 - **[John Egan](https://www.wikidata.org/wiki/Q150332)** ([WP](https://en.wikipedia.org/wiki/John_Egan_(footballer,_born_1992))) (2025–) — Add a 'member of sports team' (P54) statement → Hull City A.F.C. (Q19477); the player is in the current squad on Wikipedia.
 - **[Kieran Dowell](https://www.wikidata.org/wiki/Q18627270)** ([WP](https://en.wikipedia.org/wiki/Kieran_Dowell)) (2026–) — Add a 'member of sports team' (P54) statement → Hull City A.F.C. (Q19477); the player is in the current squad on Wikipedia.
@@ -139,8 +138,9 @@
 </details>
 
 <details open>
-<summary><strong>Current member, but the membership has no start date (1)</strong></summary>
+<summary><strong>Current member, but the membership has no start date (2)</strong></summary>
 
+- **[Jens Hjertø-Dahl](https://www.wikidata.org/wiki/Q119997086)** ([WP](https://en.wikipedia.org/wiki/Jens_Hjertø-Dahl)) (2026–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
 - **[Paddy McNair](https://www.wikidata.org/wiki/Q18142105)** ([WP](https://en.wikipedia.org/wiki/Paddy_McNair)) (2026–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
 
 </details>

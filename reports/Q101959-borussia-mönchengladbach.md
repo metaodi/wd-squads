@@ -3,11 +3,11 @@
 - Wikidata item: [Q101959](https://www.wikidata.org/wiki/Q101959)
 - Wikipedia article: [Borussia Mönchengladbach](https://de.wikipedia.org/wiki/Borussia_Mönchengladbach)
 - Players in Wikipedia squad: 31
-- Current members on Wikidata: 77
-- Suggested edits: 89
+- Current members on Wikidata: 78
+- Suggested edits: 90
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (67)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (68)</strong></summary>
 
 - **[Albert Jansen](https://www.wikidata.org/wiki/Q2638234)** ([WP](https://de.wikipedia.org/wiki/Albert_Jansen)) — Add an end date (P582) to the membership → Borussia Mönchengladbach (Q101959); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[André Hahn](https://www.wikidata.org/wiki/Q519462)** ([WP](https://de.wikipedia.org/wiki/Andr%C3%A9_Hahn_(Fu%C3%9Fballspieler))) (2014–2017) — Add an end date (P582) to the membership → Borussia Mönchengladbach (Q101959); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -67,6 +67,7 @@
 - **[Pauline Dallmann](https://www.wikidata.org/wiki/Q58312809)** ([WP](https://de.wikipedia.org/wiki/Pauline_Dallmann)) (2015–2020) — Add an end date (P582) to the membership → Borussia Mönchengladbach (Q101959); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Raffael](https://www.wikidata.org/wiki/Q467587)** ([WP](https://de.wikipedia.org/wiki/Raffael_(Fu%C3%9Fballspieler))) (2013–2020) — Add an end date (P582) to the membership → Borussia Mönchengladbach (Q101959); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Richard Sieburg](https://www.wikidata.org/wiki/Q32405691)** ([WP](https://de.wikipedia.org/wiki/Richard_Sieburg)) (1984–1987) — Add an end date (P582) to the membership → Borussia Mönchengladbach (Q101959); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Shio Fukuda](https://www.wikidata.org/wiki/Q110790951)** ([WP](https://de.wikipedia.org/wiki/Shi%C5%8D_Fukuda)) (2024–2025) — Add an end date (P582) to the membership → Borussia Mönchengladbach (Q101959); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Siegfried Zoppke](https://www.wikidata.org/wiki/Q32406000)** ([WP](https://de.wikipedia.org/wiki/Siegfried_Zoppke)) (1971–1973) — Add an end date (P582) to the membership → Borussia Mönchengladbach (Q101959); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Thomas Flath](https://www.wikidata.org/wiki/Q7789643)** ([WP](https://en.wikipedia.org/wiki/Thomas_Flath)) — Add an end date (P582) to the membership → Borussia Mönchengladbach (Q101959); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Tim Heubach](https://www.wikidata.org/wiki/Q1724431)** ([WP](https://de.wikipedia.org/wiki/Tim_Heubach)) — Add an end date (P582) to the membership → Borussia Mönchengladbach (Q101959); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

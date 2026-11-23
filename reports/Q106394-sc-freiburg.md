@@ -2,9 +2,9 @@
 
 - Wikidata item: [Q106394](https://www.wikidata.org/wiki/Q106394)
 - Wikipedia article: [SC Freiburg](https://de.wikipedia.org/wiki/SC_Freiburg)
-- Players in Wikipedia squad: 55
+- Players in Wikipedia squad: 57
 - Current members on Wikidata: 75
-- Suggested edits: 111
+- Suggested edits: 113
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (2)</strong></summary>
@@ -121,7 +121,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no Wikidata item could be found (21)</strong></summary>
+<summary><strong>In current squad, but no Wikidata item could be found (23)</strong></summary>
 
 - **Billal Mohamed** — 'Billal Mohamed' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Bismark Adomah** — 'Bismark Adomah' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
@@ -131,10 +131,12 @@
 - **Emilio Schiertz** — 'Emilio Schiertz' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Essad Ouhssakou** — 'Essad Ouhssakou' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Jack James** — 'Jack James' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Jakob Benz** — 'Jakob Benz' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Jannik Veit** — 'Jannik Veit' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Josip Barjasic** — 'Josip Barjasic' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Kilian Katz** — 'Kilian Katz' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Kilian Michelbach** — 'Kilian Michelbach' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Kimi Baur** — 'Kimi Baur' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Krish Raweri** — 'Krish Raweri' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Leon Catak** — 'Leon Catak' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Leon Koß** — 'Leon Koß' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.

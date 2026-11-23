@@ -2,9 +2,9 @@
 
 - Wikidata item: [Q15789](https://www.wikidata.org/wiki/Q15789)
 - Wikipedia article: [FC Bayern München](https://de.wikipedia.org/wiki/FC_Bayern_München)
-- Players in Wikipedia squad: 87
+- Players in Wikipedia squad: 89
 - Current members on Wikidata: 207
-- Suggested edits: 261
+- Suggested edits: 263
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (2)</strong></summary>
@@ -238,11 +238,11 @@
 - **[Michael Matosevic](https://www.wikidata.org/wiki/Q126102514)** ([WP](https://de.wikipedia.org/wiki/Michael_Matosevic)) — Add a 'member of sports team' (P54) statement → FC Bayern München (Q15789); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Mudaser Sadat](https://www.wikidata.org/wiki/Q136344041)** ([WP](https://de.wikipedia.org/wiki/Mudaser_Sadat)) — Add a 'member of sports team' (P54) statement → FC Bayern München (Q15789); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Nathaniel Brown](https://www.wikidata.org/wiki/Q122351097)** ([WP](https://de.wikipedia.org/wiki/Nathaniel_Brown_(Fußballspieler))) (2026–) — Add a 'member of sports team' (P54) statement → FC Bayern München (Q15789); the player is in the current squad on Wikipedia.
-- **[Oluwaseyi Wilson](https://www.wikidata.org/wiki/Q142109562)** ([WP](https://en.wikipedia.org/wiki/Oluwaseyi_Wilson)) — Add a 'member of sports team' (P54) statement → FC Bayern München (Q15789); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Oluwaseyi Wilson](https://www.wikidata.org/wiki/Q142109562)** — Add a 'member of sports team' (P54) statement → FC Bayern München (Q15789); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Raphael Pavlić](https://www.wikidata.org/wiki/Q139500780)** ([WP](https://en.wikipedia.org/wiki/Raphael_Pavli%C4%87)) — Add a 'member of sports team' (P54) statement → FC Bayern München (Q15789); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Richard Ajayi](https://www.wikidata.org/wiki/Q141717807)** ([WP](https://en.wikipedia.org/wiki/Richard_Ajayi)) — Add a 'member of sports team' (P54) statement → FC Bayern München (Q15789); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Roko Mijatović](https://www.wikidata.org/wiki/Q138926025)** ([WP](https://en.wikipedia.org/wiki/Roko_Mijatovi%C4%87)) — Add a 'member of sports team' (P54) statement → FC Bayern München (Q15789); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
-- **[Tim Binder](https://www.wikidata.org/wiki/Q137473617)** ([WP](https://en.wikipedia.org/wiki/Tim_Binder)) — Add a 'member of sports team' (P54) statement → FC Bayern München (Q15789); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Tim Binder](https://www.wikidata.org/wiki/Q137473617)** ([WP](https://de.wikipedia.org/wiki/Tim_Binder)) (2026–) — Add a 'member of sports team' (P54) statement → FC Bayern München (Q15789); the player is in the current squad on Wikipedia.
 - **[Vincent Manuba](https://www.wikidata.org/wiki/Q121878164)** ([WP](https://en.wikipedia.org/wiki/Vincent_Manuba)) — Add a 'member of sports team' (P54) statement → FC Bayern München (Q15789); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Yll Gashi](https://www.wikidata.org/wiki/Q138951968)** ([WP](https://en.wikipedia.org/wiki/Yll_Gashi)) — Add a 'member of sports team' (P54) statement → FC Bayern München (Q15789); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Younes Aitamer](https://www.wikidata.org/wiki/Q109256084)** ([WP](https://en.wikipedia.org/wiki/Younes_Aitamer)) — Add a 'member of sports team' (P54) statement → FC Bayern München (Q15789); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
@@ -257,7 +257,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no Wikidata item could be found (35)</strong></summary>
+<summary><strong>In current squad, but no Wikidata item could be found (37)</strong></summary>
 
 - **10. Januar 2007** — '10. Januar 2007' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **11. Februar 1996** — '11. Februar 1996' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
@@ -266,6 +266,7 @@
 - **13. Januar 1997** — '13. Januar 1997' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **13. November 1996** — '13. November 1996' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **13. September 2000** — '13. September 2000' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **16. August 2007** — '16. August 2007' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **16. Juni 2003** — '16. Juni 2003' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **2. April 2000** — '2. April 2000' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **2. November 2000** — '2. November 2000' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
@@ -277,6 +278,7 @@
 - **28. Juni 2005** — '28. Juni 2005' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **3. August 1988** — '3. August 1988' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **3. Mai 2004** — '3. Mai 2004' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **30. Januar 2007** — '30. Januar 2007' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **31. Dezember 2007** — '31. Dezember 2007' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **8. August 2003** — '8. August 2003' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Adam El-Chaar** — 'Adam El-Chaar' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.

@@ -2,9 +2,9 @@
 
 - Wikidata item: [Q36916](https://www.wikidata.org/wiki/Q36916)
 - Wikipedia article: [SC Bern](https://de.wikipedia.org/wiki/SC_Bern)
-- Players in Wikipedia squad: 30
+- Players in Wikipedia squad: 29
 - Current members on Wikidata: 193
-- Suggested edits: 219
+- Suggested edits: 218
 
 <details open>
 <summary><strong>Recorded as a current member, but no longer in the squad (189)</strong></summary>
@@ -202,7 +202,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (13)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (12)</strong></summary>
 
 - **[Anton Lindholm](https://www.wikidata.org/wiki/Q16229499)** ([WP](https://de.wikipedia.org/wiki/Anton_Lindholm)) (2024–) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia.
 - **[Davyd Barandun](https://www.wikidata.org/wiki/Q47044558)** ([WP](https://de.wikipedia.org/wiki/Davyd_Barandun)) (2026–) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia.
@@ -215,7 +215,6 @@
 - **[Sandro Zurkirchen](https://www.wikidata.org/wiki/Q16600160)** ([WP](https://de.wikipedia.org/wiki/Sandro_Zurkirchen)) (2025–) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia.
 - **[Simon Kindschi](https://www.wikidata.org/wiki/Q28547059)** ([WP](https://de.wikipedia.org/wiki/Simon_Kindschi)) (2023–) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia.
 - **[Sonny Milano](https://www.wikidata.org/wiki/Q16229770)** ([WP](https://de.wikipedia.org/wiki/Sonny_Milano)) (2026–) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia.
-- **[Thierry Schild](https://www.wikidata.org/wiki/Q81906798)** — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Waltteri Merelä](https://www.wikidata.org/wiki/Q61103011)** ([WP](https://en.wikipedia.org/wiki/Waltteri_Merel%C3%A4)) — Add a 'member of sports team' (P54) statement → SC Bern (Q36916); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 
 </details>

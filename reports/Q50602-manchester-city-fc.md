@@ -3,7 +3,7 @@
 - Wikidata item: [Q50602](https://www.wikidata.org/wiki/Q50602)
 - Wikipedia article: [Manchester City F.C.](https://en.wikipedia.org/wiki/Manchester_City_F.C.)
 - Players in Wikipedia squad: 47
-- Current members on Wikidata: 214
+- Current members on Wikidata: 215
 - Suggested edits: 205
 
 <details open>
@@ -206,7 +206,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (15)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (14)</strong></summary>
 
 - **[Charlie Gray](https://www.wikidata.org/wiki/Q137433913)** ([WP](https://en.wikipedia.org/wiki/Charlie_Gray_(footballer))) (2025–) — Add a 'member of sports team' (P54) statement → Manchester City F.C. (Q50602); the player is in the current squad on Wikipedia.
 - **[Divine Mukasa](https://www.wikidata.org/wiki/Q131382825)** ([WP](https://en.wikipedia.org/wiki/Divine_Mukasa)) (2025–) — Add a 'member of sports team' (P54) statement → Manchester City F.C. (Q50602); the player is in the current squad on Wikipedia.
@@ -220,17 +220,17 @@
 - **[Ryan McAidoo](https://www.wikidata.org/wiki/Q136668030)** ([WP](https://en.wikipedia.org/wiki/Ryan_McAidoo)) (2025–) — Add a 'member of sports team' (P54) statement → Manchester City F.C. (Q50602); the player is in the current squad on Wikipedia.
 - **[Spike Brits](https://www.wikidata.org/wiki/Q120745455)** ([WP](https://en.wikipedia.org/wiki/Spike_Brits)) (2026–) — Add a 'member of sports team' (P54) statement → Manchester City F.C. (Q50602); the player is in the current squad on Wikipedia.
 - **[Stephen Mfuni](https://www.wikidata.org/wiki/Q134547817)** ([WP](https://en.wikipedia.org/wiki/Stephen_Mfuni)) (2026–) — Add a 'member of sports team' (P54) statement → Manchester City F.C. (Q50602); the player is in the current squad on Wikipedia.
-- **[Sverre Nypan](https://www.wikidata.org/wiki/Q115106256)** ([WP](https://en.wikipedia.org/wiki/Sverre_Nypan)) (2025–) — Add a 'member of sports team' (P54) statement → Manchester City F.C. (Q50602); the player is in the current squad on Wikipedia.
 - **[Tyrone Samba](https://www.wikidata.org/wiki/Q137836766)** ([WP](https://en.wikipedia.org/wiki/Tyrone_Samba)) (2026–) — Add a 'member of sports team' (P54) statement → Manchester City F.C. (Q50602); the player is in the current squad on Wikipedia.
 - **[Vitor Reis](https://www.wikidata.org/wiki/Q120277811)** ([WP](https://en.wikipedia.org/wiki/Vitor_Reis)) (2025–) — Add a 'member of sports team' (P54) statement → Manchester City F.C. (Q50602); the player is in the current squad on Wikipedia.
 
 </details>
 
 <details open>
-<summary><strong>Current member, but the membership has no start date (2)</strong></summary>
+<summary><strong>Current member, but the membership has no start date (3)</strong></summary>
 
 - **[Divin Mubama](https://www.wikidata.org/wiki/Q115044761)** ([WP](https://en.wikipedia.org/wiki/Divin_Mubama)) (2024–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
 - **[Kaden Braithwaite](https://www.wikidata.org/wiki/Q130360009)** ([WP](https://en.wikipedia.org/wiki/Kaden_Braithwaite)) (2024–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
+- **[Sverre Nypan](https://www.wikidata.org/wiki/Q115106256)** ([WP](https://en.wikipedia.org/wiki/Sverre_Nypan)) (2025–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
 
 </details>
 

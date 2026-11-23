@@ -3,8 +3,8 @@
 - Wikidata item: [Q19453](https://www.wikidata.org/wiki/Q19453)
 - Wikipedia article: [Brighton & Hove Albion F.C.](https://en.wikipedia.org/wiki/Brighton_&_Hove_Albion_F.C.)
 - Players in Wikipedia squad: 42
-- Current members on Wikidata: 196
-- Suggested edits: 203
+- Current members on Wikidata: 197
+- Suggested edits: 204
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (1)</strong></summary>
@@ -14,7 +14,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (178)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (179)</strong></summary>
 
 - **[Aaron Connolly](https://www.wikidata.org/wiki/Q41560004)** ([WP](https://en.wikipedia.org/wiki/Aaron_Connolly_(Irish_footballer))) (2017–2023) — Add an end date (P582) to the membership → Brighton & Hove Albion F.C. (Q19453); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Adam Chicksen](https://www.wikidata.org/wiki/Q4678848)** ([WP](https://en.wikipedia.org/wiki/Adam_Chicksen)) (2013–2016) — Add an end date (P582) to the membership → Brighton & Hove Albion F.C. (Q19453); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -52,6 +52,7 @@
 - **[Bruno Saltor](https://www.wikidata.org/wiki/Q440431)** ([WP](https://en.wikipedia.org/wiki/Bruno_Saltor)) (2012–2019) — Add an end date (P582) to the membership → Brighton & Hove Albion F.C. (Q19453); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Casper Ankergren](https://www.wikidata.org/wiki/Q606258)** ([WP](https://en.wikipedia.org/wiki/Casper_Ankergren)) (2010–2017) — Add an end date (P582) to the membership → Brighton & Hove Albion F.C. (Q19453); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Charlie Thomson](https://www.wikidata.org/wiki/Q56254157)** ([WP](https://en.wikipedia.org/wiki/Charlie_Thomson_(footballer,_born_1905))) (1934–1939) — Add an end date (P582) to the membership → Brighton & Hove Albion F.C. (Q19453); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Charlie Wilson-Papps](https://www.wikidata.org/wiki/Q142191621)** ([WP](https://en.wikipedia.org/wiki/Charlie_Wilson-Papps)) — Add an end date (P582) to the membership → Brighton & Hove Albion F.C. (Q19453); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Chris O'Grady](https://www.wikidata.org/wiki/Q5107628)** ([WP](https://en.wikipedia.org/wiki/Chris_O%27Grady)) (2014–2017) — Add an end date (P582) to the membership → Brighton & Hove Albion F.C. (Q19453); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Christian Walton](https://www.wikidata.org/wiki/Q18387424)** ([WP](https://en.wikipedia.org/wiki/Christian_Walton)) (2013–2022) — Add an end date (P582) to the membership → Brighton & Hove Albion F.C. (Q19453); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Dai James](https://www.wikidata.org/wiki/Q56811910)** ([WP](https://en.wikipedia.org/wiki/Dai_James)) (1926–1929) — Add an end date (P582) to the membership → Brighton & Hove Albion F.C. (Q19453); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
