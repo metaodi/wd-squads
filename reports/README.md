@@ -1,6 +1,6 @@
 # wd-squads — suggested Wikidata edits
 
-Generated: 2026-11-23 06:33 UTC
+Generated: 2026-11-30 06:26 UTC
 
 **10087 suggested edits** across **61 teams**.
 
@@ -30,7 +30,7 @@ Generated: 2026-11-23 06:33 UTC
 | [Bayer 04 Leverkusen](https://www.wikidata.org/wiki/Q104761) | 29 | 91 | 93 | [details](Q104761-bayer-04-leverkusen.md) |
 | [Borussia Mönchengladbach](https://www.wikidata.org/wiki/Q101959) | 31 | 78 | 90 | [details](Q101959-borussia-mönchengladbach.md) |
 | [SC Paderborn 07](https://www.wikidata.org/wiki/Q160532) | 32 | 47 | 79 | [details](Q160532-sc-paderborn-07.md) |
-| [Borussia Dortmund](https://www.wikidata.org/wiki/Q41420) | 29 | 75 | 74 | [details](Q41420-borussia-dortmund.md) |
+| [Borussia Dortmund](https://www.wikidata.org/wiki/Q41420) | 29 | 76 | 75 | [details](Q41420-borussia-dortmund.md) |
 | [SV Elversberg](https://www.wikidata.org/wiki/Q692691) | 27 | 41 | 64 | [details](Q692691-sv-elversberg.md) |
 | [FC Augsburg](https://www.wikidata.org/wiki/Q97905916) | 0 | 2 | 2 | [details](Q97905916-fc-augsburg.md) |
 
@@ -59,7 +59,7 @@ Generated: 2026-11-23 06:33 UTC
 | [Everton F.C.](https://www.wikidata.org/wiki/Q5794) | 22 | 296 | 301 | [details](Q5794-everton-fc.md) |
 | [Aston Villa F.C.](https://www.wikidata.org/wiki/Q18711) | 57 | 282 | 292 | [details](Q18711-aston-villa-fc.md) |
 | [Fulham F.C.](https://www.wikidata.org/wiki/Q18708) | 30 | 278 | 284 | [details](Q18708-fulham-fc.md) |
-| [Nottingham Forest F.C.](https://www.wikidata.org/wiki/Q19490) | 58 | 210 | 235 | [details](Q19490-nottingham-forest-fc.md) |
+| [Nottingham Forest F.C.](https://www.wikidata.org/wiki/Q19490) | 57 | 209 | 235 | [details](Q19490-nottingham-forest-fc.md) |
 | [Brentford F.C.](https://www.wikidata.org/wiki/Q19571) | 53 | 197 | 229 | [details](Q19571-brentford-fc.md) |
 | [Manchester City F.C.](https://www.wikidata.org/wiki/Q50602) | 47 | 215 | 205 | [details](Q50602-manchester-city-fc.md) |
 | [Brighton & Hove Albion F.C.](https://www.wikidata.org/wiki/Q19453) | 42 | 197 | 204 | [details](Q19453-brighton-hove-albion-fc.md) |
@@ -83,7 +83,7 @@ Generated: 2026-11-23 06:33 UTC
 | [FC St. Gallen](https://www.wikidata.org/wiki/Q659212) | 30 | 94 | 117 | [details](Q659212-fc-st-gallen.md) |
 | [FC Zürich](https://www.wikidata.org/wiki/Q206692) | 32 | 90 | 109 | [details](Q206692-fc-zürich.md) |
 | [FC Sion](https://www.wikidata.org/wiki/Q321061) | 26 | 82 | 106 | [details](Q321061-fc-sion.md) |
-| [BSC Young Boys](https://www.wikidata.org/wiki/Q190526) | 29 | 86 | 99 | [details](Q190526-bsc-young-boys.md) |
+| [BSC Young Boys](https://www.wikidata.org/wiki/Q190526) | 29 | 87 | 98 | [details](Q190526-bsc-young-boys.md) |
 | [Servette FC Genève](https://www.wikidata.org/wiki/Q219235) | 31 | 70 | 95 | [details](Q219235-servette-fc-genève.md) |
 | [FC Lausanne-Sport](https://www.wikidata.org/wiki/Q309456) | 30 | 66 | 92 | [details](Q309456-fc-lausanne-sport.md) |
 | [Grasshopper Club Zürich](https://www.wikidata.org/wiki/Q201360) | 34 | 60 | 88 | [details](Q201360-grasshopper-club-zürich.md) |

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-23 06:33 UTC",
+  "generated": "2026-11-30 06:26 UTC",
   "total_suggestions": 10087,
   "teams": [
     {
@@ -8,7 +8,7 @@
       "league": "Swiss Super League",
       "wikipedia_title": "BSC Young Boys",
       "squad_size": 29,
-      "wikidata_current": 86,
+      "wikidata_current": 87,
       "error": null,
       "suggestions": [
         {
@@ -619,21 +619,6 @@
             "item": "https://www.wikidata.org/wiki/Q65599284",
             "team": "https://www.wikidata.org/wiki/Q190526",
             "wikipedia": "https://de.wikipedia.org/wiki/J%C3%BCrg_Wittwer"
-          }
-        },
-        {
-          "kind": "ADD_MEMBERSHIP",
-          "player": "Kaly Sène",
-          "player_qid": "Q98592835",
-          "qid_source": "sitelink",
-          "wikipedia_title": "Kaly Sène",
-          "detail": "Add a 'member of sports team' (P54) statement → BSC Young Boys (Q190526); the player is in the current squad on Wikipedia.",
-          "start_year": 2026,
-          "end_year": null,
-          "links": {
-            "team": "https://www.wikidata.org/wiki/Q190526",
-            "wikipedia": "https://de.wikipedia.org/wiki/Kaly_Sène",
-            "item": "https://www.wikidata.org/wiki/Q98592835"
           }
         },
         {
@@ -8310,6 +8295,7 @@
           "end_year": null,
           "links": {
             "team": "https://www.wikidata.org/wiki/Q633521",
+            "wikipedia": "https://en.wikipedia.org/wiki/Damian_Kelvin",
             "item": "https://www.wikidata.org/wiki/Q141494229"
           }
         },
@@ -8692,6 +8678,7 @@
           "end_year": null,
           "links": {
             "team": "https://www.wikidata.org/wiki/Q223262",
+            "wikipedia": "https://en.wikipedia.org/wiki/Demir_Xhemalija",
             "item": "https://www.wikidata.org/wiki/Q118559490"
           }
         },
@@ -60428,7 +60415,7 @@
       "league": "Bundesliga",
       "wikipedia_title": "Borussia Dortmund",
       "squad_size": 29,
-      "wikidata_current": 75,
+      "wikidata_current": 76,
       "error": null,
       "suggestions": [
         {
@@ -61235,6 +61222,21 @@
             "team": "https://www.wikidata.org/wiki/Q41420",
             "wikipedia": "https://en.wikipedia.org/wiki/Mussa_Kaba",
             "item": "https://www.wikidata.org/wiki/Q137395975"
+          }
+        },
+        {
+          "kind": "ADD_END_DATE",
+          "player": "Ousmane Diomande",
+          "player_qid": "Q116753805",
+          "qid_source": null,
+          "wikipedia_title": null,
+          "detail": "Add an end date (P582) to the membership → Borussia Dortmund (Q41420); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
+          "start_year": null,
+          "end_year": null,
+          "links": {
+            "item": "https://www.wikidata.org/wiki/Q116753805",
+            "team": "https://www.wikidata.org/wiki/Q41420",
+            "wikipedia": "https://de.wikipedia.org/wiki/Ousmane_Diomand%C3%A9"
           }
         },
         {
@@ -65759,16 +65761,16 @@
         },
         {
           "kind": "ADD_MEMBERSHIP",
-          "player": "Bara Ndiaye",
+          "player": "Bara Sapoko Ndiaye",
           "player_qid": "Q137733792",
           "qid_source": "sitelink",
-          "wikipedia_title": "Bara Ndiaye",
+          "wikipedia_title": "Bara Sapoko Ndiaye",
           "detail": "Add a 'member of sports team' (P54) statement → FC Bayern München (Q15789); the player is in the current squad on Wikipedia.",
           "start_year": 2026,
           "end_year": null,
           "links": {
             "team": "https://www.wikidata.org/wiki/Q15789",
-            "wikipedia": "https://de.wikipedia.org/wiki/Bara_Ndiaye",
+            "wikipedia": "https://de.wikipedia.org/wiki/Bara_Sapoko_Ndiaye",
             "item": "https://www.wikidata.org/wiki/Q137733792"
           }
         },
@@ -79743,6 +79745,21 @@
           }
         },
         {
+          "kind": "ADD_MEMBERSHIP",
+          "player": "Diren Dağdeviren",
+          "player_qid": "Q142278519",
+          "qid_source": "sitelink",
+          "wikipedia_title": "Diren Dağdeviren",
+          "detail": "Add a 'member of sports team' (P54) statement → TSG 1899 Hoffenheim (Q22707); the player is in the current squad on Wikipedia.",
+          "start_year": null,
+          "end_year": null,
+          "links": {
+            "team": "https://www.wikidata.org/wiki/Q22707",
+            "wikipedia": "https://de.wikipedia.org/wiki/Diren_Dağdeviren",
+            "item": "https://www.wikidata.org/wiki/Q142278519"
+          }
+        },
+        {
           "kind": "ADD_END_DATE",
           "player": "Dóra Zeller",
           "player_qid": "Q1467012",
@@ -80897,19 +80914,6 @@
           "qid_source": null,
           "wikipedia_title": null,
           "detail": "'Denis Donkor' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.",
-          "start_year": null,
-          "end_year": null,
-          "links": {
-            "team": "https://www.wikidata.org/wiki/Q22707"
-          }
-        },
-        {
-          "kind": "NO_WIKIDATA_ITEM",
-          "player": "Diren Dağdeviren",
-          "player_qid": null,
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "'Diren Dağdeviren' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.",
           "start_year": null,
           "end_year": null,
           "links": {
@@ -141814,8 +141818,8 @@
       "label": "Nottingham Forest F.C.",
       "league": "Premier League",
       "wikipedia_title": "Nottingham Forest F.C.",
-      "squad_size": 58,
-      "wikidata_current": 210,
+      "squad_size": 57,
+      "wikidata_current": 209,
       "error": null,
       "suggestions": [
         {
@@ -144378,6 +144382,21 @@
           }
         },
         {
+          "kind": "ADD_MEMBERSHIP",
+          "player": "Ousmane Diomande",
+          "player_qid": "Q116753805",
+          "qid_source": "sitelink",
+          "wikipedia_title": "Ousmane Diomande",
+          "detail": "Add a 'member of sports team' (P54) statement → Nottingham Forest F.C. (Q19490); the player is in the current squad on Wikipedia.",
+          "start_year": 2026,
+          "end_year": null,
+          "links": {
+            "team": "https://www.wikidata.org/wiki/Q19490",
+            "wikipedia": "https://en.wikipedia.org/wiki/Ousmane_Diomande",
+            "item": "https://www.wikidata.org/wiki/Q116753805"
+          }
+        },
+        {
           "kind": "ADD_END_DATE",
           "player": "Percy Ashton",
           "player_qid": "Q30609908",
@@ -145224,19 +145243,6 @@
           "qid_source": null,
           "wikipedia_title": null,
           "detail": "'Jayden Powell' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.",
-          "start_year": null,
-          "end_year": null,
-          "links": {
-            "team": "https://www.wikidata.org/wiki/Q19490"
-          }
-        },
-        {
-          "kind": "NO_WIKIDATA_ITEM",
-          "player": "Jonathan Whiteley",
-          "player_qid": null,
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "'Jonathan Whiteley' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.",
           "start_year": null,
           "end_year": null,
           "links": {

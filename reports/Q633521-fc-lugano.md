@@ -98,7 +98,7 @@
 <details open>
 <summary><strong>Current member, but the membership has no start date (1)</strong></summary>
 
-- **[Damian Kelvin](https://www.wikidata.org/wiki/Q141494229)** — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Damian Kelvin](https://www.wikidata.org/wiki/Q141494229)** ([WP](https://en.wikipedia.org/wiki/Damian_Kelvin)) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 
 </details>
 
