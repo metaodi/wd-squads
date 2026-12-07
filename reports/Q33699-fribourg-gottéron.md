@@ -2,9 +2,9 @@
 
 - Wikidata item: [Q33699](https://www.wikidata.org/wiki/Q33699)
 - Wikipedia article: [Fribourg-Gottéron](https://de.wikipedia.org/wiki/Fribourg-Gottéron)
-- Players in Wikipedia squad: 28
+- Players in Wikipedia squad: 29
 - Current members on Wikidata: 223
-- Suggested edits: 248
+- Suggested edits: 249
 
 <details open>
 <summary><strong>Recorded as a current member, but no longer in the squad (220)</strong></summary>
@@ -233,7 +233,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (16)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (17)</strong></summary>
 
 - **[Anthony Richard](https://www.wikidata.org/wiki/Q60823149)** ([WP](https://en.wikipedia.org/wiki/Anthony_Richard)) — Add a 'member of sports team' (P54) statement → Fribourg-Gottéron (Q33699); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Benoît Jecker](https://www.wikidata.org/wiki/Q17486021)** ([WP](https://de.wikipedia.org/wiki/Benoît_Jecker)) (2020–) — Add a 'member of sports team' (P54) statement → Fribourg-Gottéron (Q33699); the player is in the current squad on Wikipedia.
@@ -243,6 +243,7 @@
 - **[Jacob de la Rose](https://www.wikidata.org/wiki/Q15113324)** ([WP](https://de.wikipedia.org/wiki/Jacob_de_la_Rose)) (2022–) — Add a 'member of sports team' (P54) statement → Fribourg-Gottéron (Q33699); the player is in the current squad on Wikipedia.
 - **[Jamiro Reber](https://www.wikidata.org/wiki/Q138390944)** — Add a 'member of sports team' (P54) statement → Fribourg-Gottéron (Q33699); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Jonas Taibel](https://www.wikidata.org/wiki/Q81907445)** — Add a 'member of sports team' (P54) statement → Fribourg-Gottéron (Q33699); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
+- **[Joona Luoto](https://www.wikidata.org/wiki/Q27588723)** ([WP](https://en.wikipedia.org/wiki/Joona_Luoto)) — Add a 'member of sports team' (P54) statement → Fribourg-Gottéron (Q33699); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Lucas Hedlund](https://www.wikidata.org/wiki/Q116646799)** ([WP](https://en.wikipedia.org/wiki/Lucas_Hedlund)) — Add a 'member of sports team' (P54) statement → Fribourg-Gottéron (Q33699); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Ludvig Johnson](https://www.wikidata.org/wiki/Q135222780)** — Add a 'member of sports team' (P54) statement → Fribourg-Gottéron (Q33699); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Marcus Sörensen](https://www.wikidata.org/wiki/Q6758475)** ([WP](https://de.wikipedia.org/wiki/Marcus_Sörensen)) (2022–) — Add a 'member of sports team' (P54) statement → Fribourg-Gottéron (Q33699); the player is in the current squad on Wikipedia.

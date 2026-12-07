@@ -3,7 +3,7 @@
 - Wikidata item: [Q19580](https://www.wikidata.org/wiki/Q19580)
 - Wikipedia article: [Coventry City F.C.](https://en.wikipedia.org/wiki/Coventry_City_F.C.)
 - Players in Wikipedia squad: 51
-- Current members on Wikidata: 120
+- Current members on Wikidata: 121
 - Suggested edits: 160
 
 <details open>
@@ -127,14 +127,13 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (31)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (30)</strong></summary>
 
 - **[Aidan Dausch](https://www.wikidata.org/wiki/Q125676489)** ([WP](https://en.wikipedia.org/wiki/Aidan_Dausch)) (2024–) — Add a 'member of sports team' (P54) statement → Coventry City F.C. (Q19580); the player is in the current squad on Wikipedia.
 - **[Aurèle Amenda](https://www.wikidata.org/wiki/Q111805882)** ([WP](https://en.wikipedia.org/wiki/Aurèle_Amenda)) — Add a 'member of sports team' (P54) statement → Coventry City F.C. (Q19580); the player is in the current squad on Wikipedia.
 - **[Ben Wilson](https://www.wikidata.org/wiki/Q16000020)** ([WP](https://en.wikipedia.org/wiki/Ben_Wilson_(footballer,_born_1992))) (2019–) — Add a 'member of sports team' (P54) statement → Coventry City F.C. (Q19580); the player is in the current squad on Wikipedia.
 - **[Bobby Thomas](https://www.wikidata.org/wiki/Q97059250)** ([WP](https://en.wikipedia.org/wiki/Bobby_Thomas_(footballer))) (2023–) — Add a 'member of sports team' (P54) statement → Coventry City F.C. (Q19580); the player is in the current squad on Wikipedia.
 - **[Brandon Thomas-Asante](https://www.wikidata.org/wiki/Q26251815)** ([WP](https://en.wikipedia.org/wiki/Brandon_Thomas-Asante)) (2024–) — Add a 'member of sports team' (P54) statement → Coventry City F.C. (Q19580); the player is in the current squad on Wikipedia.
-- **[Caleb Yirenkyi](https://www.wikidata.org/wiki/Q130337999)** ([WP](https://en.wikipedia.org/wiki/Caleb_Yirenkyi)) (2026–) — Add a 'member of sports team' (P54) statement → Coventry City F.C. (Q19580); the player is in the current squad on Wikipedia.
 - **[Carl Rushworth](https://www.wikidata.org/wiki/Q107985580)** ([WP](https://en.wikipedia.org/wiki/Carl_Rushworth)) (2026–) — Add a 'member of sports team' (P54) statement → Coventry City F.C. (Q19580); the player is in the current squad on Wikipedia.
 - **[Dan Bentley](https://www.wikidata.org/wiki/Q5216541)** ([WP](https://en.wikipedia.org/wiki/Dan_Bentley_(footballer))) (2026–) — Add a 'member of sports team' (P54) statement → Coventry City F.C. (Q19580); the player is in the current squad on Wikipedia.
 - **[Ellis Simms](https://www.wikidata.org/wiki/Q105062238)** ([WP](https://en.wikipedia.org/wiki/Ellis_Simms)) (2023–) — Add a 'member of sports team' (P54) statement → Coventry City F.C. (Q19580); the player is in the current squad on Wikipedia.
@@ -164,8 +163,9 @@
 </details>
 
 <details open>
-<summary><strong>Current member, but the membership has no start date (1)</strong></summary>
+<summary><strong>Current member, but the membership has no start date (2)</strong></summary>
 
+- **[Caleb Yirenkyi](https://www.wikidata.org/wiki/Q130337999)** ([WP](https://en.wikipedia.org/wiki/Caleb_Yirenkyi)) (2026–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
 - **[Josh Eccles](https://www.wikidata.org/wiki/Q58754102)** ([WP](https://en.wikipedia.org/wiki/Josh_Eccles)) (2018–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
 
 </details>

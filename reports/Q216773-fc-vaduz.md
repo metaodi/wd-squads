@@ -3,13 +3,14 @@
 - Wikidata item: [Q216773](https://www.wikidata.org/wiki/Q216773)
 - Wikipedia article: [FC Vaduz](https://de.wikipedia.org/wiki/FC_Vaduz)
 - Players in Wikipedia squad: 28
-- Current members on Wikidata: 37
-- Suggested edits: 63
+- Current members on Wikidata: 38
+- Suggested edits: 64
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (36)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (37)</strong></summary>
 
 - **[Ali Messaoud](https://www.wikidata.org/wiki/Q2231370)** ([WP](https://de.wikipedia.org/wiki/Ali_Messaoud)) (2015–2017) — Add an end date (P582) to the membership → FC Vaduz (Q216773); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Allen Njie](https://www.wikidata.org/wiki/Q56678364)** ([WP](https://de.wikipedia.org/wiki/Allen_Njie)) (2024) — Add an end date (P582) to the membership → FC Vaduz (Q216773); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Axel Borgmann](https://www.wikidata.org/wiki/Q20080331)** ([WP](https://de.wikipedia.org/wiki/Axel_Borgmann)) (2015–2018) — Add an end date (P582) to the membership → FC Vaduz (Q216773); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Cédric Chevalley](https://www.wikidata.org/wiki/Q54869393)** ([WP](https://de.wikipedia.org/wiki/C%C3%A9dric_Chevalley)) (2018–2019) — Add an end date (P582) to the membership → FC Vaduz (Q216773); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Daniel Kaufmann](https://www.wikidata.org/wiki/Q3543806)** ([WP](https://de.wikipedia.org/wiki/Daniel_Kaufmann)) (2012–2018) — Add an end date (P582) to the membership → FC Vaduz (Q216773); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

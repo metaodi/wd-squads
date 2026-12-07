@@ -3,8 +3,8 @@
 - Wikidata item: [Q41420](https://www.wikidata.org/wiki/Q41420)
 - Wikipedia article: [Borussia Dortmund](https://de.wikipedia.org/wiki/Borussia_Dortmund)
 - Players in Wikipedia squad: 29
-- Current members on Wikidata: 76
-- Suggested edits: 75
+- Current members on Wikidata: 75
+- Suggested edits: 74
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (1)</strong></summary>
@@ -33,7 +33,7 @@
 </details>
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (61)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (60)</strong></summary>
 
 - **[Alfred Kohlhäufl](https://www.wikidata.org/wiki/Q2645311)** ([WP](https://de.wikipedia.org/wiki/Alfred_Kohlh%C3%A4ufl)) — Add an end date (P582) to the membership → Borussia Dortmund (Q41420); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alfred Mikuda](https://www.wikidata.org/wiki/Q61663379)** ([WP](https://de.wikipedia.org/wiki/Alfred_Mikuda)) — Add an end date (P582) to the membership → Borussia Dortmund (Q41420); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -77,7 +77,6 @@
 - **[Marco Löring](https://www.wikidata.org/wiki/Q1893824)** ([WP](https://de.wikipedia.org/wiki/Marco_L%C3%B6ring)) (2001–2002) — Add an end date (P582) to the membership → Borussia Dortmund (Q41420); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Max Michallek](https://www.wikidata.org/wiki/Q1913052)** ([WP](https://de.wikipedia.org/wiki/Max_Michallek)) — Add an end date (P582) to the membership → Borussia Dortmund (Q41420); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Mehmet Ali Şirin](https://www.wikidata.org/wiki/Q6102671)** — Add an end date (P582) to the membership → Borussia Dortmund (Q41420); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Ousmane Diomande](https://www.wikidata.org/wiki/Q116753805)** ([WP](https://de.wikipedia.org/wiki/Ousmane_Diomand%C3%A9)) — Add an end date (P582) to the membership → Borussia Dortmund (Q41420); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Pascal Stenzel](https://www.wikidata.org/wiki/Q17518494)** ([WP](https://de.wikipedia.org/wiki/Pascal_Stenzel)) (2015) — Add an end date (P582) to the membership → Borussia Dortmund (Q41420); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Q106948344](https://www.wikidata.org/wiki/Q106948344)** ([WP](https://de.wikipedia.org/wiki/Marcel_Lotka)) (2022–2025) — Add an end date (P582) to the membership → Borussia Dortmund (Q41420); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Reinhold Mathes](https://www.wikidata.org/wiki/Q1257229)** ([WP](https://de.wikipedia.org/wiki/Reinhold_Mathes)) — Add an end date (P582) to the membership → Borussia Dortmund (Q41420); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

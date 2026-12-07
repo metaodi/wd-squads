@@ -3,8 +3,8 @@
 - Wikidata item: [Q19490](https://www.wikidata.org/wiki/Q19490)
 - Wikipedia article: [Nottingham Forest F.C.](https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.)
 - Players in Wikipedia squad: 57
-- Current members on Wikidata: 209
-- Suggested edits: 235
+- Current members on Wikidata: 211
+- Suggested edits: 233
 
 <details open>
 <summary><strong>Recorded as a current member, but no longer in the squad (193)</strong></summary>
@@ -206,7 +206,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (23)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (21)</strong></summary>
 
 - **[Cuiabano](https://www.wikidata.org/wiki/Q118592236)** ([WP](https://en.wikipedia.org/wiki/Cuiabano)) (2025–) — Add a 'member of sports team' (P54) statement → Nottingham Forest F.C. (Q19490); the player is in the current squad on Wikipedia.
 - **[Dilane Bakwa](https://www.wikidata.org/wiki/Q99672568)** ([WP](https://en.wikipedia.org/wiki/Dilane_Bakwa)) (2025–) — Add a 'member of sports team' (P54) statement → Nottingham Forest F.C. (Q19490); the player is in the current squad on Wikipedia.
@@ -214,7 +214,6 @@
 - **[Eric da Silva Moreira](https://www.wikidata.org/wiki/Q118611497)** ([WP](https://en.wikipedia.org/wiki/Eric_da_Silva_Moreira)) (2024–) — Add a 'member of sports team' (P54) statement → Nottingham Forest F.C. (Q19490); the player is in the current squad on Wikipedia.
 - **[Grady McDonnell](https://www.wikidata.org/wiki/Q124429026)** ([WP](https://en.wikipedia.org/wiki/Grady_McDonnell)) (2026–) — Add a 'member of sports team' (P54) statement → Nottingham Forest F.C. (Q19490); the player is in the current squad on Wikipedia.
 - **[Ibrahim Sangaré](https://www.wikidata.org/wiki/Q27832634)** ([WP](https://en.wikipedia.org/wiki/Ibrahim_Sangaré_(Ivorian_footballer))) (2023–) — Add a 'member of sports team' (P54) statement → Nottingham Forest F.C. (Q19490); the player is in the current squad on Wikipedia.
-- **[Jair Cunha](https://www.wikidata.org/wiki/Q123383036)** ([WP](https://en.wikipedia.org/wiki/Jair_Cunha)) (2025–) — Add a 'member of sports team' (P54) statement → Nottingham Forest F.C. (Q19490); the player is in the current squad on Wikipedia.
 - **[James McAtee](https://www.wikidata.org/wiki/Q108653498)** ([WP](https://en.wikipedia.org/wiki/James_McAtee)) (2025–) — Add a 'member of sports team' (P54) statement → Nottingham Forest F.C. (Q19490); the player is in the current squad on Wikipedia.
 - **[Jimmy Sinclair](https://www.wikidata.org/wiki/Q137092093)** ([WP](https://en.wikipedia.org/wiki/Jimmy_Sinclair_(footballer,_born_2006))) (2025–) — Add a 'member of sports team' (P54) statement → Nottingham Forest F.C. (Q19490); the player is in the current squad on Wikipedia.
 - **[John Victor](https://www.wikidata.org/wiki/Q66685965)** ([WP](https://en.wikipedia.org/wiki/John_Victor_(Brazilian_footballer))) — Add a 'member of sports team' (P54) statement → Nottingham Forest F.C. (Q19490); the player is in the current squad on Wikipedia.
@@ -227,7 +226,6 @@
 - **[Murillo](https://www.wikidata.org/wiki/Q118220069)** ([WP](https://en.wikipedia.org/wiki/Murillo_(footballer))) (2023–) — Add a 'member of sports team' (P54) statement → Nottingham Forest F.C. (Q19490); the player is in the current squad on Wikipedia.
 - **[Nicolás Domínguez](https://www.wikidata.org/wiki/Q29419531)** ([WP](https://en.wikipedia.org/wiki/Nicolás_Domínguez)) (2023–) — Add a 'member of sports team' (P54) statement → Nottingham Forest F.C. (Q19490); the player is in the current squad on Wikipedia.
 - **[Nicolò Savona](https://www.wikidata.org/wiki/Q115751484)** ([WP](https://en.wikipedia.org/wiki/Nicolò_Savona)) (2025–) — Add a 'member of sports team' (P54) statement → Nottingham Forest F.C. (Q19490); the player is in the current squad on Wikipedia.
-- **[Ousmane Diomande](https://www.wikidata.org/wiki/Q116753805)** ([WP](https://en.wikipedia.org/wiki/Ousmane_Diomande)) (2026–) — Add a 'member of sports team' (P54) statement → Nottingham Forest F.C. (Q19490); the player is in the current squad on Wikipedia.
 - **[Ryan Yates](https://www.wikidata.org/wiki/Q28794002)** ([WP](https://en.wikipedia.org/wiki/Ryan_Yates)) (2016–) — Add a 'member of sports team' (P54) statement → Nottingham Forest F.C. (Q19490); the player is in the current squad on Wikipedia.
 - **[Steven Benda](https://www.wikidata.org/wiki/Q70276774)** ([WP](https://en.wikipedia.org/wiki/Steven_Benda)) (2026–) — Add a 'member of sports team' (P54) statement → Nottingham Forest F.C. (Q19490); the player is in the current squad on Wikipedia.
 - **[Zach Abbott](https://www.wikidata.org/wiki/Q113586764)** ([WP](https://en.wikipedia.org/wiki/Zach_Abbott)) (2022–) — Add a 'member of sports team' (P54) statement → Nottingham Forest F.C. (Q19490); the player is in the current squad on Wikipedia.

@@ -2,9 +2,9 @@
 
 - Wikidata item: [Q18656](https://www.wikidata.org/wiki/Q18656)
 - Wikipedia article: [Manchester United F.C.](https://en.wikipedia.org/wiki/Manchester_United_F.C.)
-- Players in Wikipedia squad: 36
+- Players in Wikipedia squad: 37
 - Current members on Wikidata: 401
-- Suggested edits: 393
+- Suggested edits: 394
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (4)</strong></summary>
@@ -176,8 +176,8 @@
 - **[Jack Barber](https://www.wikidata.org/wiki/Q6111148)** ([WP](https://en.wikipedia.org/wiki/Jack_Barber)) (1923) — Add an end date (P582) to the membership → Manchester United F.C. (Q18656); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Jack Cape](https://www.wikidata.org/wiki/Q6111563)** ([WP](https://en.wikipedia.org/wiki/Jack_Cape)) (1934–1937) — Add an end date (P582) to the membership → Manchester United F.C. (Q18656); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Jack Grundy](https://www.wikidata.org/wiki/Q6112833)** ([WP](https://en.wikipedia.org/wiki/Jack_Grundy_(footballer))) — Add an end date (P582) to the membership → Manchester United F.C. (Q18656); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Jack Hall](https://www.wikidata.org/wiki/Q6112882)** ([WP](https://en.wikipedia.org/wiki/Jack_Hall_(footballer,_born_1912))) — Add an end date (P582) to the membership → Manchester United F.C. (Q18656); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Jack Hall](https://www.wikidata.org/wiki/Q6112884)** ([WP](https://en.wikipedia.org/wiki/Jack_Hall_(footballer,_born_1905))) — Add an end date (P582) to the membership → Manchester United F.C. (Q18656); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Jack Hall](https://www.wikidata.org/wiki/Q6112882)** ([WP](https://en.wikipedia.org/wiki/Jack_Hall_(footballer,_born_1912))) — Add an end date (P582) to the membership → Manchester United F.C. (Q18656); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Jack McDonald](https://www.wikidata.org/wiki/Q6113974)** ([WP](https://en.wikipedia.org/wiki/Jack_McDonald_(English_footballer))) — Add an end date (P582) to the membership → Manchester United F.C. (Q18656); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Jack Quinn](https://www.wikidata.org/wiki/Q6114699)** ([WP](https://en.wikipedia.org/wiki/Jack_Quin)) (1908–1910) — Add an end date (P582) to the membership → Manchester United F.C. (Q18656); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Jack Robson](https://www.wikidata.org/wiki/Q1677196)** ([WP](https://en.wikipedia.org/wiki/Jack_Robson_(football_manager))) — Add an end date (P582) to the membership → Manchester United F.C. (Q18656); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -402,10 +402,11 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (10)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (11)</strong></summary>
 
 - **[Andrey Santos](https://www.wikidata.org/wiki/Q106171073)** ([WP](https://en.wikipedia.org/wiki/Andrey_Santos)) (2026–) — Add a 'member of sports team' (P54) statement → Manchester United F.C. (Q18656); the player is in the current squad on Wikipedia.
 - **[Bendito Mantato](https://www.wikidata.org/wiki/Q131385100)** ([WP](https://en.wikipedia.org/wiki/Bendito_Mantato)) (2025–) — Add a 'member of sports team' (P54) statement → Manchester United F.C. (Q18656); the player is in the current squad on Wikipedia.
+- **[Dan Armer](https://www.wikidata.org/wiki/Q142063304)** ([WP](https://en.wikipedia.org/wiki/Dan_Armer)) (2026–) — Add a 'member of sports team' (P54) statement → Manchester United F.C. (Q18656); the player is in the current squad on Wikipedia.
 - **[Dan Gore](https://www.wikidata.org/wiki/Q122835167)** ([WP](https://en.wikipedia.org/wiki/Dan_Gore)) (2023–) — Add a 'member of sports team' (P54) statement → Manchester United F.C. (Q18656); the player is in the current squad on Wikipedia.
 - **[Dermot Mee](https://www.wikidata.org/wiki/Q134080600)** ([WP](https://en.wikipedia.org/wiki/Dermot_Mee)) (2021–) — Add a 'member of sports team' (P54) statement → Manchester United F.C. (Q18656); the player is in the current squad on Wikipedia.
 - **[Ethan Wheatley](https://www.wikidata.org/wiki/Q125585047)** ([WP](https://en.wikipedia.org/wiki/Ethan_Wheatley)) (2024–) — Add a 'member of sports team' (P54) statement → Manchester United F.C. (Q18656); the player is in the current squad on Wikipedia.

@@ -3,11 +3,11 @@
 - Wikidata item: [Q9617](https://www.wikidata.org/wiki/Q9617)
 - Wikipedia article: [Arsenal F.C.](https://en.wikipedia.org/wiki/Arsenal_F.C.)
 - Players in Wikipedia squad: 36
-- Current members on Wikidata: 178
-- Suggested edits: 165
+- Current members on Wikidata: 177
+- Suggested edits: 164
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (153)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (152)</strong></summary>
 
 - **[Afaf Al-Sadiq](https://www.wikidata.org/wiki/Q47092717)** — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alan Morton](https://www.wikidata.org/wiki/Q4707382)** ([WP](https://en.wikipedia.org/wiki/Alan_Morton_(footballer,_born_1942))) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -120,7 +120,6 @@
 - **[Niran Adesanya](https://www.wikidata.org/wiki/Q108197412)** — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Noel Kelly](https://www.wikidata.org/wiki/Q7047039)** ([WP](https://en.wikipedia.org/wiki/Noel_Kelly_(footballer))) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Norman Sidey](https://www.wikidata.org/wiki/Q58305027)** ([WP](https://en.wikipedia.org/wiki/Norman_Sidey)) (1932–1938) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Nura Shehu Jos](https://www.wikidata.org/wiki/Q114795632)** — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Olufunke Aina](https://www.wikidata.org/wiki/Q125217821)** — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Oyeniyi Patrick oladepo](https://www.wikidata.org/wiki/Q125109277)** — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Paige Bailey-Gayle](https://www.wikidata.org/wiki/Q58885842)** ([WP](https://en.wikipedia.org/wiki/Paige_Bailey-Gayle)) — Add an end date (P582) to the membership → Arsenal F.C. (Q9617); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

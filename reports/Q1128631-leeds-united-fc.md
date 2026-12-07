@@ -3,8 +3,8 @@
 - Wikidata item: [Q1128631](https://www.wikidata.org/wiki/Q1128631)
 - Wikipedia article: [Leeds United F.C.](https://en.wikipedia.org/wiki/Leeds_United_F.C.)
 - Players in Wikipedia squad: 31
-- Current members on Wikidata: 181
-- Suggested edits: 186
+- Current members on Wikidata: 182
+- Suggested edits: 185
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (1)</strong></summary>
@@ -187,7 +187,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (16)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (15)</strong></summary>
 
 - **[Brenden Aaronson](https://www.wikidata.org/wiki/Q33129609)** ([WP](https://en.wikipedia.org/wiki/Brenden_Aaronson)) (2022–) — Add a 'member of sports team' (P54) statement → Leeds United F.C. (Q1128631); the player is in the current squad on Wikipedia.
 - **[Gabriel Gudmundsson](https://www.wikidata.org/wiki/Q29318963)** ([WP](https://en.wikipedia.org/wiki/Gabriel_Gudmundsson)) (2025–) — Add a 'member of sports team' (P54) statement → Leeds United F.C. (Q1128631); the player is in the current squad on Wikipedia.
@@ -196,7 +196,6 @@
 - **[Jayden Bogle](https://www.wikidata.org/wiki/Q56223640)** ([WP](https://en.wikipedia.org/wiki/Jayden_Bogle)) (2024–) — Add a 'member of sports team' (P54) statement → Leeds United F.C. (Q1128631); the player is in the current squad on Wikipedia.
 - **[Jayden Lienou](https://www.wikidata.org/wiki/Q140047230)** ([WP](https://en.wikipedia.org/wiki/Jayden_Lienou)) (2026–) — Add a 'member of sports team' (P54) statement → Leeds United F.C. (Q1128631); the player is in the current squad on Wikipedia.
 - **[Joël Piroe](https://www.wikidata.org/wiki/Q28532244)** ([WP](https://en.wikipedia.org/wiki/Joël_Piroe)) (2023–) — Add a 'member of sports team' (P54) statement → Leeds United F.C. (Q1128631); the player is in the current squad on Wikipedia.
-- **[Lucas Perri](https://www.wikidata.org/wiki/Q23893097)** ([WP](https://en.wikipedia.org/wiki/Lucas_Perri)) (2025–) — Add a 'member of sports team' (P54) statement → Leeds United F.C. (Q1128631); the player is in the current squad on Wikipedia.
 - **[Lukas Nmecha](https://www.wikidata.org/wiki/Q39082413)** ([WP](https://en.wikipedia.org/wiki/Lukas_Nmecha)) — Add a 'member of sports team' (P54) statement → Leeds United F.C. (Q1128631); the player is in the current squad on Wikipedia.
 - **[Melvin Bard](https://www.wikidata.org/wiki/Q55865078)** ([WP](https://en.wikipedia.org/wiki/Melvin_Bard)) (2026–) — Add a 'member of sports team' (P54) statement → Leeds United F.C. (Q1128631); the player is in the current squad on Wikipedia.
 - **[Michael Zetterer](https://www.wikidata.org/wiki/Q17124764)** ([WP](https://en.wikipedia.org/wiki/Michael_Zetterer)) (2026–) — Add a 'member of sports team' (P54) statement → Leeds United F.C. (Q1128631); the player is in the current squad on Wikipedia.

@@ -86,10 +86,11 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (22)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (23)</strong></summary>
 
 - **[Anthony Jung](https://www.wikidata.org/wiki/Q573461)** ([WP](https://de.wikipedia.org/wiki/Anthony_Jung)) (2025–) — Add a 'member of sports team' (P54) statement → SC Freiburg (Q106394); the player is in the current squad on Wikipedia.
 - **[Berkay Yılmaz](https://www.wikidata.org/wiki/Q123510066)** ([WP](https://de.wikipedia.org/wiki/Berkay_Yılmaz)) (2024–) — Add a 'member of sports team' (P54) statement → SC Freiburg (Q106394); the player is in the current squad on Wikipedia.
+- **[Billal Mohamed](https://www.wikidata.org/wiki/Q142394043)** — Add a 'member of sports team' (P54) statement → SC Freiburg (Q106394); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Bruno Ogbus](https://www.wikidata.org/wiki/Q123505973)** ([WP](https://de.wikipedia.org/wiki/Bruno_Ogbus)) (2024–) — Add a 'member of sports team' (P54) statement → SC Freiburg (Q106394); the player is in the current squad on Wikipedia.
 - **[Cyriaque Irié](https://www.wikidata.org/wiki/Q133808438)** ([WP](https://de.wikipedia.org/wiki/Cyriaque_Irié)) (2025–) — Add a 'member of sports team' (P54) statement → SC Freiburg (Q106394); the player is in the current squad on Wikipedia.
 - **[Derry Scherhant](https://www.wikidata.org/wiki/Q113532157)** ([WP](https://de.wikipedia.org/wiki/Derry_Scherhant)) (2025–) — Add a 'member of sports team' (P54) statement → SC Freiburg (Q106394); the player is in the current squad on Wikipedia.
@@ -121,9 +122,8 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no Wikidata item could be found (23)</strong></summary>
+<summary><strong>In current squad, but no Wikidata item could be found (22)</strong></summary>
 
-- **Billal Mohamed** — 'Billal Mohamed' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Bismark Adomah** — 'Bismark Adomah' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Chrisdy Dianzenza** — 'Chrisdy Dianzenza' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Elias Klaus** — 'Elias Klaus' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
