@@ -3,11 +3,11 @@
 - Wikidata item: [Q18739](https://www.wikidata.org/wiki/Q18739)
 - Wikipedia article: [Sunderland A.F.C.](https://en.wikipedia.org/wiki/Sunderland_A.F.C.)
 - Players in Wikipedia squad: 33
-- Current members on Wikidata: 153
-- Suggested edits: 169
+- Current members on Wikidata: 154
+- Suggested edits: 170
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (144)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (145)</strong></summary>
 
 - **[Abby Holmes](https://www.wikidata.org/wiki/Q41435153)** — Add an end date (P582) to the membership → Sunderland A.F.C. (Q18739); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Adam Matthews](https://www.wikidata.org/wiki/Q350383)** ([WP](https://en.wikipedia.org/wiki/Adam_Matthews)) (2015–2019) — Add an end date (P582) to the membership → Sunderland A.F.C. (Q18739); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -119,6 +119,7 @@
 - **[Norman Wood](https://www.wikidata.org/wiki/Q50365755)** ([WP](https://en.wikipedia.org/wiki/Norman_Wood_(footballer,_born_1932))) (1954–1955) — Add an end date (P582) to the membership → Sunderland A.F.C. (Q18739); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Paddy McNair](https://www.wikidata.org/wiki/Q18142105)** ([WP](https://en.wikipedia.org/wiki/Paddy_McNair)) (2016–2018) — Add an end date (P582) to the membership → Sunderland A.F.C. (Q18739); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Peter Kelly](https://www.wikidata.org/wiki/Q49001756)** — Add an end date (P582) to the membership → Sunderland A.F.C. (Q18739); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Q141915569](https://www.wikidata.org/wiki/Q141915569)** ([WP](https://en.wikipedia.org/wiki/Tom_Proctor_(footballer))) (2026–) — Add an end date (P582) to the membership → Sunderland A.F.C. (Q18739); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Ralph Rodgerson](https://www.wikidata.org/wiki/Q50365715)** ([WP](https://en.wikipedia.org/wiki/Ralph_Rodgerson_(footballer,_born_1913))) (1935–1942) — Add an end date (P582) to the membership → Sunderland A.F.C. (Q18739); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Reece James](https://www.wikidata.org/wiki/Q16235475)** ([WP](https://en.wikipedia.org/wiki/Reece_James_(footballer,_born_1993))) (2018–2019) — Add an end date (P582) to the membership → Sunderland A.F.C. (Q18739); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Richard Key](https://www.wikidata.org/wiki/Q18737026)** ([WP](https://en.wikipedia.org/wiki/Richard_Key)) (1984–1985) — Add an end date (P582) to the membership → Sunderland A.F.C. (Q18739); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

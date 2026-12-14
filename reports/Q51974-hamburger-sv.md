@@ -2,9 +2,9 @@
 
 - Wikidata item: [Q51974](https://www.wikidata.org/wiki/Q51974)
 - Wikipedia article: [Hamburger SV](https://de.wikipedia.org/wiki/Hamburger_SV)
-- Players in Wikipedia squad: 30
+- Players in Wikipedia squad: 31
 - Current members on Wikidata: 166
-- Suggested edits: 176
+- Suggested edits: 177
 
 <details open>
 <summary><strong>Recorded as a current member, but no longer in the squad (155)</strong></summary>
@@ -200,8 +200,9 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no Wikidata item could be found (1)</strong></summary>
+<summary><strong>In current squad, but no Wikidata item could be found (2)</strong></summary>
 
 - **()** — '()' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Jannes von Diczelski** — 'Jannes von Diczelski' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 
 </details>

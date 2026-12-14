@@ -166,7 +166,7 @@
 <details open>
 <summary><strong>Current member, but the membership has no start date (1)</strong></summary>
 
-- **[Estêvão](https://www.wikidata.org/wiki/Q115332579)** ([WP](https://en.wikipedia.org/wiki/Estêvão_Willian)) (2025–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
+- **[Estêvão](https://www.wikidata.org/wiki/Q115332579)** ([WP](https://en.wikipedia.org/wiki/Estêvão_(footballer,_born_2007))) (2025–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
 
 </details>
 

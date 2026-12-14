@@ -2,9 +2,9 @@
 
 - Wikidata item: [Q18716](https://www.wikidata.org/wiki/Q18716)
 - Wikipedia article: [Newcastle United F.C.](https://en.wikipedia.org/wiki/Newcastle_United_F.C.)
-- Players in Wikipedia squad: 41
+- Players in Wikipedia squad: 42
 - Current members on Wikidata: 136
-- Suggested edits: 118
+- Suggested edits: 119
 
 <details open>
 <summary><strong>Recorded as a current member, but no longer in the squad (106)</strong></summary>
@@ -139,8 +139,9 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no Wikidata item could be found (4)</strong></summary>
+<summary><strong>In current squad, but no Wikidata item could be found (5)</strong></summary>
 
+- **Afner Cá** — 'Afner Cá' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Aidan Harris** — 'Aidan Harris' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Kyran Thompson** — 'Kyran Thompson' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Mason Miley** — 'Mason Miley' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.

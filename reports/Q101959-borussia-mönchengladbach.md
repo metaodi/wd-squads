@@ -3,7 +3,7 @@
 - Wikidata item: [Q101959](https://www.wikidata.org/wiki/Q101959)
 - Wikipedia article: [Borussia Mönchengladbach](https://de.wikipedia.org/wiki/Borussia_Mönchengladbach)
 - Players in Wikipedia squad: 31
-- Current members on Wikidata: 78
+- Current members on Wikidata: 79
 - Suggested edits: 90
 
 <details open>
@@ -31,7 +31,7 @@
 - **[Gert Engels](https://www.wikidata.org/wiki/Q329140)** ([WP](https://de.wikipedia.org/wiki/Gert_Engels)) (1975–1978) — Add an end date (P582) to the membership → Borussia Mönchengladbach (Q101959); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Gianluca Rizzo](https://www.wikidata.org/wiki/Q26212052)** — Add an end date (P582) to the membership → Borussia Mönchengladbach (Q101959); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Haris Tabaković](https://www.wikidata.org/wiki/Q15257381)** ([WP](https://de.wikipedia.org/wiki/Haris_Tabakovi%C4%87)) (2025–2026) — Add an end date (P582) to the membership → Borussia Mönchengladbach (Q101959); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Heiko Nickel](https://www.wikidata.org/wiki/Q1594689)** ([WP](https://de.wikipedia.org/wiki/Heiko_Nickel)) — Add an end date (P582) to the membership → Borussia Mönchengladbach (Q101959); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Heiko Nickel](https://www.wikidata.org/wiki/Q1594689)** — Add an end date (P582) to the membership → Borussia Mönchengladbach (Q101959); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Heiner Backhaus](https://www.wikidata.org/wiki/Q107471)** ([WP](https://de.wikipedia.org/wiki/Heiner_Backhaus)) (2004) — Add an end date (P582) to the membership → Borussia Mönchengladbach (Q101959); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Heinz Aben](https://www.wikidata.org/wiki/Q27635818)** ([WP](https://de.wikipedia.org/wiki/Heinz_Aben)) — Add an end date (P582) to the membership → Borussia Mönchengladbach (Q101959); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Heinz Koch](https://www.wikidata.org/wiki/Q1588131)** ([WP](https://de.wikipedia.org/wiki/Heinz_Koch_(Fu%C3%9Fballspieler))) — Add an end date (P582) to the membership → Borussia Mönchengladbach (Q101959); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -81,7 +81,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (21)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (20)</strong></summary>
 
 - **[Daiki Hashioka](https://www.wikidata.org/wiki/Q39117170)** ([WP](https://de.wikipedia.org/wiki/Daiki_Hashioka)) (2026–) — Add a 'member of sports team' (P54) statement → Borussia Mönchengladbach (Q101959); the player is in the current squad on Wikipedia.
 - **[Daniel Batz](https://www.wikidata.org/wiki/Q1160026)** ([WP](https://de.wikipedia.org/wiki/Daniel_Batz)) (2026–) — Add a 'member of sports team' (P54) statement → Borussia Mönchengladbach (Q101959); the player is in the current squad on Wikipedia.
@@ -103,13 +103,13 @@
 - **[Robin Hack](https://www.wikidata.org/wiki/Q41487752)** ([WP](https://de.wikipedia.org/wiki/Robin_Hack)) (2023–) — Add a 'member of sports team' (P54) statement → Borussia Mönchengladbach (Q101959); the player is in the current squad on Wikipedia.
 - **[Shūto Machino](https://www.wikidata.org/wiki/Q47582288)** ([WP](https://de.wikipedia.org/wiki/Shūto_Machino)) (2025–) — Add a 'member of sports team' (P54) statement → Borussia Mönchengladbach (Q101959); the player is in the current squad on Wikipedia.
 - **[Wael Mohya](https://www.wikidata.org/wiki/Q135879349)** ([WP](https://de.wikipedia.org/wiki/Wael_Mohya)) (2025–) — Add a 'member of sports team' (P54) statement → Borussia Mönchengladbach (Q101959); the player is in the current squad on Wikipedia.
-- **[Zento Uno](https://www.wikidata.org/wiki/Q110403334)** ([WP](https://de.wikipedia.org/wiki/Zento_Uno)) (2026–) — Add a 'member of sports team' (P54) statement → Borussia Mönchengladbach (Q101959); the player is in the current squad on Wikipedia.
 
 </details>
 
 <details open>
-<summary><strong>Current member, but the membership has no start date (1)</strong></summary>
+<summary><strong>Current member, but the membership has no start date (2)</strong></summary>
 
 - **[Moritz Nicolas](https://www.wikidata.org/wiki/Q57398922)** ([WP](https://de.wikipedia.org/wiki/Moritz_Nicolas)) (2017–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
+- **[Zento Uno](https://www.wikidata.org/wiki/Q110403334)** ([WP](https://de.wikipedia.org/wiki/Zento_Uno)) (2026–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
 
 </details>

@@ -2,9 +2,9 @@
 
 - Wikidata item: [Q41420](https://www.wikidata.org/wiki/Q41420)
 - Wikipedia article: [Borussia Dortmund](https://de.wikipedia.org/wiki/Borussia_Dortmund)
-- Players in Wikipedia squad: 29
+- Players in Wikipedia squad: 30
 - Current members on Wikidata: 75
-- Suggested edits: 74
+- Suggested edits: 75
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (1)</strong></summary>
@@ -14,12 +14,13 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (13)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (14)</strong></summary>
 
 - **[Alexander Meyer](https://www.wikidata.org/wiki/Q66005227)** ([WP](https://de.wikipedia.org/wiki/Alexander_Meyer_(Fußballspieler,_1991))) (2022–) — Add a 'member of sports team' (P54) statement → Borussia Dortmund (Q41420); the player is in the current squad on Wikipedia.
 - **[Enzo dos Santos](https://www.wikidata.org/wiki/Q134722733)** ([WP](https://de.wikipedia.org/wiki/Enzo_dos_Santos)) (2026–) — Add a 'member of sports team' (P54) statement → Borussia Dortmund (Q41420); the player is in the current squad on Wikipedia.
 - **[Felix Nmecha](https://www.wikidata.org/wiki/Q60889488)** ([WP](https://de.wikipedia.org/wiki/Felix_Nmecha)) (2023–) — Add a 'member of sports team' (P54) statement → Borussia Dortmund (Q41420); the player is in the current squad on Wikipedia.
 - **[Filippo Mane](https://www.wikidata.org/wiki/Q124694195)** ([WP](https://de.wikipedia.org/wiki/Filippo_Mane)) (2024–) — Add a 'member of sports team' (P54) statement → Borussia Dortmund (Q41420); the player is in the current squad on Wikipedia.
+- **[Jan-Luca Riedl](https://www.wikidata.org/wiki/Q142440285)** ([WP](https://de.wikipedia.org/wiki/Jan-Luca_Riedl)) (2026–) — Add a 'member of sports team' (P54) statement → Borussia Dortmund (Q41420); the player is in the current squad on Wikipedia.
 - **[Joane Gadou](https://www.wikidata.org/wiki/Q118441569)** ([WP](https://de.wikipedia.org/wiki/Joane_Gadou)) (2026–) — Add a 'member of sports team' (P54) statement → Borussia Dortmund (Q41420); the player is in the current squad on Wikipedia.
 - **[Justin Lerma](https://www.wikidata.org/wiki/Q125476516)** ([WP](https://de.wikipedia.org/wiki/Justin_Lerma)) (2026–) — Add a 'member of sports team' (P54) statement → Borussia Dortmund (Q41420); the player is in the current squad on Wikipedia.
 - **[Kauã Prates](https://www.wikidata.org/wiki/Q134086937)** ([WP](https://de.wikipedia.org/wiki/Kauã_Prates)) (2026–) — Add a 'member of sports team' (P54) statement → Borussia Dortmund (Q41420); the player is in the current squad on Wikipedia.
@@ -88,7 +89,7 @@
 - **[Semih Dağlar](https://www.wikidata.org/wiki/Q26303762)** ([WP](https://de.wikipedia.org/wiki/Semih_Da%C4%9Flar)) — Add an end date (P582) to the membership → Borussia Dortmund (Q41420); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Silas Ostrzinski](https://www.wikidata.org/wiki/Q114436146)** ([WP](https://de.wikipedia.org/wiki/Silas_Ostrzinski)) (2021–2026) — Add an end date (P582) to the membership → Borussia Dortmund (Q41420); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Stephan Ritz](https://www.wikidata.org/wiki/Q26669385)** ([WP](https://de.wikipedia.org/wiki/Stephan_Ritz)) (1989–1990) — Add an end date (P582) to the membership → Borussia Dortmund (Q41420); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Takato Yamamoto](https://www.wikidata.org/wiki/Q140289154)** ([WP](https://de.wikipedia.org/wiki/Takato_Yamamoto)) — Add an end date (P582) to the membership → Borussia Dortmund (Q41420); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Takato Yamamoto](https://www.wikidata.org/wiki/Q140289154)** ([WP](https://de.wikipedia.org/wiki/Takato_Yamamoto)) (2026–) — Add an end date (P582) to the membership → Borussia Dortmund (Q41420); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Tim Väyrynen](https://www.wikidata.org/wiki/Q3991380)** ([WP](https://de.wikipedia.org/wiki/Tim_V%C3%A4yrynen)) — Add an end date (P582) to the membership → Borussia Dortmund (Q41420); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Udo Lattek](https://www.wikidata.org/wiki/Q290870)** ([WP](https://de.wikipedia.org/wiki/Udo_Lattek)) — Add an end date (P582) to the membership → Borussia Dortmund (Q41420); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Uwe Michel](https://www.wikidata.org/wiki/Q32406506)** ([WP](https://de.wikipedia.org/wiki/Uwe_Michel)) (1984–1985) — Add an end date (P582) to the membership → Borussia Dortmund (Q41420); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

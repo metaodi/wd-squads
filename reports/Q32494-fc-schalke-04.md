@@ -3,7 +3,7 @@
 - Wikidata item: [Q32494](https://www.wikidata.org/wiki/Q32494)
 - Wikipedia article: [FC Schalke 04](https://de.wikipedia.org/wiki/FC_Schalke_04)
 - Players in Wikipedia squad: 27
-- Current members on Wikidata: 140
+- Current members on Wikidata: 141
 - Suggested edits: 155
 
 <details open>
@@ -15,7 +15,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (19)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (18)</strong></summary>
 
 - **[Adil Aouchiche](https://www.wikidata.org/wiki/Q63636233)** ([WP](https://de.wikipedia.org/wiki/Adil_Aouchiche)) (2026–) — Add a 'member of sports team' (P54) statement → FC Schalke 04 (Q32494); the player is in the current squad on Wikipedia.
 - **[Adrian Gantenbein](https://www.wikidata.org/wiki/Q113371053)** ([WP](https://de.wikipedia.org/wiki/Adrian_Gantenbein)) (2024–) — Add a 'member of sports team' (P54) statement → FC Schalke 04 (Q32494); the player is in the current squad on Wikipedia.
@@ -32,7 +32,6 @@
 - **[Mertcan Ayhan](https://www.wikidata.org/wiki/Q135563356)** ([WP](https://de.wikipedia.org/wiki/Mertcan_Ayhan)) (2025–) — Add a 'member of sports team' (P54) statement → FC Schalke 04 (Q32494); the player is in the current squad on Wikipedia.
 - **[Moussa Sylla](https://www.wikidata.org/wiki/Q52765781)** ([WP](https://de.wikipedia.org/wiki/Moussa_Sylla_(Fußballspieler,_1999))) (2024–) — Add a 'member of sports team' (P54) statement → FC Schalke 04 (Q32494); the player is in the current squad on Wikipedia.
 - **[Ron Schallenberg](https://www.wikidata.org/wiki/Q97344688)** ([WP](https://de.wikipedia.org/wiki/Ron_Schallenberg)) (2023–) — Add a 'member of sports team' (P54) statement → FC Schalke 04 (Q32494); the player is in the current squad on Wikipedia.
-- **[Satoshi Tanaka](https://www.wikidata.org/wiki/Q77670479)** ([WP](https://de.wikipedia.org/wiki/Satoshi_Tanaka_(Fußballspieler))) (2026–) — Add a 'member of sports team' (P54) statement → FC Schalke 04 (Q32494); the player is in the current squad on Wikipedia.
 - **[Soufiane El-Faouzi](https://www.wikidata.org/wiki/Q128523160)** ([WP](https://de.wikipedia.org/wiki/Soufiane_El-Faouzi)) (2025–) — Add a 'member of sports team' (P54) statement → FC Schalke 04 (Q32494); the player is in the current squad on Wikipedia.
 - **[Timo Becker](https://www.wikidata.org/wiki/Q77080530)** ([WP](https://de.wikipedia.org/wiki/Timo_Becker_(Fußballspieler,_1997))) (2025–) — Add a 'member of sports team' (P54) statement → FC Schalke 04 (Q32494); the player is in the current squad on Wikipedia.
 - **[Vitalie Becker](https://www.wikidata.org/wiki/Q135554272)** ([WP](https://de.wikipedia.org/wiki/Vitalie_Becker)) (2024–) — Add a 'member of sports team' (P54) statement → FC Schalke 04 (Q32494); the player is in the current squad on Wikipedia.
@@ -176,5 +175,12 @@
 - **[Willi Soya](https://www.wikidata.org/wiki/Q2577526)** ([WP](https://de.wikipedia.org/wiki/Willi_Soya)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Willy Gies](https://www.wikidata.org/wiki/Q1536665)** ([WP](https://de.wikipedia.org/wiki/Willy_Gies)) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Winfried Geier](https://www.wikidata.org/wiki/Q2584199)** ([WP](https://de.wikipedia.org/wiki/Winfried_Geier)) (1979–1984) — Add an end date (P582) to the membership → FC Schalke 04 (Q32494); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+
+</details>
+
+<details open>
+<summary><strong>Current member, but the membership has no start date (1)</strong></summary>
+
+- **[Satoshi Tanaka](https://www.wikidata.org/wiki/Q77670479)** ([WP](https://de.wikipedia.org/wiki/Satoshi_Tanaka_(Fußballspieler))) (2026–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
 
 </details>
