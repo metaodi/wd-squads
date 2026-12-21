@@ -1,8 +1,8 @@
 # wd-squads — suggested Wikidata edits
 
-Generated: 2026-12-14 06:35 UTC
+Generated: 2026-12-21 06:54 UTC
 
-**10089 suggested edits** across **61 teams**.
+**10088 suggested edits** across **61 teams**.
 
 ## Leagues
 
@@ -29,7 +29,7 @@ Generated: 2026-12-14 06:35 UTC
 | [RB Leipzig](https://www.wikidata.org/wiki/Q702455) | 29 | 94 | 97 | [details](Q702455-rb-leipzig.md) |
 | [Bayer 04 Leverkusen](https://www.wikidata.org/wiki/Q104761) | 29 | 91 | 93 | [details](Q104761-bayer-04-leverkusen.md) |
 | [Borussia Mönchengladbach](https://www.wikidata.org/wiki/Q101959) | 31 | 79 | 90 | [details](Q101959-borussia-mönchengladbach.md) |
-| [SC Paderborn 07](https://www.wikidata.org/wiki/Q160532) | 32 | 47 | 79 | [details](Q160532-sc-paderborn-07.md) |
+| [SC Paderborn 07](https://www.wikidata.org/wiki/Q160532) | 32 | 48 | 78 | [details](Q160532-sc-paderborn-07.md) |
 | [Borussia Dortmund](https://www.wikidata.org/wiki/Q41420) | 30 | 75 | 75 | [details](Q41420-borussia-dortmund.md) |
 | [SV Elversberg](https://www.wikidata.org/wiki/Q692691) | 27 | 41 | 64 | [details](Q692691-sv-elversberg.md) |
 | [FC Augsburg](https://www.wikidata.org/wiki/Q97905916) | 0 | 2 | 2 | [details](Q97905916-fc-augsburg.md) |
@@ -61,8 +61,8 @@ Generated: 2026-12-14 06:35 UTC
 | [Fulham F.C.](https://www.wikidata.org/wiki/Q18708) | 30 | 278 | 284 | [details](Q18708-fulham-fc.md) |
 | [Nottingham Forest F.C.](https://www.wikidata.org/wiki/Q19490) | 57 | 211 | 233 | [details](Q19490-nottingham-forest-fc.md) |
 | [Brentford F.C.](https://www.wikidata.org/wiki/Q19571) | 53 | 197 | 229 | [details](Q19571-brentford-fc.md) |
+| [Brighton & Hove Albion F.C.](https://www.wikidata.org/wiki/Q19453) | 43 | 197 | 205 | [details](Q19453-brighton-hove-albion-fc.md) |
 | [Manchester City F.C.](https://www.wikidata.org/wiki/Q50602) | 47 | 215 | 205 | [details](Q50602-manchester-city-fc.md) |
-| [Brighton & Hove Albion F.C.](https://www.wikidata.org/wiki/Q19453) | 42 | 197 | 204 | [details](Q19453-brighton-hove-albion-fc.md) |
 | [Leeds United F.C.](https://www.wikidata.org/wiki/Q1128631) | 31 | 182 | 185 | [details](Q1128631-leeds-united-fc.md) |
 | [Tottenham Hotspur F.C.](https://www.wikidata.org/wiki/Q18741) | 44 | 194 | 174 | [details](Q18741-tottenham-hotspur-fc.md) |
 | [Crystal Palace F.C.](https://www.wikidata.org/wiki/Q19467) | 34 | 172 | 173 | [details](Q19467-crystal-palace-fc.md) |
@@ -70,7 +70,7 @@ Generated: 2026-12-14 06:35 UTC
 | [Arsenal F.C.](https://www.wikidata.org/wiki/Q9617) | 36 | 177 | 164 | [details](Q9617-arsenal-fc.md) |
 | [Coventry City F.C.](https://www.wikidata.org/wiki/Q19580) | 51 | 121 | 160 | [details](Q19580-coventry-city-fc.md) |
 | [Chelsea F.C.](https://www.wikidata.org/wiki/Q9616) | 56 | 147 | 142 | [details](Q9616-chelsea-fc.md) |
-| [Hull City A.F.C.](https://www.wikidata.org/wiki/Q19477) | 68 | 95 | 141 | [details](Q19477-hull-city-afc.md) |
+| [Hull City A.F.C.](https://www.wikidata.org/wiki/Q19477) | 68 | 94 | 140 | [details](Q19477-hull-city-afc.md) |
 | [AFC Bournemouth](https://www.wikidata.org/wiki/Q19568) | 31 | 127 | 137 | [details](Q19568-afc-bournemouth.md) |
 | [Newcastle United F.C.](https://www.wikidata.org/wiki/Q18716) | 42 | 136 | 119 | [details](Q18716-newcastle-united-fc.md) |
 | [Ipswich Town F.C.](https://www.wikidata.org/wiki/Q9653) | 35 | 103 | 115 | [details](Q9653-ipswich-town-fc.md) |

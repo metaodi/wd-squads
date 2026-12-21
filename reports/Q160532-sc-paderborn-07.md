@@ -3,8 +3,8 @@
 - Wikidata item: [Q160532](https://www.wikidata.org/wiki/Q160532)
 - Wikipedia article: [SC Paderborn 07](https://de.wikipedia.org/wiki/SC_Paderborn_07)
 - Players in Wikipedia squad: 32
-- Current members on Wikidata: 47
-- Suggested edits: 79
+- Current members on Wikidata: 48
+- Suggested edits: 78
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (3)</strong></summary>
@@ -16,7 +16,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (29)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (28)</strong></summary>
 
 - **[Albert Millgramm](https://www.wikidata.org/wiki/Q140685654)** ([WP](https://en.wikipedia.org/wiki/Albert_Millgramm)) — Add a 'member of sports team' (P54) statement → SC Paderborn 07 (Q160532); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Clemens Lippmann](https://www.wikidata.org/wiki/Q140855112)** ([WP](https://de.wikipedia.org/wiki/Clemens_Lippmann)) (2026–) — Add a 'member of sports team' (P54) statement → SC Paderborn 07 (Q160532); the player is in the current squad on Wikipedia.
@@ -40,7 +40,6 @@
 - **[Raphael Obermair](https://www.wikidata.org/wiki/Q51828125)** ([WP](https://de.wikipedia.org/wiki/Raphael_Obermair)) (2022–) — Add a 'member of sports team' (P54) statement → SC Paderborn 07 (Q160532); the player is in the current squad on Wikipedia.
 - **[Rayan Philippe](https://www.wikidata.org/wiki/Q67157835)** ([WP](https://de.wikipedia.org/wiki/Rayan_Philippe)) (2026–) — Add a 'member of sports team' (P54) statement → SC Paderborn 07 (Q160532); the player is in the current squad on Wikipedia.
 - **[Ruben Müller](https://www.wikidata.org/wiki/Q139990258)** ([WP](https://de.wikipedia.org/wiki/Ruben_Müller)) (2025–) — Add a 'member of sports team' (P54) statement → SC Paderborn 07 (Q160532); the player is in the current squad on Wikipedia.
-- **[Santiago Castañeda](https://www.wikidata.org/wiki/Q122899456)** ([WP](https://de.wikipedia.org/wiki/Santiago_Castañeda)) (2024–) — Add a 'member of sports team' (P54) statement → SC Paderborn 07 (Q160532); the player is in the current squad on Wikipedia.
 - **[Sebastian Klaas](https://www.wikidata.org/wiki/Q29917040)** ([WP](https://de.wikipedia.org/wiki/Sebastian_Klaas)) (2022–) — Add a 'member of sports team' (P54) statement → SC Paderborn 07 (Q160532); the player is in the current squad on Wikipedia.
 - **[Stefano Marino](https://www.wikidata.org/wiki/Q112843278)** ([WP](https://de.wikipedia.org/wiki/Stefano_Marino)) (2025–) — Add a 'member of sports team' (P54) statement → SC Paderborn 07 (Q160532); the player is in the current squad on Wikipedia.
 - **[Timur Gayret](https://www.wikidata.org/wiki/Q114943700)** ([WP](https://de.wikipedia.org/wiki/Timur_Gayret)) (2026–) — Add a 'member of sports team' (P54) statement → SC Paderborn 07 (Q160532); the player is in the current squad on Wikipedia.

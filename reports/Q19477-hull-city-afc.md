@@ -3,11 +3,11 @@
 - Wikidata item: [Q19477](https://www.wikidata.org/wiki/Q19477)
 - Wikipedia article: [Hull City A.F.C.](https://en.wikipedia.org/wiki/Hull_City_A.F.C.)
 - Players in Wikipedia squad: 68
-- Current members on Wikidata: 95
-- Suggested edits: 141
+- Current members on Wikidata: 94
+- Suggested edits: 140
 
 <details open>
-<summary><strong>Recorded as a current member, but no longer in the squad (83)</strong></summary>
+<summary><strong>Recorded as a current member, but no longer in the squad (82)</strong></summary>
 
 - **[Adama Diomande](https://www.wikidata.org/wiki/Q4680083)** ([WP](https://en.wikipedia.org/wiki/Adama_Diomande)) (2015–2018) — Add an end date (P582) to the membership → Hull City A.F.C. (Q19477); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Alan Jarvis](https://www.wikidata.org/wiki/Q24007311)** ([WP](https://en.wikipedia.org/wiki/Alan_Jarvis)) — Add an end date (P582) to the membership → Hull City A.F.C. (Q19477); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -85,7 +85,6 @@
 - **[Sam Smith](https://www.wikidata.org/wiki/Q7408174)** ([WP](https://en.wikipedia.org/wiki/Sam_Smith_(footballer,_born_1904))) (1928–1929) — Add an end date (P582) to the membership → Hull City A.F.C. (Q19477); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Samuel Cheetham](https://www.wikidata.org/wiki/Q7411102)** ([WP](https://en.wikipedia.org/wiki/Samuel_Cheetham_(footballer))) — Add an end date (P582) to the membership → Hull City A.F.C. (Q19477); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Sean McLoughlin](https://www.wikidata.org/wiki/Q57210827)** ([WP](https://en.wikipedia.org/wiki/Sean_McLoughlin_(footballer))) (2019–2025) — Add an end date (P582) to the membership → Hull City A.F.C. (Q19477); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Tom Huddlestone](https://www.wikidata.org/wiki/Q276213)** ([WP](https://en.wikipedia.org/wiki/Tom_Huddlestone)) (2021–2022) — Add an end date (P582) to the membership → Hull City A.F.C. (Q19477); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Tom Swinburne](https://www.wikidata.org/wiki/Q63364819)** ([WP](https://en.wikipedia.org/wiki/Tom_Swinburne)) (1932) — Add an end date (P582) to the membership → Hull City A.F.C. (Q19477); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Tony Weldon](https://www.wikidata.org/wiki/Q17018112)** ([WP](https://en.wikipedia.org/wiki/Tony_Weldon)) (1929–1931) — Add an end date (P582) to the membership → Hull City A.F.C. (Q19477); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Tyler Hamilton](https://www.wikidata.org/wiki/Q38492805)** ([WP](https://en.wikipedia.org/wiki/Tyler_Hamilton_(footballer))) (2017–2020) — Add an end date (P582) to the membership → Hull City A.F.C. (Q19477); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.

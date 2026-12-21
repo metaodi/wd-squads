@@ -131,7 +131,7 @@
 - **[Johnny Gorman](https://www.wikidata.org/wiki/Q1983316)** ([WP](https://en.wikipedia.org/wiki/Johnny_Gorman)) — Add an end date (P582) to the membership → Manchester City F.C. (Q50602); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Johnny Hart](https://www.wikidata.org/wiki/Q6266870)** ([WP](https://en.wikipedia.org/wiki/Johnny_Hart_(English_footballer))) — Add an end date (P582) to the membership → Manchester City F.C. (Q50602); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Johnny McMahon](https://www.wikidata.org/wiki/Q6267260)** ([WP](https://en.wikipedia.org/wiki/Johnny_McMahon_(English_footballer))) — Add an end date (P582) to the membership → Manchester City F.C. (Q50602); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Jorge Intima](https://www.wikidata.org/wiki/Q18414388)** ([WP](https://en.wikipedia.org/wiki/Jorginho_(footballer,_born_1995))) (2015–2016) — Add an end date (P582) to the membership → Manchester City F.C. (Q50602); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Jorginho](https://www.wikidata.org/wiki/Q18414388)** ([WP](https://en.wikipedia.org/wiki/Jorginho_(footballer,_born_1995))) (2015–2016) — Add an end date (P582) to the membership → Manchester City F.C. (Q50602); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Joseph Birds](https://www.wikidata.org/wiki/Q10499504)** ([WP](https://en.wikipedia.org/wiki/Joseph_Birds)) — Add an end date (P582) to the membership → Manchester City F.C. (Q50602); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[K. G. MacLeod](https://www.wikidata.org/wiki/Q3195189)** ([WP](https://en.wikipedia.org/wiki/K._G._MacLeod)) — Add an end date (P582) to the membership → Manchester City F.C. (Q50602); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Karen Bardsley](https://www.wikidata.org/wiki/Q10864)** ([WP](https://en.wikipedia.org/wiki/Karen_Bardsley)) — Add an end date (P582) to the membership → Manchester City F.C. (Q50602); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -206,9 +206,10 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (14)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (15)</strong></summary>
 
 - **[Charlie Gray](https://www.wikidata.org/wiki/Q137433913)** ([WP](https://en.wikipedia.org/wiki/Charlie_Gray_(footballer))) (2025–) — Add a 'member of sports team' (P54) statement → Manchester City F.C. (Q50602); the player is in the current squad on Wikipedia.
+- **[Dexter Oliver](https://www.wikidata.org/wiki/Q142639770)** ([WP](https://en.wikipedia.org/wiki/Dexter_Oliver)) (2026–) — Add a 'member of sports team' (P54) statement → Manchester City F.C. (Q50602); the player is in the current squad on Wikipedia.
 - **[Divine Mukasa](https://www.wikidata.org/wiki/Q131382825)** ([WP](https://en.wikipedia.org/wiki/Divine_Mukasa)) (2025–) — Add a 'member of sports team' (P54) statement → Manchester City F.C. (Q50602); the player is in the current squad on Wikipedia.
 - **[Floyd Samba](https://www.wikidata.org/wiki/Q139889492)** ([WP](https://en.wikipedia.org/wiki/Floyd_Samba)) (2026–) — Add a 'member of sports team' (P54) statement → Manchester City F.C. (Q50602); the player is in the current squad on Wikipedia.
 - **[Kian Noble](https://www.wikidata.org/wiki/Q137374928)** ([WP](https://en.wikipedia.org/wiki/Kian_Noble)) — Add a 'member of sports team' (P54) statement → Manchester City F.C. (Q50602); the player is in the current squad on Wikipedia.
@@ -231,12 +232,5 @@
 - **[Divin Mubama](https://www.wikidata.org/wiki/Q115044761)** ([WP](https://en.wikipedia.org/wiki/Divin_Mubama)) (2024–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
 - **[Kaden Braithwaite](https://www.wikidata.org/wiki/Q130360009)** ([WP](https://en.wikipedia.org/wiki/Kaden_Braithwaite)) (2024–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
 - **[Sverre Nypan](https://www.wikidata.org/wiki/Q115106256)** ([WP](https://en.wikipedia.org/wiki/Sverre_Nypan)) (2025–) — Add a start date (P580) qualifier to the membership; it is currently open but undated, which makes 'current squad' queries unreliable.
-
-</details>
-
-<details open>
-<summary><strong>In current squad, but no Wikidata item could be found (1)</strong></summary>
-
-- **Dexter Oliver** — 'Dexter Oliver' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 
 </details>
