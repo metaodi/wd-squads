@@ -3,13 +3,14 @@
 - Wikidata item: [Q18741](https://www.wikidata.org/wiki/Q18741)
 - Wikipedia article: [Tottenham Hotspur F.C.](https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.)
 - Players in Wikipedia squad: 44
-- Current members on Wikidata: 194
-- Suggested edits: 174
+- Current members on Wikidata: 193
+- Suggested edits: 175
 
 <details open>
-<summary><strong>Membership marked ended, but player is in the current squad (1)</strong></summary>
+<summary><strong>Membership marked ended, but player is in the current squad (2)</strong></summary>
 
 - **[Alfie Dorrington](https://www.wikidata.org/wiki/Q123353679)** ([WP](https://en.wikipedia.org/wiki/Alfie_Dorrington)) (2024–) — Wikidata records this membership as ended (P582 set), but the player is in the current squad on Wikipedia. They may have returned, or the end date may be wrong.
+- **[Richarlison](https://www.wikidata.org/wiki/Q20806743)** ([WP](https://en.wikipedia.org/wiki/Richarlison)) (2022–2027) — Wikidata records this membership as ended (P582 set), but the player is in the current squad on Wikipedia. They may have returned, or the end date may be wrong.
 
 </details>
 

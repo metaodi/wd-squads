@@ -2,15 +2,14 @@
 
 - Wikidata item: [Q32494](https://www.wikidata.org/wiki/Q32494)
 - Wikipedia article: [FC Schalke 04](https://de.wikipedia.org/wiki/FC_Schalke_04)
-- Players in Wikipedia squad: 27
+- Players in Wikipedia squad: 26
 - Current members on Wikidata: 141
-- Suggested edits: 155
+- Suggested edits: 154
 
 <details open>
-<summary><strong>Membership marked ended, but player is in the current squad (2)</strong></summary>
+<summary><strong>Membership marked ended, but player is in the current squad (1)</strong></summary>
 
 - **[Dejan Ljubičić](https://www.wikidata.org/wiki/Q33131174)** ([WP](https://de.wikipedia.org/wiki/Dejan_Ljubičić)) (2026–) — Wikidata records this membership as ended (P582 set), but the player is in the current squad on Wikipedia. They may have returned, or the end date may be wrong.
-- **[Finn Porath](https://www.wikidata.org/wiki/Q26212027)** ([WP](https://de.wikipedia.org/wiki/Finn_Porath)) (2025–) — Wikidata records this membership as ended (P582 set), but the player is in the current squad on Wikipedia. They may have returned, or the end date may be wrong.
 
 </details>
 

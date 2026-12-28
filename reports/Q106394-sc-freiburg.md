@@ -2,9 +2,9 @@
 
 - Wikidata item: [Q106394](https://www.wikidata.org/wiki/Q106394)
 - Wikipedia article: [SC Freiburg](https://de.wikipedia.org/wiki/SC_Freiburg)
-- Players in Wikipedia squad: 57
+- Players in Wikipedia squad: 58
 - Current members on Wikidata: 76
-- Suggested edits: 113
+- Suggested edits: 114
 
 <details open>
 <summary><strong>Membership marked ended, but player is in the current squad (2)</strong></summary>
@@ -86,7 +86,7 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (22)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (23)</strong></summary>
 
 - **[Anthony Jung](https://www.wikidata.org/wiki/Q573461)** ([WP](https://de.wikipedia.org/wiki/Anthony_Jung)) (2025–) — Add a 'member of sports team' (P54) statement → SC Freiburg (Q106394); the player is in the current squad on Wikipedia.
 - **[Berkay Yılmaz](https://www.wikidata.org/wiki/Q123510066)** ([WP](https://de.wikipedia.org/wiki/Berkay_Yılmaz)) (2024–) — Add a 'member of sports team' (P54) statement → SC Freiburg (Q106394); the player is in the current squad on Wikipedia.
@@ -96,6 +96,7 @@
 - **[Derry Scherhant](https://www.wikidata.org/wiki/Q113532157)** ([WP](https://de.wikipedia.org/wiki/Derry_Scherhant)) (2025–) — Add a 'member of sports team' (P54) statement → SC Freiburg (Q106394); the player is in the current squad on Wikipedia.
 - **[Florent Muslija](https://www.wikidata.org/wiki/Q30006877)** ([WP](https://de.wikipedia.org/wiki/Florent_Muslija)) (2024–) — Add a 'member of sports team' (P54) statement → SC Freiburg (Q106394); the player is in the current squad on Wikipedia.
 - **[Florian Müller](https://www.wikidata.org/wiki/Q24061542)** ([WP](https://de.wikipedia.org/wiki/Florian_Müller_(Fußballspieler,_1997))) (2023–) — Add a 'member of sports team' (P54) statement → SC Freiburg (Q106394); the player is in the current squad on Wikipedia.
+- **[Jaaso Jantunen](https://www.wikidata.org/wiki/Q122067213)** ([WP](https://de.wikipedia.org/wiki/Jaaso_Jantunen)) — Add a 'member of sports team' (P54) statement → SC Freiburg (Q106394); the player is in the current squad on Wikipedia.
 - **[Jannik Huth](https://www.wikidata.org/wiki/Q18626179)** ([WP](https://de.wikipedia.org/wiki/Jannik_Huth)) (2024–) — Add a 'member of sports team' (P54) statement → SC Freiburg (Q106394); the player is in the current squad on Wikipedia.
 - **[Julius Düker](https://www.wikidata.org/wiki/Q18150905)** ([WP](https://de.wikipedia.org/wiki/Julius_Düker)) — Add a 'member of sports team' (P54) statement → SC Freiburg (Q106394); the player is in the current squad on Wikipedia.
 - **[Lucas Höler](https://www.wikidata.org/wiki/Q20871889)** ([WP](https://de.wikipedia.org/wiki/Lucas_Höler)) (2018–) — Add a 'member of sports team' (P54) statement → SC Freiburg (Q106394); the player is in the current squad on Wikipedia.
@@ -138,8 +139,8 @@
 - **Kilian Michelbach** — 'Kilian Michelbach' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Kimi Baur** — 'Kimi Baur' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Krish Raweri** — 'Krish Raweri' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Leon Catak** — 'Leon Catak' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Leon Koß** — 'Leon Koß' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
+- **Leon Čatak** — 'Leon Čatak' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Marius Klein** — 'Marius Klein' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Mateo Zelic** — 'Mateo Zelic' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Mika Reifsteck** — 'Mika Reifsteck' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.

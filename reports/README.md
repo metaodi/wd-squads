@@ -1,8 +1,8 @@
 # wd-squads — suggested Wikidata edits
 
-Generated: 2026-12-21 06:54 UTC
+Generated: 2026-12-28 06:25 UTC
 
-**10088 suggested edits** across **61 teams**.
+**10093 suggested edits** across **61 teams**.
 
 ## Leagues
 
@@ -19,11 +19,11 @@ Generated: 2026-12-21 06:54 UTC
 | [FC Bayern München](https://www.wikidata.org/wiki/Q15789) | 89 | 207 | 263 | [details](Q15789-fc-bayern-münchen.md) |
 | [Hamburger SV](https://www.wikidata.org/wiki/Q51974) | 31 | 166 | 177 | [details](Q51974-hamburger-sv.md) |
 | [Eintracht Frankfurt](https://www.wikidata.org/wiki/Q38245) | 57 | 126 | 164 | [details](Q38245-eintracht-frankfurt.md) |
-| [FC Schalke 04](https://www.wikidata.org/wiki/Q32494) | 27 | 141 | 155 | [details](Q32494-fc-schalke-04.md) |
-| [1. FC Köln](https://www.wikidata.org/wiki/Q104770) | 29 | 133 | 149 | [details](Q104770-1-fc-köln.md) |
-| [1. FSV Mainz 05](https://www.wikidata.org/wiki/Q105254) | 32 | 108 | 128 | [details](Q105254-1-fsv-mainz-05.md) |
+| [FC Schalke 04](https://www.wikidata.org/wiki/Q32494) | 26 | 141 | 154 | [details](Q32494-fc-schalke-04.md) |
+| [1. FC Köln](https://www.wikidata.org/wiki/Q104770) | 30 | 133 | 150 | [details](Q104770-1-fc-köln.md) |
+| [1. FSV Mainz 05](https://www.wikidata.org/wiki/Q105254) | 33 | 109 | 130 | [details](Q105254-1-fsv-mainz-05.md) |
 | [1. FC Union Berlin](https://www.wikidata.org/wiki/Q141971) | 53 | 83 | 121 | [details](Q141971-1-fc-union-berlin.md) |
-| [SC Freiburg](https://www.wikidata.org/wiki/Q106394) | 57 | 76 | 113 | [details](Q106394-sc-freiburg.md) |
+| [SC Freiburg](https://www.wikidata.org/wiki/Q106394) | 58 | 76 | 114 | [details](Q106394-sc-freiburg.md) |
 | [TSG 1899 Hoffenheim](https://www.wikidata.org/wiki/Q22707) | 57 | 70 | 109 | [details](Q22707-tsg-1899-hoffenheim.md) |
 | [Werder Bremen](https://www.wikidata.org/wiki/Q51976) | 31 | 94 | 107 | [details](Q51976-werder-bremen.md) |
 | [RB Leipzig](https://www.wikidata.org/wiki/Q702455) | 29 | 94 | 97 | [details](Q702455-rb-leipzig.md) |
@@ -64,7 +64,7 @@ Generated: 2026-12-21 06:54 UTC
 | [Brighton & Hove Albion F.C.](https://www.wikidata.org/wiki/Q19453) | 43 | 197 | 205 | [details](Q19453-brighton-hove-albion-fc.md) |
 | [Manchester City F.C.](https://www.wikidata.org/wiki/Q50602) | 47 | 215 | 205 | [details](Q50602-manchester-city-fc.md) |
 | [Leeds United F.C.](https://www.wikidata.org/wiki/Q1128631) | 31 | 182 | 185 | [details](Q1128631-leeds-united-fc.md) |
-| [Tottenham Hotspur F.C.](https://www.wikidata.org/wiki/Q18741) | 44 | 194 | 174 | [details](Q18741-tottenham-hotspur-fc.md) |
+| [Tottenham Hotspur F.C.](https://www.wikidata.org/wiki/Q18741) | 44 | 193 | 175 | [details](Q18741-tottenham-hotspur-fc.md) |
 | [Crystal Palace F.C.](https://www.wikidata.org/wiki/Q19467) | 34 | 172 | 173 | [details](Q19467-crystal-palace-fc.md) |
 | [Sunderland A.F.C.](https://www.wikidata.org/wiki/Q18739) | 33 | 154 | 170 | [details](Q18739-sunderland-afc.md) |
 | [Arsenal F.C.](https://www.wikidata.org/wiki/Q9617) | 36 | 177 | 164 | [details](Q9617-arsenal-fc.md) |
@@ -84,7 +84,7 @@ Generated: 2026-12-21 06:54 UTC
 | [FC Zürich](https://www.wikidata.org/wiki/Q206692) | 32 | 90 | 109 | [details](Q206692-fc-zürich.md) |
 | [FC Sion](https://www.wikidata.org/wiki/Q321061) | 26 | 82 | 106 | [details](Q321061-fc-sion.md) |
 | [BSC Young Boys](https://www.wikidata.org/wiki/Q190526) | 29 | 87 | 98 | [details](Q190526-bsc-young-boys.md) |
-| [Servette FC Genève](https://www.wikidata.org/wiki/Q219235) | 31 | 70 | 95 | [details](Q219235-servette-fc-genève.md) |
+| [Servette FC Genève](https://www.wikidata.org/wiki/Q219235) | 32 | 70 | 96 | [details](Q219235-servette-fc-genève.md) |
 | [FC Lausanne-Sport](https://www.wikidata.org/wiki/Q309456) | 30 | 66 | 92 | [details](Q309456-fc-lausanne-sport.md) |
 | [Grasshopper Club Zürich](https://www.wikidata.org/wiki/Q201360) | 34 | 61 | 89 | [details](Q201360-grasshopper-club-zürich.md) |
 | [FC Luzern](https://www.wikidata.org/wiki/Q223262) | 29 | 59 | 86 | [details](Q223262-fc-luzern.md) |

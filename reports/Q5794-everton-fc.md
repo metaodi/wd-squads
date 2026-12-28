@@ -17,7 +17,7 @@
 <summary><strong>In current squad, but no membership statement on Wikidata (12)</strong></summary>
 
 - **[Adam Aznou](https://www.wikidata.org/wiki/Q117288501)** ([WP](https://en.wikipedia.org/wiki/Adam_Aznou)) (2025–) — Add a 'member of sports team' (P54) statement → Everton F.C. (Q5794); the player is in the current squad on Wikipedia.
-- **[Brennan Johnson](https://www.wikidata.org/wiki/Q66108160)** ([WP](https://en.wikipedia.org/wiki/Brennan_Johnson)) (2026–) — Add a 'member of sports team' (P54) statement → Everton F.C. (Q5794); the player is in the current squad on Wikipedia.
+- **[Brennan Johnson](https://www.wikidata.org/wiki/Q66108160)** ([WP](https://en.wikipedia.org/wiki/Brennan_Johnson)) (2027–) — Add a 'member of sports team' (P54) statement → Everton F.C. (Q5794); the player is in the current squad on Wikipedia.
 - **[Charly Alcaraz](https://www.wikidata.org/wiki/Q88130791)** ([WP](https://en.wikipedia.org/wiki/Charly_Alcaraz)) — Add a 'member of sports team' (P54) statement → Everton F.C. (Q5794); the player is in the current squad on Wikipedia.
 - **[Christian Nørgaard](https://www.wikidata.org/wiki/Q5109980)** ([WP](https://en.wikipedia.org/wiki/Christian_Nørgaard)) — Add a 'member of sports team' (P54) statement → Everton F.C. (Q5794); the player is in the current squad on Wikipedia.
 - **[Harrison Armstrong](https://www.wikidata.org/wiki/Q129702132)** ([WP](https://en.wikipedia.org/wiki/Harrison_Armstrong_(footballer))) (2024–) — Add a 'member of sports team' (P54) statement → Everton F.C. (Q5794); the player is in the current squad on Wikipedia.

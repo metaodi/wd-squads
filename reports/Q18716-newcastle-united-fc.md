@@ -25,8 +25,8 @@
 - **[Ben Parkinson](https://www.wikidata.org/wiki/Q123408375)** ([WP](https://en.wikipedia.org/wiki/Ben_Parkinson_(footballer))) (2023–2026) — Add an end date (P582) to the membership → Newcastle United F.C. (Q18716); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Bill Inglis](https://www.wikidata.org/wiki/Q18715765)** ([WP](https://en.wikipedia.org/wiki/Bill_Inglis_(footballer,_born_1899))) — Add an end date (P582) to the membership → Newcastle United F.C. (Q18716); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Bill McPhillips](https://www.wikidata.org/wiki/Q4910149)** ([WP](https://en.wikipedia.org/wiki/Bill_McPhillips)) (1930–1938) — Add an end date (P582) to the membership → Newcastle United F.C. (Q18716); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
-- **[Billy Hughes](https://www.wikidata.org/wiki/Q30609165)** ([WP](https://en.wikipedia.org/wiki/Billy_Hughes_(footballer,_born_1920))) — Add an end date (P582) to the membership → Newcastle United F.C. (Q18716); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Billy Hughes](https://www.wikidata.org/wiki/Q4912744)** ([WP](https://en.wikipedia.org/wiki/Billy_Hughes_(footballer,_born_March_1929))) (–1951) — Add an end date (P582) to the membership → Newcastle United F.C. (Q18716); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
+- **[Billy Hughes](https://www.wikidata.org/wiki/Q30609165)** ([WP](https://en.wikipedia.org/wiki/Billy_Hughes_(footballer,_born_1920))) — Add an end date (P582) to the membership → Newcastle United F.C. (Q18716); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Billy Yeats](https://www.wikidata.org/wiki/Q18129419)** ([WP](https://en.wikipedia.org/wiki/Billy_Yeats)) (1971–1972) — Add an end date (P582) to the membership → Newcastle United F.C. (Q18716); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Bobby McKay](https://www.wikidata.org/wiki/Q4935355)** ([WP](https://en.wikipedia.org/wiki/Bobby_McKay)) (1926–1928) — Add an end date (P582) to the membership → Newcastle United F.C. (Q18716); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
 - **[Bobby Robinson](https://www.wikidata.org/wiki/Q50365705)** ([WP](https://en.wikipedia.org/wiki/Bobby_Robinson_(footballer,_born_1921))) (1952–1953) — Add an end date (P582) to the membership → Newcastle United F.C. (Q18716); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.
@@ -119,9 +119,10 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no membership statement on Wikidata (7)</strong></summary>
+<summary><strong>In current squad, but no membership statement on Wikidata (8)</strong></summary>
 
 - **[Harrison Ashby](https://www.wikidata.org/wiki/Q99366284)** ([WP](https://en.wikipedia.org/wiki/Harrison_Ashby)) (2023–) — Add a 'member of sports team' (P54) statement → Newcastle United F.C. (Q18716); the player is in the current squad on Wikipedia.
+- **[Kyran Thompson](https://www.wikidata.org/wiki/Q142780134)** ([WP](https://en.wikipedia.org/wiki/Kyran_Thompson)) (2026–) — Add a 'member of sports team' (P54) statement → Newcastle United F.C. (Q18716); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.
 - **[Leo Shahar](https://www.wikidata.org/wiki/Q119522327)** ([WP](https://en.wikipedia.org/wiki/Leo_Shahar)) (2025–) — Add a 'member of sports team' (P54) statement → Newcastle United F.C. (Q18716); the player is in the current squad on Wikipedia.
 - **[Miodrag Pivaš](https://www.wikidata.org/wiki/Q127867854)** ([WP](https://en.wikipedia.org/wiki/Miodrag_Pivaš)) (2024–) — Add a 'member of sports team' (P54) statement → Newcastle United F.C. (Q18716); the player is in the current squad on Wikipedia.
 - **[Park Seung-soo](https://www.wikidata.org/wiki/Q130539360)** ([WP](https://en.wikipedia.org/wiki/Park_Seung-soo)) — Add a 'member of sports team' (P54) statement → Newcastle United F.C. (Q18716); the player is in the current squad on Wikipedia.
@@ -139,11 +140,10 @@
 </details>
 
 <details open>
-<summary><strong>In current squad, but no Wikidata item could be found (5)</strong></summary>
+<summary><strong>In current squad, but no Wikidata item could be found (4)</strong></summary>
 
 - **Afner Cá** — 'Afner Cá' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Aidan Harris** — 'Aidan Harris' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
-- **Kyran Thompson** — 'Kyran Thompson' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Mason Miley** — 'Mason Miley' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 - **Michael Mills** — 'Michael Mills' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.
 

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21 06:54 UTC",
-  "total_suggestions": 10088,
+  "generated": "2026-12-28 06:25 UTC",
+  "total_suggestions": 10093,
   "teams": [
     {
       "qid": "Q190526",
@@ -11168,7 +11168,7 @@
           "qid_source": "sitelink",
           "wikipedia_title": "Winsley Boteli",
           "detail": "Add a 'member of sports team' (P54) statement → FC Sion (Q321061); the player is in the current squad on Wikipedia.",
-          "start_year": 2026,
+          "start_year": 2025,
           "end_year": null,
           "links": {
             "team": "https://www.wikidata.org/wiki/Q321061",
@@ -16871,7 +16871,7 @@
         },
         {
           "kind": "ADD_END_DATE",
-          "player": "Dalila Ippólito",
+          "player": "Dalila Ippolito",
           "player_qid": "Q64570464",
           "qid_source": null,
           "wikipedia_title": null,
@@ -17984,7 +17984,7 @@
       "label": "Servette FC Genève",
       "league": "Swiss Super League",
       "wikipedia_title": "Servette FC",
-      "squad_size": 31,
+      "squad_size": 32,
       "wikidata_current": 70,
       "error": null,
       "suggestions": [
@@ -19341,6 +19341,19 @@
           "qid_source": null,
           "wikipedia_title": null,
           "detail": "'Léo Besson' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.",
+          "start_year": null,
+          "end_year": null,
+          "links": {
+            "team": "https://www.wikidata.org/wiki/Q219235"
+          }
+        },
+        {
+          "kind": "NO_WIKIDATA_ITEM",
+          "player": "Sylvain Djoho",
+          "player_qid": null,
+          "qid_source": null,
+          "wikipedia_title": null,
+          "detail": "'Sylvain Djoho' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.",
           "start_year": null,
           "end_year": null,
           "links": {
@@ -35907,21 +35920,6 @@
         {
           "kind": "ADD_END_DATE",
           "player": "Walter Dürst",
-          "player_qid": "Q550988",
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "Add an end date (P582) to the membership → HC Davos (Q36921); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
-          "start_year": null,
-          "end_year": null,
-          "links": {
-            "item": "https://www.wikidata.org/wiki/Q550988",
-            "team": "https://www.wikidata.org/wiki/Q36921",
-            "wikipedia": "https://de.wikipedia.org/wiki/Walter_D%C3%BCrst"
-          }
-        },
-        {
-          "kind": "ADD_END_DATE",
-          "player": "Walter Dürst",
           "player_qid": "Q16145049",
           "qid_source": null,
           "wikipedia_title": null,
@@ -35932,6 +35930,21 @@
             "item": "https://www.wikidata.org/wiki/Q16145049",
             "team": "https://www.wikidata.org/wiki/Q36921",
             "wikipedia": "https://en.wikipedia.org/wiki/Walter_D%C3%BCrst_(ice_hockey,_born_1950)"
+          }
+        },
+        {
+          "kind": "ADD_END_DATE",
+          "player": "Walter Dürst",
+          "player_qid": "Q550988",
+          "qid_source": null,
+          "wikipedia_title": null,
+          "detail": "Add an end date (P582) to the membership → HC Davos (Q36921); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
+          "start_year": null,
+          "end_year": null,
+          "links": {
+            "item": "https://www.wikidata.org/wiki/Q550988",
+            "team": "https://www.wikidata.org/wiki/Q36921",
+            "wikipedia": "https://de.wikipedia.org/wiki/Walter_D%C3%BCrst"
           }
         },
         {
@@ -53072,7 +53085,7 @@
       "label": "1. FC Köln",
       "league": "Bundesliga",
       "wikipedia_title": "1. FC Köln",
-      "squad_size": 29,
+      "squad_size": 30,
       "wikidata_current": 133,
       "error": null,
       "suggestions": [
@@ -55301,6 +55314,19 @@
           "links": {
             "team": "https://www.wikidata.org/wiki/Q104770"
           }
+        },
+        {
+          "kind": "NO_WIKIDATA_ITEM",
+          "player": "Nilas Yacobi",
+          "player_qid": null,
+          "qid_source": null,
+          "wikipedia_title": null,
+          "detail": "'Nilas Yacobi' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.",
+          "start_year": null,
+          "end_year": null,
+          "links": {
+            "team": "https://www.wikidata.org/wiki/Q104770"
+          }
         }
       ]
     },
@@ -57131,8 +57157,8 @@
       "label": "1. FSV Mainz 05",
       "league": "Bundesliga",
       "wikipedia_title": "1. FSV Mainz 05",
-      "squad_size": 32,
-      "wikidata_current": 108,
+      "squad_size": 33,
+      "wikidata_current": 109,
       "error": null,
       "suggestions": [
         {
@@ -57222,6 +57248,21 @@
             "item": "https://www.wikidata.org/wiki/Q88966487",
             "team": "https://www.wikidata.org/wiki/Q105254",
             "wikipedia": "https://de.wikipedia.org/wiki/Alicia_Soffel"
+          }
+        },
+        {
+          "kind": "ADD_END_DATE",
+          "player": "Alynho Haïdara",
+          "player_qid": "Q136540101",
+          "qid_source": null,
+          "wikipedia_title": null,
+          "detail": "Add an end date (P582) to the membership → 1. FSV Mainz 05 (Q105254); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
+          "start_year": null,
+          "end_year": null,
+          "links": {
+            "item": "https://www.wikidata.org/wiki/Q136540101",
+            "team": "https://www.wikidata.org/wiki/Q105254",
+            "wikipedia": "https://en.wikipedia.org/wiki/Alynho_Ha%C3%AFdara"
           }
         },
         {
@@ -58682,6 +58723,21 @@
         },
         {
           "kind": "ADD_MEMBERSHIP",
+          "player": "Rael Nakuzola",
+          "player_qid": "Q141496736",
+          "qid_source": "sitelink",
+          "wikipedia_title": "Rael Nakuzola",
+          "detail": "Add a 'member of sports team' (P54) statement → 1. FSV Mainz 05 (Q105254); the player is in the current squad on Wikipedia.",
+          "start_year": 2026,
+          "end_year": null,
+          "links": {
+            "team": "https://www.wikidata.org/wiki/Q105254",
+            "wikipedia": "https://de.wikipedia.org/wiki/Rael_Nakuzola",
+            "item": "https://www.wikidata.org/wiki/Q141496736"
+          }
+        },
+        {
+          "kind": "ADD_MEMBERSHIP",
           "player": "Ransford Königsdörffer",
           "player_qid": "Q79800632",
           "qid_source": "sitelink",
@@ -59025,11 +59081,11 @@
         },
         {
           "kind": "NO_WIKIDATA_ITEM",
-          "player": "Alynho Haidara",
+          "player": "Alynho HaidaraII",
           "player_qid": null,
           "qid_source": null,
           "wikipedia_title": null,
-          "detail": "'Alynho Haidara' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.",
+          "detail": "'Alynho HaidaraII' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.",
           "start_year": null,
           "end_year": null,
           "links": {
@@ -69263,7 +69319,7 @@
       "label": "FC Schalke 04",
       "league": "Bundesliga",
       "wikipedia_title": "FC Schalke 04",
-      "squad_size": 27,
+      "squad_size": 26,
       "wikidata_current": 141,
       "error": null,
       "suggestions": [
@@ -69280,21 +69336,6 @@
             "team": "https://www.wikidata.org/wiki/Q32494",
             "wikipedia": "https://de.wikipedia.org/wiki/Dejan_Ljubičić",
             "item": "https://www.wikidata.org/wiki/Q33131174"
-          }
-        },
-        {
-          "kind": "REVIEW_ENDED",
-          "player": "Finn Porath",
-          "player_qid": "Q26212027",
-          "qid_source": "sitelink",
-          "wikipedia_title": "Finn Porath",
-          "detail": "Wikidata records this membership as ended (P582 set), but the player is in the current squad on Wikipedia. They may have returned, or the end date may be wrong.",
-          "start_year": 2025,
-          "end_year": null,
-          "links": {
-            "team": "https://www.wikidata.org/wiki/Q32494",
-            "wikipedia": "https://de.wikipedia.org/wiki/Finn_Porath",
-            "item": "https://www.wikidata.org/wiki/Q26212027"
           }
         },
         {
@@ -75712,7 +75753,7 @@
       "label": "SC Freiburg",
       "league": "Bundesliga",
       "wikipedia_title": "SC Freiburg",
-      "squad_size": 57,
+      "squad_size": 58,
       "wikidata_current": 76,
       "error": null,
       "suggestions": [
@@ -76163,6 +76204,21 @@
             "item": "https://www.wikidata.org/wiki/Q53723931",
             "team": "https://www.wikidata.org/wiki/Q106394",
             "wikipedia": "https://de.wikipedia.org/wiki/Ivana_Fuso"
+          }
+        },
+        {
+          "kind": "ADD_MEMBERSHIP",
+          "player": "Jaaso Jantunen",
+          "player_qid": "Q122067213",
+          "qid_source": "sitelink",
+          "wikipedia_title": "Jaaso Jantunen",
+          "detail": "Add a 'member of sports team' (P54) statement → SC Freiburg (Q106394); the player is in the current squad on Wikipedia.",
+          "start_year": null,
+          "end_year": null,
+          "links": {
+            "team": "https://www.wikidata.org/wiki/Q106394",
+            "wikipedia": "https://de.wikipedia.org/wiki/Jaaso_Jantunen",
+            "item": "https://www.wikidata.org/wiki/Q122067213"
           }
         },
         {
@@ -77263,11 +77319,11 @@
         },
         {
           "kind": "NO_WIKIDATA_ITEM",
-          "player": "Leon Catak",
+          "player": "Leon Koß",
           "player_qid": null,
           "qid_source": null,
           "wikipedia_title": null,
-          "detail": "'Leon Catak' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.",
+          "detail": "'Leon Koß' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.",
           "start_year": null,
           "end_year": null,
           "links": {
@@ -77276,11 +77332,11 @@
         },
         {
           "kind": "NO_WIKIDATA_ITEM",
-          "player": "Leon Koß",
+          "player": "Leon Čatak",
           "player_qid": null,
           "qid_source": null,
           "wikipedia_title": null,
-          "detail": "'Leon Koß' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.",
+          "detail": "'Leon Čatak' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.",
           "start_year": null,
           "end_year": null,
           "links": {
@@ -111057,7 +111113,7 @@
           "qid_source": "sitelink",
           "wikipedia_title": "Brennan Johnson",
           "detail": "Add a 'member of sports team' (P54) statement → Everton F.C. (Q5794); the player is in the current squad on Wikipedia.",
-          "start_year": 2026,
+          "start_year": 2027,
           "end_year": null,
           "links": {
             "team": "https://www.wikidata.org/wiki/Q5794",
@@ -119604,7 +119660,7 @@
           "links": {
             "item": "https://www.wikidata.org/wiki/Q96376046",
             "team": "https://www.wikidata.org/wiki/Q19477",
-            "wikipedia": "https://en.wikipedia.org/wiki/David_Parker_(footballer,_born_1915)"
+            "wikipedia": "https://en.wikipedia.org/wiki/David_Parker_(footballer)"
           }
         },
         {
@@ -119840,7 +119896,7 @@
           "wikipedia_title": null,
           "detail": "Add an end date (P582) to the membership → Hull City A.F.C. (Q19477); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
           "start_year": 1906,
-          "end_year": null,
+          "end_year": 1913,
           "links": {
             "item": "https://www.wikidata.org/wiki/Q324690",
             "team": "https://www.wikidata.org/wiki/Q19477",
@@ -131854,7 +131910,7 @@
           "links": {
             "item": "https://www.wikidata.org/wiki/Q15997543",
             "team": "https://www.wikidata.org/wiki/Q50602",
-            "wikipedia": "https://en.wikipedia.org/wiki/Davie_Ross"
+            "wikipedia": "https://en.wikipedia.org/wiki/Davie_Ross_(English_footballer)"
           }
         },
         {
@@ -140317,21 +140373,6 @@
         {
           "kind": "ADD_END_DATE",
           "player": "Billy Hughes",
-          "player_qid": "Q30609165",
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "Add an end date (P582) to the membership → Newcastle United F.C. (Q18716); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
-          "start_year": null,
-          "end_year": null,
-          "links": {
-            "item": "https://www.wikidata.org/wiki/Q30609165",
-            "team": "https://www.wikidata.org/wiki/Q18716",
-            "wikipedia": "https://en.wikipedia.org/wiki/Billy_Hughes_(footballer,_born_1920)"
-          }
-        },
-        {
-          "kind": "ADD_END_DATE",
-          "player": "Billy Hughes",
           "player_qid": "Q4912744",
           "qid_source": null,
           "wikipedia_title": null,
@@ -140342,6 +140383,21 @@
             "item": "https://www.wikidata.org/wiki/Q4912744",
             "team": "https://www.wikidata.org/wiki/Q18716",
             "wikipedia": "https://en.wikipedia.org/wiki/Billy_Hughes_(footballer,_born_March_1929)"
+          }
+        },
+        {
+          "kind": "ADD_END_DATE",
+          "player": "Billy Hughes",
+          "player_qid": "Q30609165",
+          "qid_source": null,
+          "wikipedia_title": null,
+          "detail": "Add an end date (P582) to the membership → Newcastle United F.C. (Q18716); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
+          "start_year": null,
+          "end_year": null,
+          "links": {
+            "item": "https://www.wikidata.org/wiki/Q30609165",
+            "team": "https://www.wikidata.org/wiki/Q18716",
+            "wikipedia": "https://en.wikipedia.org/wiki/Billy_Hughes_(footballer,_born_1920)"
           }
         },
         {
@@ -141077,6 +141133,21 @@
         },
         {
           "kind": "ADD_MEMBERSHIP",
+          "player": "Kyran Thompson",
+          "player_qid": "Q142780134",
+          "qid_source": "search",
+          "wikipedia_title": null,
+          "detail": "Add a 'member of sports team' (P54) statement → Newcastle United F.C. (Q18716); the player is in the current squad on Wikipedia. The item was matched by name (the player has no Wikipedia article linking it), so please check it is the right person.",
+          "start_year": 2026,
+          "end_year": null,
+          "links": {
+            "team": "https://www.wikidata.org/wiki/Q18716",
+            "wikipedia": "https://en.wikipedia.org/wiki/Kyran_Thompson",
+            "item": "https://www.wikidata.org/wiki/Q142780134"
+          }
+        },
+        {
+          "kind": "ADD_MEMBERSHIP",
           "player": "Leo Shahar",
           "player_qid": "Q119522327",
           "qid_source": "sitelink",
@@ -141796,19 +141867,6 @@
           "qid_source": null,
           "wikipedia_title": null,
           "detail": "'Aidan Harris' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.",
-          "start_year": null,
-          "end_year": null,
-          "links": {
-            "team": "https://www.wikidata.org/wiki/Q18716"
-          }
-        },
-        {
-          "kind": "NO_WIKIDATA_ITEM",
-          "player": "Kyran Thompson",
-          "player_qid": null,
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "'Kyran Thompson' is listed in the squad on Wikipedia but has no article there, and no Wikidata item was found under that name. They may need a new item.",
           "start_year": null,
           "end_year": null,
           "links": {
@@ -144159,7 +144217,7 @@
         {
           "kind": "ADD_MEMBERSHIP",
           "player": "Matthew Orr",
-          "player_qid": "Q135660562",
+          "player_qid": "Q135439594",
           "qid_source": "sitelink",
           "wikipedia_title": "Matthew Orr (footballer)",
           "detail": "Add a 'member of sports team' (P54) statement → Nottingham Forest F.C. (Q19490); the player is in the current squad on Wikipedia.",
@@ -144168,7 +144226,7 @@
           "links": {
             "team": "https://www.wikidata.org/wiki/Q19490",
             "wikipedia": "https://en.wikipedia.org/wiki/Matthew_Orr_(footballer)",
-            "item": "https://www.wikidata.org/wiki/Q135660562"
+            "item": "https://www.wikidata.org/wiki/Q135439594"
           }
         },
         {
@@ -147243,21 +147301,6 @@
         },
         {
           "kind": "ADD_END_DATE",
-          "player": "Q141915569",
-          "player_qid": "Q141915569",
-          "qid_source": null,
-          "wikipedia_title": null,
-          "detail": "Add an end date (P582) to the membership → Sunderland A.F.C. (Q18739); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
-          "start_year": 2026,
-          "end_year": null,
-          "links": {
-            "item": "https://www.wikidata.org/wiki/Q141915569",
-            "team": "https://www.wikidata.org/wiki/Q18739",
-            "wikipedia": "https://en.wikipedia.org/wiki/Tom_Proctor_(footballer)"
-          }
-        },
-        {
-          "kind": "ADD_END_DATE",
           "player": "Ralph Rodgerson",
           "player_qid": "Q50365715",
           "qid_source": null,
@@ -147632,6 +147675,21 @@
         },
         {
           "kind": "ADD_END_DATE",
+          "player": "Tom Proctor",
+          "player_qid": "Q141915569",
+          "qid_source": null,
+          "wikipedia_title": null,
+          "detail": "Add an end date (P582) to the membership → Sunderland A.F.C. (Q18739); Wikidata lists the player as a current member, but they are no longer in the squad on Wikipedia.",
+          "start_year": 2026,
+          "end_year": null,
+          "links": {
+            "item": "https://www.wikidata.org/wiki/Q141915569",
+            "team": "https://www.wikidata.org/wiki/Q18739",
+            "wikipedia": "https://en.wikipedia.org/wiki/Tom_Proctor_(footballer)"
+          }
+        },
+        {
+          "kind": "ADD_END_DATE",
           "player": "Tom Watson",
           "player_qid": "Q1190596",
           "qid_source": null,
@@ -147863,7 +147921,7 @@
       "league": "Premier League",
       "wikipedia_title": "Tottenham Hotspur F.C.",
       "squad_size": 44,
-      "wikidata_current": 194,
+      "wikidata_current": 193,
       "error": null,
       "suggestions": [
         {
@@ -147879,6 +147937,21 @@
             "team": "https://www.wikidata.org/wiki/Q18741",
             "wikipedia": "https://en.wikipedia.org/wiki/Alfie_Dorrington",
             "item": "https://www.wikidata.org/wiki/Q123353679"
+          }
+        },
+        {
+          "kind": "REVIEW_ENDED",
+          "player": "Richarlison",
+          "player_qid": "Q20806743",
+          "qid_source": "sitelink",
+          "wikipedia_title": "Richarlison",
+          "detail": "Wikidata records this membership as ended (P582 set), but the player is in the current squad on Wikipedia. They may have returned, or the end date may be wrong.",
+          "start_year": 2022,
+          "end_year": 2027,
+          "links": {
+            "team": "https://www.wikidata.org/wiki/Q18741",
+            "wikipedia": "https://en.wikipedia.org/wiki/Richarlison",
+            "item": "https://www.wikidata.org/wiki/Q20806743"
           }
         },
         {
